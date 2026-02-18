@@ -1,0 +1,373 @@
+<div class="main-content">
+  <div class="container-fluid" *ngIf="showDashboard">
+
+    <!--Start header tables sumponena -->
+    <div class="row justify-content-md-around">
+
+      <div class="col-lg-3 col-md-6 col-sm-6">
+        <div class="card card-stats">
+          <div class="card-header card-header-created card-header-icon">
+            <div class="card-icon">
+              <i class="material-icons">health_and_safety</i>
+            </div>
+            <p class="card-category">Total de Comparendos creados</p>
+            <h3 *ngIf="!cargando" class="card-title font-weight-bold text-dark">{{ totalDataComparendos }}</h3>
+            <div *ngIf="cargando" class="spinner-border text-dark" role="status">
+              <span class="sr-only">Loading...</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="stats">
+              <i class="material-icons">calendar_today</i> Comparendos creados este mes
+            </div>
+          </div>
+          <!-- <div class="card-footer flex-wrap">
+            <div class="stats stats-disply-column">
+              <div class="d-flex align-items-baseline">
+                <i class="material-icons">sports_score</i>
+                <p class="card-category">Meta</p>
+              </div>
+              <p class="font-weight-bold text-dark">{{ goalComparendos }}</p>
+            </div>
+            <div class="stats stats-disply-column">
+              <div class="d-flex align-items-baseline">
+                <i class="material-icons">check_circle_outline</i>
+                <p class="card-category">Realizados</p>
+              </div>
+              <p class="font-weight-bold text-dark">{{ totalDataComparendosRelizados }}</p>
+            </div>
+            <div class="stats stats-disply-column">
+              <div class="d-flex align-items-baseline">
+                <i class="material-icons">insights</i>
+                <p class="card-category">Porcentaje</p>
+              </div>
+              <p class="font-weight-bold text-dark">{{ totalDataComparendosPorcentaje }}%</p>
+            </div>
+          </div> -->
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-6">
+        <div class="card card-stats">
+          <div class="card-header card-header-certificated card-header-icon">
+            <div class="card-icon">
+              <i class="material-icons">gpp_good</i>
+            </div>
+            <p class="card-category">Total de Comparendos Certificados</p>
+            <h3 *ngIf="!cargando" class="card-title font-weight-bold text-dark">{{ totalDataCertificados }}</h3>
+            <div *ngIf="cargando" class="spinner-border text-dark" role="status">
+              <span class="sr-only">Loading...</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="stats">
+              <i class="material-icons">calendar_today</i> Comparendos Certificados este mes
+            </div>
+          </div>
+          <!-- <div class="card-footer flex-wrap">
+            <div class="stats stats-disply-column">
+              <div class="d-flex align-items-baseline">
+                <i class="material-icons">import_export</i>
+                <p class="card-category">Cantidad</p>
+              </div>
+              <p class="font-weight-bold text-dark">{{ totalDataCertificadosRelizados }}</p>
+            </div>
+            <div class="stats stats-disply-column">
+              <div class="d-flex align-items-baseline">
+                <i class="material-icons">earbuds</i>
+                <p class="card-category">Porcentaje por mes</p>
+              </div>
+              <p class="font-weight-bold text-dark">{{ totalDataCertificadosPorcentaje }}%</p>
+            </div>
+          </div> -->
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-6">
+        <div class="card card-stats">
+          <div class="card-header card-header-reject card-header-icon">
+            <div class="card-icon">
+              <i class="material-icons">gpp_bad</i>
+            </div>
+            <p class="card-category">Total de Comparendos Rechazados</p>
+            <h3 *ngIf="! cargando" class="card-title font-weight-bold text-dark">{{ totalDataRechazados }}</h3>
+            <div *ngIf="cargando" class="spinner-border text-dark" role="status">
+              <span class="sr-only">Loading...</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="stats">
+              <i class="material-icons">calendar_today</i> Comparendos Rechazados este mes
+            </div>
+          </div>
+          <!-- <div class="card-footer flex-wrap">
+            <div class="stats stats-disply-column">
+              <div class="d-flex align-items-baseline">
+                <i class="material-icons">import_export</i>
+                <p class="card-category">Cantidad</p>
+              </div>
+              <p class="font-weight-bold text-dark">{{ totalDataRechazadosRelizados }}</p>
+            </div>
+            <div class="stats stats-disply-column">
+              <div class="d-flex align-items-baseline">
+                <i class="material-icons">earbuds</i>
+                <p class="card-category">Porcentaje por mes</p>
+              </div>
+              <p class="font-weight-bold text-dark">{{ totalDataRechazadosPorcentaje }}%</p>
+            </div>
+          </div> -->
+        </div>
+      </div>
+
+    </div>
+    <!--End header tables sumponena -->
+
+    <!-- Start tables subpoenes by day rejectect, crated and certificated -->
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card card-chart">
+          <div class="card-header card-header-created" data-header-animation="true">
+            <div class="ct-chart" id="dailyCreateSubpoena"></div>
+          </div>
+          <div class="card-body">
+            <div class="card-actions">
+              <button mat-raised-button type="button" class="btn btn-danger btn-link fix-broken-card">
+                <i class="material-icons">build</i> Fix Header!
+              </button>
+              <!-- <button mat-raised-button type="button" class="btn btn-info btn-link" matTooltip="Refresh"
+                [matTooltipPosition]="'below'">
+                <i class="material-icons">refresh</i>
+              </button> -->
+            </div>
+            <h4 class="card-title">Comparendos Creados por dia</h4>
+            <!-- <p class="card-category">
+              <span class="text-success"><i class="fa fa-long-arrow-up"></i> 55% </span> increase in today sales.
+            </p> -->
+          </div>
+          <div class="card-footer">
+            <!-- <div class="stats">
+              <i class="material-icons">access_time</i> updated 4 minutes ago
+            </div> -->
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-chart">
+          <div class="card-header card-header-certificated" data-header-animation="true">
+            <div class="ct-chart" id="dailyCertificateSubpoena"></div>
+          </div>
+          <div class="card-body">
+            <div class="card-actions">
+              <button mat-raised-button type="button" class="btn btn-danger btn-link fix-broken-card">
+                <i class="material-icons">build</i> Fix Header!
+              </button>
+              <!-- <button mat-raised-button type="button" class="btn btn-info btn-link" matTooltip="Refresh"
+                [matTooltipPosition]="'below'">
+                <i class="material-icons">refresh</i>
+              </button> -->
+            </div>
+            <h4 class="card-title">Comparendos Certificados por mes</h4>
+            <!-- <p class="card-category">
+              <span class="text-success"><i class="fa fa-long-arrow-up"></i> 55% </span> increase in today sales.
+            </p> -->
+          </div>
+          <div class="card-footer">
+            <!-- <div class="stats">
+              <i class="material-icons">access_time</i> updated 4 minutes ago
+            </div> -->
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-chart">
+          <div class="card-header card-header-reject" data-header-animation="true">
+            <div class="ct-chart" id="dailyRejectedSubpoena"></div>
+          </div>
+          <div class="card-body">
+            <div class="card-actions">
+              <button mat-raised-button type="button" class="btn btn-danger btn-link fix-broken-card">
+                <i class="material-icons">build</i> Fix Header!
+              </button>
+              <!-- <button mat-raised-button type="button" class="btn btn-info btn-link" matTooltip="Refresh"
+                [matTooltipPosition]="'below'">
+                <i class="material-icons">refresh</i>
+              </button> -->
+            </div>
+            <h4 class="card-title">Comparendos Rechazados por dia</h4>
+            <!-- <p class="card-category">
+              <span class="text-success"><i class="fa fa-long-arrow-up"></i> 55% </span> increase in today sales.
+            </p> -->
+          </div>
+          <div class="card-footer">
+            <!-- <div class="stats">
+              <i class="material-icons">access_time</i> updated 4 minutes ago
+            </div> -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- End tables subpoenes by day rejectect, crated and certificated -->
+
+
+    <!-- Start Top 3 last subpoenas created -->
+    <!-- <h3>Top 3 Comparendos creados</h3>
+    <br>
+    <div class="row">
+
+      <div class="col-md-4">
+        <div class="card card-product">
+          <div class="card-header card-header-image" data-header-animation="true">
+            <a href="#pablo">
+              <img loading="lazy" *ngIf="subpoena1?.settings?.files[0]?.path" class="img" [src]="subpoena1?.settings?.files[0]?.path">
+              <img loading="lazy" *ngIf="!subpoena1?.settings?.files[0]?.path" class="img" src="../../../../assets/img/not-found.jpg">
+            </a>
+          </div>
+          <div class="card-body">
+            <div class="card-actions text-center">
+              <button mat-raised-button type="button" class="btn btn-danger btn-link fix-broken-card">
+                <i class="material-icons">build</i> Fix Header!
+              </button>
+            </div>
+            <h4 class="card-title">
+              <a href="#pablo">{{ subpoena1?.number_plate  }}</a>
+              <div class="card-description">
+                {{ subpoena1?.infraction_id.code }} - {{ subpoena1?.infraction_id.description }}
+              </div>
+            </h4>
+            <div class="card-description">
+
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="price">
+              <h4>{{ subpoena1?.settings.date }}</h4>
+            </div>
+            <div class="stats">
+              <p class="card-category"><i class="material-icons">history_toggle_off</i>{{ subpoena1?.settings.hour_minute }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4">
+        <div class="card card-product">
+          <div class="card-header card-header-image" data-header-animation="true">
+            <a href="#pablo">
+              <img loading="lazy" *ngIf="subpoena2?.settings?.files[0]?.path" class="img" [src]="subpoena2?.settings?.files[0]?.path">
+              <img loading="lazy" *ngIf="!subpoena2?.settings?.files[0]?.path" class="img" src="../../../../assets/img/not-found.jpg">
+            </a>
+          </div>
+          <div class="card-body">
+            <div class="card-actions text-center">
+              <button mat-raised-button type="button" class="btn btn-danger btn-link fix-broken-card">
+                <i class="material-icons">build</i> Fix Header!
+              </button>
+            </div>
+            <h4 class="card-title">
+              <a href="#pablo">{{ subpoena2?.number_plate  }}</a>
+              <div class="card-description">
+                {{ subpoena2?.infraction_id.code }} - {{ subpoena2?.infraction_id.description }}
+              </div>
+            </h4>
+            <div class="card-description">
+
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="price">
+              <h4>{{ subpoena2?.settings.date }}</h4>
+            </div>
+            <div class="stats">
+              <p class="card-category"><i class="material-icons">history_toggle_off</i>{{ subpoena2?.settings.hour_minute }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-product">
+          <div class="card-header card-header-image" data-header-animation="true">
+            <a href="#pablo">
+              <img loading="lazy" *ngIf="subpoena3?.settings?.files[0]?.path" class="img" [src]="subpoena3?.settings?.files[0]?.path">
+              <img loading="lazy" *ngIf="!subpoena3?.settings?.files[0]?.path" class="img" src="../../../../assets/img/not-found.jpg">            </a>
+          </div>
+          <div class="card-body">
+            <div class="card-actions text-center">
+              <button mat-raised-button type="button" class="btn btn-danger btn-link fix-broken-card">
+                <i class="material-icons">build</i> Fix Header!
+              </button>
+            </div>
+            <h4 class="card-title">
+              <a href="#pablo">{{ subpoena3?.number_plate  }}</a>
+              <div class="card-description">
+                {{ subpoena3?.infraction_id.code }} - {{ subpoena3?.infraction_id.description }}
+              </div>
+            </h4>
+            <div class="card-description">
+
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="price">
+              <h4>{{ subpoena3?.settings.date }}</h4>
+            </div>
+            <div class="stats">
+              <p class="card-category"><i class="material-icons">history_toggle_off</i>{{ subpoena3?.settings.hour_minute }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> -->
+    <!-- End Top 3 last subpoenas created -->
+
+
+    <!-- Start top 5 infractores -->
+    <div class="row">
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-header card-header-primary card-header-icon">
+            <div class="card-icon">
+              <i class="material-icons">account_circle</i>
+            </div>
+            <h4 class="card-title">Top 5 Infractores</h4>
+          </div>
+          <div class="card-body">
+            <app-md-table [data]="tableData">
+            </app-md-table>
+            <!-- <div class="row">
+              <div class="col-md-6">
+
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-header card-header-primary card-header-icon">
+            <div class="card-icon">
+              <i class="material-icons">assignment</i>
+            </div>
+            <h4 class="card-title">Top 5 Infracciones</h4>
+          </div>
+          <div class="card-body">
+            <app-md-table [data]="tableData2">
+            </app-md-table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End top 5 infractores -->
+
+
+  </div>
+
+  <div class="container-fluid d-flex justify-content-center"  *ngIf="!showDashboard">
+    <img id="cars" src="../../../../assets/img/car3.gif" class="cards-fixed card-img-top" alt="no-dashboard">  </div>
+</div>

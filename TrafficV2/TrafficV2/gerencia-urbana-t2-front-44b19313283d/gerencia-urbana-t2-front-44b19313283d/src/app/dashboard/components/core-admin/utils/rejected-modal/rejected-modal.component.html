@@ -1,0 +1,90 @@
+<div class="modal4 fade4" id="myModal3" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" #myModal>
+    <div class="modal-dialog range-modal-dialog ">
+        <div class="modal-content">
+            <!-- Header modal -->
+            <div class="modal-header pt-2">
+                <button mat-button type="button" class="close" data-dismiss="modal2" aria-hidden="true" (click)="closeModal()">
+                    <i class="material-icons">clear</i>
+                </button>
+            </div>
+            <!-- Body modal -->
+            <div class="modal-body pt-0">
+                <div class="card-header card-header-primary card-header-icon">
+                    <div class="card-icon">
+                        <i class="material-icons">clear</i>
+                    </div>
+                    <h4 class="card-title">Acciones De Comparendo</h4>
+                </div>
+                <div class="form-row w-100 justify-content-center">
+                    <div class="col-sm-8 col-md-12 mx-2 my-3 d-flex justify-content-center">
+                        <img src="../../../../../../assets/img/delete.png" alt="delete" class="img-responsive">
+                    </div>
+                    <div  class="col-sm-8 col-md-12 mx-2 my-2 d-flex justify-content-center">
+                        <label class="font-28 font-weight-bold h3"> Confirmar Acción </label>
+                    </div>
+
+                    <div  class="col-sm-8 col-md-12 mx-2 my-2 d-flex justify-content-center">
+                        <label class="font-weight-normal h4">Para no imponer este comparendo debe seleccionar una de las opciones que lo justifican:  </label>
+                    </div>
+
+                    <div  class="col-sm-8 col-md-12 mx-2 my-2">
+                        <form [formGroup]="form">
+                            <!-- Start body form -->
+                    
+                            <div class="card-body padding-top">
+                    
+                                <mat-form-field class="example-full-width col-md-12"
+                                [ngClass]="{'has-success':validNameRoleRegister===true}">
+                                <mat-label>Causas</mat-label>
+                    
+                                <mat-select formControlName="selection" [errorStateMatcher]="matcher"
+                                    (ngModelChange)="roleNameValidationRegister($event)">
+                                    <mat-option *ngFor="let vL of rejectCauses" [value]="vL.id">
+                                        {{ vL.name | titlecase }}
+                                    </mat-option>
+                                </mat-select>
+                                <mat-error *ngIf="form.hasError('required')">
+                                    Campo <strong>required</strong>
+                                </mat-error>
+                            </mat-form-field>
+                    
+                            </div>
+                    
+                            <!-- End form -->
+                    
+                            <!-- Start footer form - button -->
+                            <div class="card-footer text-right d-flex">
+                                <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success"
+                                    (click)="roleSubmitForm(actionModal)" [disabled]="form.invalid">
+                                    Descartar comparendo
+                                </button>
+                    
+                                <button *ngIf="creation" class="btn btn-success w-100" type="button" disabled>
+                                    <span class="spinner-grow spinner-grow-sm" role="status" aria-hidden="true"></span>
+                                    Aguarda un momento...
+                                </button>
+                    
+                                <button *ngIf="!creation" mat-raised-button type="button" (click)="closeModal()" class="btn btn-danger"
+                                    data-dismiss="modal2">
+                                    Cancelar
+                                </button>
+                            </div>
+                            <!-- End footer - button -->
+                    
+                        </form>
+                    </div>
+
+                </div>
+
+                <!-- <section class="d-flex"> -->
+
+
+
+                <!-- </section> -->
+
+
+            </div>
+            <!-- End body modal -->
+        </div>
+    </div>
+</div>

@@ -1,0 +1,41 @@
+version: '3'
+
+services:
+  app:
+    build: 
+      context: .
+      target: ${ENV}
+      dockerfile: Dockerfile
+    
+    volumes:
+      - ./:/app
+      - /app/node_modules
+    
+    container_name: ${PROJECT_NAME}
+    ports:
+      - ${PORT}:${PORT}
+    environment:
+      HOST_DB: ${HOST_DB} 
+      PASSWORD_DB: ${PASSWORD_DB} 
+      USER_DB: ${USER_DB} 
+      NAME_DB: ${NAME_DB} 
+      PORT_DB: ${PORT_DB} 
+      SCHEMA_NAME: ${SCHEMA_NAME} 
+      TRAFFIC_V2: ${TRAFFIC_V2} 
+      PORT: ${PORT} 
+      API_SECRETARIES: ${API_SECRETARIES}
+      API_PARAMETROS: ${API_PARAMETROS}
+      API_PDF: ${API_PDF}
+      API_RUNT: ${API_RUNT}
+      API_RUNT_X_ID_RUNT_USER: ${API_RUNT_X_ID_RUNT_USER}
+      API_RUNT_X_IMEI: ${API_RUNT_X_IMEI}
+      JWT_SECRET_PUBLIC: ${JWT_SECRET_PUBLIC}
+      JWT_SECRET_PRIVATE: ${JWT_SECRET_PRIVATE}
+      GOAL_SUPOENA_DASHBOARD: ${GOAL_SUPOENA_DASHBOARD}
+      MOVILIZA_API: ${MOVILIZA_API}
+      CREATE_IN_MOVILIZA: ${CREATE_IN_MOVILIZA}
+      PASSWORD_MOVILIZA: ${PASSWORD_MOVILIZA}
+      SECRETARIE_MOVILIZA: ${SECRETARIE_MOVILIZA}
+      ORGANIZAMO_MOVILIZA: ${ORGANIZAMO_MOVILIZA}
+      USER_MOVILIZA: ${USER_MOVILIZA}
+      DIVIPO_MOVILIZA: ${DIVIPO_MOVILIZA}

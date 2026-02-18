@@ -1,0 +1,46 @@
+<!-- <div style="z-index: 20000; position: relative; color: red;">IDLE_STATE: {{idleState}}, COUNTDOWN: {{countdown}}, LAST_PING: {{lastPing | date}}</div> -->
+<app-loader *ngIf="onload"></app-loader>
+<router-outlet></router-outlet>
+
+<div *ngIf="outOfPrincipalPages"  class="modal" [ngStyle]="{'display': modalState ? 'none': 'block'}" id="myModal" tabindex="-1" role="dialog" [attr.data-keyboard]="" [attr.data-backdrop]="" aria-labelledby="myModalLabel" aria-hidden="true" #myModal>
+    <div class="modal-dialog" [ngClass]="">
+        <div class="modal-content" [ngClass]="">
+            <!-- Header modal -->
+            <div class="modal-header pt-2">
+            </div>
+            <!-- Body modal -->
+            <div class="modal-body pt-0">
+                <div class="d-flex align-items-center flex-column">
+                    <p style="text-align: center;">Cierre automático de sesión en: </p>
+                    <h1>{{countdown}}</h1>
+                    <p style="text-align: center;">¿Quieres continuar en línea?</p>
+                    <!-- <ng-container #forms></ng-container> -->
+                    <div class="d-flex">
+                        <button (click)="eventoClickNo($event)" mat-button type="button" class="btn btn-outline-danger p-2" data-dismiss="modal" aria-hidden="true" id="closeModal">
+                            <i class="material-icons">clear</i> No
+                        </button>
+                        <button (click)="eventoClickYes($event)" mat-button type="button" class="btn btn-success p-2" data-dismiss="modal" aria-hidden="true" id="closeModal">
+                            <i class="material-icons">check</i> Sí
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+            <!-- End body modal -->
+        </div>
+    </div>
+</div>
+
+<!-- <div *ngIf="(idleState === 'TIMED_OUT') && auxModal" class="modal" [ngStyle]="{'display': modalState ? 'none': 'block'}" id="myModal" tabindex="-1" role="dialog" [attr.data-keyboard]="" [attr.data-backdrop]="" aria-labelledby="myModalLabel" aria-hidden="true" #myModal>
+    <div class="modal-dialog" [ngClass]="">
+        <div class="modal-content" [ngClass]="">
+            <div class="modal-header pt-2">
+            </div>
+            <div class="modal-body pt-0">
+                <div class="d-flex align-items-center flex-column">
+                    <p style="text-align: center;">Sesión terminada por inactividad.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> -->

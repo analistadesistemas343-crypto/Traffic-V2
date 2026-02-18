@@ -1,0 +1,76 @@
+<div class="main-content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+
+
+                    <div class="card-header card-header-primary card-header-icon">
+                        <div class="card-icon">
+                            <i class="material-icons">change_circle</i>
+                        </div>
+                        <h4 class="card-title">Desbloqueo de comparendos</h4>
+                    </div>
+
+
+                    <!-- start content-->
+                    <div class="card-body">
+                        <div class="toolbar">
+                            <!-- <button *ngIf="crearAction" mat-raised-button class="btn btn-primary btn-raised btn-round" data-toggle="modal" data-target="#myModal" (click)="loadComponent('create')">
+                                <i class="material-icons">add_circle</i>
+                                <span class="ml-2">Agregar Rango</span>
+                            </button> -->
+
+
+                        </div>
+
+                        <!-- Init table -->
+
+                        <div class="example-container mat-elevation-z8 mt-2">
+                            <div class="d-flex justify-content-center p-3">
+                                <form [formGroup]="form" class="d-flex flex-column" style="width: 500px;">
+                                    <div class="card-body padding-top row g-3 p-3">
+
+                                        <!-- field initial_range -->
+                                        <mat-form-field class="example-full-width col-md-12 p-3">
+                                            <input type="number" min="0" matInput placeholder="ID comparendo"
+                                            formControlName="id_subpoena">
+                                        </mat-form-field>
+
+                                    </div>
+
+                                    <div class="card-footer text-right">
+                                        <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success w-100"
+                                            (click)="changeStatus()" [disabled]="form.invalid">
+                                            Liberar comparendo
+                                        </button>
+                                
+                                        <button *ngIf="creation" class="btn btn-success w-100" type="button" disabled>
+                                            <output class="spinner-grow spinner-grow-sm" aria-hidden="true"></output>
+                                            Aguarda un momento...
+                                        </button>
+                                
+                                    </div>
+
+                                </form>
+                            </div>
+                            <!-- <div class="row">
+                                <div class="col-md-6">
+                                    <input type="text">
+                                </div>
+                            </div> -->
+
+                        </div>
+                        <!-- end table -->
+
+
+                    </div>
+                    <!-- end content-->
+                </div>
+                <!--  end card  -->
+            </div>
+            <!-- end col-md-12 -->
+        </div>
+        <!-- end row -->
+    </div>
+</div>

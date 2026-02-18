@@ -1,0 +1,393 @@
+<!-- start form to secretaries -->
+<form [formGroup]="form" class="d-flex flex-column" *ngIf="componentRender === 'secretaries'">
+
+    <!-- Start header -->
+    <div class="card-header card-header-primary card-header-icon">
+        <div class="card-icon">
+            <i class="material-icons">apartment</i>
+        </div>
+        <h4 class="card-title">{{ headerModal }}</h4>
+    </div>
+    <!-- End header -->
+
+    <!-- Start body form -->
+
+    <div class="card-body padding-top pt-5 row g-3">
+
+        <!-- field name -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Nombres" [errorStateMatcher]="matcher" formControlName="name"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field Direccion -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Direccion" [errorStateMatcher]="matcher" formControlName="address"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field nit -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Nit" [errorStateMatcher]="matcher" formControlName="nit"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field city -->
+        <mat-form-field class="example-full-width col-md-6 p-4">
+            <mat-label>Ciudad</mat-label>
+            <input type="text" matInput formControlName="city" required [matAutocomplete]="autoGroup">
+            <mat-autocomplete #autoGroup="matAutocomplete">
+                <mat-optgroup *ngFor="let group of stateGroupOptions | async" [label]="group.letter">
+                    <mat-option *ngFor="let name of group.names" [value]="name">
+                        {{name}}
+                    </mat-option>
+                </mat-optgroup>
+            </mat-autocomplete>
+        </mat-form-field>
+
+        <!-- field email_1 -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="email" matInput placeholder="Correo Electrónico" [errorStateMatcher]="matcher"
+                formControlName="email_1" (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field email_2 -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="email" matInput placeholder="Correo Electrónico 2" [errorStateMatcher]="matcher"
+                formControlName="email_2" (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field page -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="url" matInput placeholder="
+            Pagina" [errorStateMatcher]="matcher" formControlName="page"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field days_attentions -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="
+            Dias de Atencion" [errorStateMatcher]="matcher" formControlName="days_attentions"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field working_hours_am -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="
+            Horario Atencion Mañana" [errorStateMatcher]="matcher" formControlName="working_hours_am"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field working_hours_pm -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="
+            Horario Atencion Tarde" [errorStateMatcher]="matcher" formControlName="working_hours_pm"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field phone -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="tel" matInput placeholder="
+            Teléfono" [errorStateMatcher]="matcher" formControlName="phone"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field comparecer -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="
+            Comparecer" [errorStateMatcher]="matcher" formControlName="comparecer"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+
+
+        <!-- Start files inputs -->
+        <div class="row p-4">
+            <div class="col-md-6 col-sm-4">
+                <mat-label>Logo</mat-label>
+                <div class="fileinput fileinput-new text-center" data-provides="fileinput">
+                    <div class="fileinput-new thumbnail">
+                        <img [src]="imagePathLogo" alt="...">
+
+                    </div>
+                    <div class="fileinput-preview fileinput-exists thumbnail"></div>
+                    <div>
+                        <span class="btn btn-rose btn-round btn-file">
+                            <span class="fileinput-new">Selecciona la imagen</span>
+                            <span class="fileinput-exists">Cargar</span>
+                            <input type="file" name="..." (change)="onFileChange($event, 'logo')" id="firma" />
+                        </span>
+                        <a href="#pablo" class="btn btn-danger btn-round fileinput-exists" data-dismiss="fileinput"
+                            (click)="responseA('logo')"><i class="fa fa-times"></i> Remover</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-6 col-sm-4">
+                <mat-label>Logo de entidades</mat-label>
+                <div class="fileinput fileinput-new text-center" data-provides="fileinput">
+                    <div class="fileinput-new thumbnail">
+                        <img [src]="imagePathEntity" alt="...">
+
+                    </div>
+                    <div class="fileinput-preview fileinput-exists thumbnail"></div>
+                    <div>
+                        <span class="btn btn-rose btn-round btn-file">
+                            <span class="fileinput-new">Selecciona la imagen</span>
+                            <span class="fileinput-exists">Cargar</span>
+                            <input type="file" name="..." (change)="onFileChange($event, 'entity')" id="firma" />
+                        </span>
+                        <a href="#pablo" class="btn btn-danger btn-round fileinput-exists" data-dismiss="fileinput"
+                            (click)="responseA('entity')"><i class="fa fa-times"></i> Remover</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- End files inputs -->
+
+    </div>
+
+    <div *ngIf="actionModal !== 'edit'" style="margin-left: 1rem;" class="category form-category">* Required fields
+    </div>
+
+    <!-- End form -->
+
+    <!-- Start footer form - button -->
+    <div class="card-footer text-right">
+        <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success"
+            (click)="roleSubmitForm(actionModal)" [disabled]="form.invalid || !val">
+            {{ buttonFooterModal }}
+        </button>
+
+        <button *ngIf="creation" class="btn btn-success w-100" type="button" disabled>
+            <span class="spinner-grow spinner-grow-sm" role="status" aria-hidden="true"></span>
+            Cargando Archivos
+        </button>
+
+        <button *ngIf="!creation" mat-raised-button type="button" (click)="clickCancel()" class="btn btn-danger"
+            data-dismiss="modal">Cancelar
+        </button>
+
+    </div>
+    <!-- End footer - button -->
+
+</form>
+<!-- end form to secretaries -->
+
+<!-- start form to infractions -->
+<form [formGroup]="form" class="d-flex flex-column" *ngIf="componentRender === 'infractions'">
+
+    <!-- Start header -->
+    <div class="card-header card-header-primary card-header-icon">
+        <div class="card-icon">
+            <i class="material-icons">assignment_late</i>
+        </div>
+        <h4 class="card-title">{{ headerModal }}</h4>
+    </div>
+    <!-- End header -->
+
+    <!-- Start body form -->
+
+    <div class="card-body padding-top pt-5 row g-3">
+
+        <!-- field code -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Codigo" [errorStateMatcher]="matcher" formControlName="code"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field description -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Descripcion" [errorStateMatcher]="matcher"
+                formControlName="description" (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field value -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Valor" [errorStateMatcher]="matcher" formControlName="value"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field interval_days -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Intervalo de dias" [errorStateMatcher]="matcher"
+                formControlName="interval_days" (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- toogle status -->
+        <div class="togglebutton col-md-6 p-4">
+            <label>
+                <input type="checkbox" formControlName="status">
+                <span class="toggle"></span>
+                Estado
+            </label>
+        </div>
+
+    </div>
+
+    <div *ngIf="actionModal !== 'edit'" style="margin-left: 1rem;" class="category form-category">* Required fields
+    </div>
+
+    <!-- End form -->
+
+    <!-- Start footer form - button -->
+    <div class="card-footer text-right">
+        <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success"
+            (click)="roleSubmitForm(actionModal)" [disabled]="form.invalid || !val">
+            {{ buttonFooterModal }}
+        </button>
+
+        <button *ngIf="creation" class="btn btn-success w-100" type="button" disabled>
+            <span class="spinner-grow spinner-grow-sm" role="status" aria-hidden="true"></span>
+            Aguarda un momento...
+        </button>
+
+        <button *ngIf="!creation" mat-raised-button type="button" (click)="clickCancel()" class="btn btn-danger"
+            data-dismiss="modal">Cancelar
+        </button>
+
+    </div>
+    <!-- End footer - button -->
+
+</form>
+<!-- end form to infractions -->
+
+<!-- start form to whiteList -->
+<form [formGroup]="form" class="d-flex flex-column" *ngIf="componentRender === 'whiteList'">
+
+    <!-- Start header -->
+    <div class="card-header card-header-primary card-header-icon">
+        <div class="card-icon">
+            <i class="material-icons">grading</i>
+        </div>
+        <h4 class="card-title">{{ headerModal }}</h4>
+    </div>
+    <!-- End header -->
+
+    <!-- Start body form -->
+
+    <div class="card-body padding-top pt-5 row g-3">
+
+        <!-- field plate -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Placa" [errorStateMatcher]="matcher" formControlName="plate"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field city -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <mat-label>Ciudad</mat-label>
+
+            <mat-select formControlName="secretarie_id" [errorStateMatcher]="matcher"
+                (ngModelChange)="roleNameValidationRegister($event)">
+                <mat-option *ngFor="let secretarie of secretariesToFrom" [value]="secretarie.id">
+                    {{ secretarie.nameDb }}
+                </mat-option>
+            </mat-select>
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field observation -->
+        <mat-form-field class="example-full-width col-md-12 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Observacion" [errorStateMatcher]="matcher"
+                formControlName="observation" (ngModelChange)="roleNameValidationRegister($event)">
+        </mat-form-field>
+
+    </div>
+
+    <div *ngIf="actionModal !== 'edit'" style="margin-left: 1rem;" class="category form-category">* Required fields
+    </div>
+
+    <!-- End form -->
+
+    <!-- Start footer form - button -->
+    <div class="card-footer text-right">
+        <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success"
+            (click)="roleSubmitForm(actionModal)" [disabled]="form.invalid || !val">
+            {{ buttonFooterModal }}
+        </button>
+
+        <button *ngIf="creation" class="btn btn-success w-100" type="button" disabled>
+            <span class="spinner-grow spinner-grow-sm" role="status" aria-hidden="true"></span>
+            Aguarda un momento...
+        </button>
+
+        <button *ngIf="!creation" mat-raised-button type="button" (click)="clickCancel()" class="btn btn-danger"
+            data-dismiss="modal">Cancelar
+        </button>
+
+    </div>
+    <!-- End footer - button -->
+
+</form>
+<!-- end form to whiteList -->

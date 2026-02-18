@@ -1,0 +1,286 @@
+<div class="main-content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+
+
+                    <div class="card-header card-header-primary card-header-icon">
+                        <div class="card-icon">
+                            <i class="material-icons">straighten</i>
+                        </div>
+                        <h4 class="card-title">Rango {{ idRange }} </h4>
+                    </div>
+
+                    <!-- start content-->
+                    <div class="card-body">
+
+                        <div class="toolbar d-flex align-items-center justify-content-evenly">
+
+                            <div >
+                                <table class="table table-responsive table-sm borderless">
+                                    <tbody>
+                                        <tr>
+                                            <td>Rango Inicial:</td>
+                                            <td>{{ initialRange }}</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Rango Final:</td>
+                                            <td>{{ endRange }}</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Ciudad:</td>
+                                            <td>{{ city }}</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Números usados:</td>
+                                            <td>{{ usedRagesTotal }}</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Números sin usar:</td>
+                                            <td>{{ notusedRagesTotal }}</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Números excluidos:</td>
+                                            <td>{{ excludedRanges }}</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Total números:</td>
+                                            <td>{{ totalRanges }}</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Sin Bloqueo:</td>
+                                            <td>
+                                                <form [formGroup]="form2">
+                                                    <div class="togglebutton">
+                                                        <label>
+                                                            <input type="checkbox" formControlName="blocked" id="blocked_id" (click)="doAction($event)">
+                                                            <span class="toggle"></span>
+                                                        </label>
+                                                    </div>
+                                                </form>
+
+                                            </td>
+                                        </tr>
+
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="card">
+                                    <div class="card-header">
+                                        <h4 class="card-title">Crear Exclusion</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <div id="accordion" role="tablist">
+                                            <div class="card-collapse">
+                                                <div class="card-header padding-top-0" role="tab" id="headingOne">
+                                                    <h5 class="mb-0">
+                                                        <a data-toggle="collapse" href="#collapseOne"
+                                                            aria-expanded="true" aria-controls="collapseOne"
+                                                            class="collapsed">
+                                                            Crear Nueva Exclusion
+                                                            <i class="material-icons">keyboard_arrow_down</i>
+                                                        </a>
+                                                    </h5>
+                                                </div>
+                                                <div id="collapseOne" class="collapse" role="tabpanel"
+                                                    aria-labelledby="headingOne" data-parent="#accordion" style="">
+                                                    <div class="card-body p-1">
+                                                        <form [formGroup]="form" class="d-flex flex-column">
+                                                            <div class="card-body padding-top row g-3 p-1">
+
+                                                                <!-- field initial_range -->
+                                                                <mat-form-field class="example-full-width col-md-12 p-1">
+                                                                    <input type="text" matInput placeholder="Rango Inicial"
+                                                                    formControlName="initial_range">
+                                                                </mat-form-field>
+                                                        
+                                                                <!-- field end_range -->
+                                                                <mat-form-field class="example-full-width col-md-12 p-1">
+                                                                    <input type="text" matInput placeholder="Rango Final" formControlName="end_range">
+                                                                </mat-form-field>
+
+                                                            </div>
+
+                                                            <div class="card-footer text-right">
+                                                                <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success w-100"
+                                                                    (click)="roleSubmitForm(actionModal)" [disabled]="form.invalid || !val">
+                                                                    Crear
+                                                                </button>
+                                                        
+                                                                <button *ngIf="creation" class="btn btn-success w-100" type="button" disabled>
+                                                                    <span class="spinner-grow spinner-grow-sm" role="status" aria-hidden="true"></span>
+                                                                    Aguarda un momento...
+                                                                </button>
+                                                        
+                                                            </div>
+
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Init table -->
+
+                        <!-- start table excludes ranges  -->
+                        <div class="example-container mat-elevation-z8 mt-2">
+                            <div class="example-table-container">
+
+                                <!-- init table-fields -->
+
+                                <table mat-table [dataSource]="dataSourceRangesExcludes" matSort class="example-table"
+                                    aria-describedby="Tabla de rangos">
+                                <!-- TODO veriifcar los heades para cada tabla -->
+                                    <!-- id Column -->
+                                    <ng-container matColumnDef="item-description">
+                                        <th mat-header-cell *matHeaderCellDef> Exclusiones del rango </th>
+                                    </ng-container>
+                                    <ng-container matColumnDef="id">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by number" disableClear>
+                                            Id </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.id}} </td>
+                                    </ng-container>
+                                    <ng-container matColumnDef="number">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by number" disableClear>
+                                            Numero </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.number}} </td>
+                                    </ng-container>
+
+                                    <ng-container matColumnDef="created">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by created" disableClear>
+                                            Creado </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.created | date:"MM/dd/yyyy" }}
+                                        </td>
+                                    </ng-container>
+
+
+                                    <tr mat-header-row *matHeaderRowDef="displayedColumnsRangesExcludes; sticky: true"></tr>
+                                    <tr mat-row *matRowDef="let row; columns: displayedColumnsRangesExcludes;">
+                                    </tr>
+                                    <tr mat-header-row *matHeaderRowDef="['item-description']"
+                                    class="example-second-header-row">
+                                </tr>
+                                </table>
+
+                                <!-- end table-fields -->
+                            </div>
+                            <mat-paginator #paginator2 [length]="totalDataExcludes" [pageSizeOptions]="pageSizesRanges"
+                            showFirstLastButtons>
+                            </mat-paginator>
+                        </div>
+                        <!-- end table excludes ranges  -->
+
+
+
+                        <!-- start table ranges  -->
+
+                        <div class="example-container mat-elevation-z8 mt-2">
+
+                            <div class="example-table-container">
+
+                                <!-- init table-fields -->
+
+                                <table mat-table [dataSource]="dataSourceRanges" matSort class="example-table"
+                                    aria-describedby="Tabla de rangos">
+
+                                    <!-- id Column -->
+                                    <ng-container matColumnDef="id">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by number" disableClear>
+                                            Id </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.id}} </td>
+                                    </ng-container>
+                                    <ng-container matColumnDef="number">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by number" disableClear>
+                                            Numero </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.number}} </td>
+                                    </ng-container>
+
+                                    <ng-container matColumnDef="used">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by used" class="text-center">
+                                            Usado
+                                        </th>
+                                        <td mat-cell *matCellDef="let element">
+                                            <p class="text-center max-fix"
+                                                [ngClass]="!element.used? 'border border-danger':'border border-success'">
+                                                <strong *ngIf="!element.used">Sin usar</strong>
+                                                <strong *ngIf="element.used">Usado</strong>
+                                            </p>
+                                        </td>
+                                    </ng-container>
+
+                                    <ng-container matColumnDef="excluded">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by excluded" class="text-center">
+                                            Excluido
+                                        </th>
+                                        <td mat-cell *matCellDef="let element">
+                                            <p class="text-center max-fix"
+                                                [ngClass]="!element.excluded? 'border border-info':'border border-danger'">
+                                                <strong *ngIf="!element.excluded">Sin Excluir</strong>
+                                                <strong *ngIf="element.excluded">Excluido</strong>
+                                            </p>
+                                        </td>
+                                    </ng-container>
+
+                                    <ng-container matColumnDef="id_comparendo">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by id_comparendo" disableClear>
+                                            Id Comparendo </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.id_comparendo}} </td>
+                                    </ng-container>
+
+                                    <ng-container matColumnDef="created">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by created" disableClear>
+                                            Creado </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.created | date:"MM/dd/yyyy" }}
+                                        </td>
+                                    </ng-container>
+
+
+                                    <tr mat-header-row *matHeaderRowDef="displayedColumnsRanges; sticky: true"></tr>
+                                    <tr mat-row *matRowDef="let row; columns: displayedColumnsRanges;">
+                                    </tr>
+                                </table>
+
+                                <!-- end table-fields -->
+                            </div>
+                            <mat-paginator #paginator [length]="totalDataRanges" [pageSizeOptions]="pageSizesRanges"
+                            showFirstLastButtons>
+                            </mat-paginator>
+                        </div>
+                        <!-- end table ranges  -->
+
+
+                        <!-- end table -->
+
+
+                    </div>
+                    <!-- end content-->
+                </div>
+                <!--  end card  -->
+            </div>
+            <!-- end col-md-12 -->
+        </div>
+        <!-- end row -->
+    </div>
+</div>

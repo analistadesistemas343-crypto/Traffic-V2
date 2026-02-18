@@ -1,0 +1,146 @@
+service: micro-comparendos-v2
+
+useDotenv: true
+
+frameworkVersion: '3'
+
+package:
+  excludeDevDependencies: true
+  exclude:
+    - src/**
+    - .serverless/**
+    - .vscode/**
+    - db/**
+    - .serverless/**
+
+plugins:
+  # - 'serverless-plugin-typescript'
+  - serverless-offline
+  - serverless-jetpack
+  - serverless-plugin-optimize
+  # - serverless-plugin-common-excludes
+  # - serverless-plugin-include-dependencies
+  
+provider:
+  name: aws
+  runtime: nodejs18.x
+  environment:
+    ENV: ${env:ENV}
+    HOST_DB: ${env:HOST_DB}
+    PASSWORD_DB: ${env:PASSWORD_DB}
+    USER_DB: ${env:USER_DB}
+    NAME_DB: ${env:NAME_DB}
+    PORT_DB: ${env:PORT_DB}
+    SCHEMA_NAME: ${env:SCHEMA_NAME}
+
+    TRAFFIC_V2: ${env:TRAFFIC_V2}
+    API_UPLOAD: ${env:API_UPLOAD}
+    TRAFFIC_MICRO_USER: ${env:TRAFFIC_MICRO_USER}
+    TRAFFIC_MICRO_LOGIN: ${env:TRAFFIC_MICRO_LOGIN}
+    TRAFFIC_MICRO_UPLOAD: ${env:TRAFFIC_MICRO_UPLOAD}
+    PORT: ${env:PORT}
+    API_RUNT: ${env:API_RUNT}
+    API_CORE: ${env:API_CORE}
+    API_RUNT_X_ID_RUNT_USER: ${env:API_RUNT_X_ID_RUNT_USER}
+    API_RUNT_X_IMEI: ${env:API_RUNT_X_IMEI}
+    JWT_SECRET_PUBLIC: ${env:JWT_SECRET_PUBLIC}
+    JWT_SECRET_PRIVATE: ${env:JWT_SECRET_PRIVATE}
+
+  architecture: arm64
+  stage: dev
+  region: us-east-1
+  memorySize: 2048
+  logRetentionInDays: 1
+  timeout: 30  	
+  logs:
+    restApi: false
+
+
+functions:
+  api:
+    handler: dist/lambda.handler
+    events:
+      - http:
+          method: POST
+          path: /api/cameras
+      - http:
+          method: GET
+          path: /api/cameras
+      - http:
+          method: GET
+          path: /api/cameras/:id
+      - http:
+          method: GET
+          path: /api/cameras/user_form/data
+      - http:
+          method: PATCH
+          path: /api/cameras/:id
+      - http:
+          method: POST
+          path: /api/infracciones
+      - http:
+          method: GET
+          path: /api/infracciones
+      - http:
+          method: GET
+          path: /api/infracciones/:id
+      - http:
+          method: PATCH
+          path: /api/infracciones/:id
+      - http:
+          method: GET
+          path: /api/parameters
+      - http:
+          method: POST
+          path: /api/rango
+      - http:
+          method: GET
+          path: /api/rango
+      - http:
+          method: GET
+          path: /api/rango/:id
+      - http:
+          method: PATCH
+          path: /api/rango/:id/status
+      - http:
+          method: PATCH
+          path: /api/rango/:id/update_range
+      - http:
+          method: POST
+          path: /api/secretarias
+      - http:
+          method: PATCH
+          path: /api/secretarias/:nit
+      - http:
+          method: GET
+          path: /api/secretarias
+      - http:
+          method: GET
+          path: /api/secretarias/:id
+      - http:
+          method: GET
+          path: /api/secretarias/user_form/data
+      - http:
+          method: PATCH
+          path: /api/secretarias/:id/mod
+      - http:
+          method: POST
+          path: /api/whitelist
+      - http:
+          method: GET
+          path: /api/whitelist
+      - http:
+          method: GET
+          path: /api/whitelist/:id
+      - http:
+          method: PATCH
+          path: /api/whitelist/:id
+      - http:
+          method: POST
+          path: /api/consultas/runt
+      - http:
+          method: POST
+          path: /api/consultas/internas
+      - http:
+          method: ANY
+          path: '{proxy+}'

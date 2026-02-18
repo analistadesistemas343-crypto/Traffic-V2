@@ -1,0 +1,21 @@
+<div class="modal fade" [ngStyle]="{'display': closeModale ? 'none': 'block'}" id="myModal" tabindex="-1" role="dialog" [attr.data-keyboard]="dataKeyboard" [attr.data-backdrop]="dataBackdrop" aria-labelledby="myModalLabel" aria-hidden="true" #myModal>
+    <div class="modal-dialog" [ngClass]="{ 'range-modal-dialog': componentRender === 'ranges_edit', 'subpoena-modal-dialog': componentRender === 'subpoena_edit', 'subpoena-by-certify-modal-dialog': componentRender === 'subpoenaByCertify_edit', 'subpoena-certified-modal-dialog': componentRender === 'subpoenaCerified_edit' }">
+        <div class="modal-content" [ngClass]="{ 'camera-modal-modify': componentRender === 'cameras', 'range-dashboard-modal-modify': componentRender === 'ranges_edit', 'subpoena-dashboard-modal-modify': componentRender === 'subpoena_edit', 'subpoena-by-certify-dashboard-modal-modify': componentRender === 'subpoenaByCertify_edit', 'subpoena-certified-dashboard-modal-modify': componentRender === 'subpoenaCerified_edit' }">
+            <!-- Header modal -->
+            <div class="modal-header pt-2">
+                <button (click)="eventoClick($event)" mat-button type="button" class="close" data-dismiss="modal" aria-hidden="true" id="closeModal">
+                    <i class="material-icons">clear</i>
+                </button>
+            </div>
+            <!-- Body modal -->
+            <div class="modal-body pt-0">
+                <div class="card">
+                    <ng-container #forms></ng-container>
+                </div>
+            </div>
+            <!-- End body modal -->
+        </div>
+    </div>
+</div>
+
+

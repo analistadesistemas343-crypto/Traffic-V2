@@ -1,0 +1,26 @@
+version: '3'
+
+services:
+  app:
+    build: 
+      context: .
+      target: ${ENV}
+      dockerfile: Dockerfile
+    
+    volumes:
+      - ./:/app
+      - /app/node_modules
+    
+    container_name: ${PROJECT_NAME}
+    ports:
+      - ${PORT}:${PORT}
+    environment:
+      AMAZON_REGION: ${AMAZON_REGION}
+      AMAZON_KEY: ${AMAZON_KEY}
+      AMAZON_SECRET_KEY: ${AMAZON_SECRET_KEY}
+      BUCKET_NAME: ${BUCKET_NAME}
+      BUCKET_NAME_COMPARENDOS: ${BUCKET_NAME_COMPARENDOS}
+      PORT: ${PORT}
+      PROJECT_NAME: ${PROJECT_NAME}
+      TRAFFIC_V2: ${TRAFFIC_V2}
+      TRAFFIC_V2_CLOUD: ${TRAFFIC_V2_CLOUD}

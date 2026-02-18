@@ -1,0 +1,117 @@
+<div class="main-content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+
+
+                    <div class="card-header card-header-primary card-header-icon">
+                        <div class="card-icon">
+                            <i class="material-icons">engineering</i>
+                        </div>
+                        <h4 class="card-title">Roles</h4>
+                    </div>
+
+
+
+                    <div class="card-body">
+                        <div class="toolbar">
+                            <button *ngIf="crearAction" mat-raised-button class="btn btn-primary btn-raised btn-round" data-toggle="modal" data-target="#myModal" (click)="loadComponent('create')">
+                                <i class="material-icons">add_circle</i>
+                                <span class="ml-2">Agregar Rol</span>
+                            </button>
+
+
+                            
+                        </div>
+
+                        <!-- Init table -->
+
+                        <div class="example-container mat-elevation-z8 mt-2">
+
+                            <div class="example-loading-shade" *ngIf="isLoadingResults || isRateLimitReached">
+                                <mat-spinner *ngIf="isLoadingResults"></mat-spinner>
+                                <div class="example-rate-limit-reached" *ngIf="isRateLimitReached">
+                                    Estamos procesando la infomacion...
+                                </div>
+                            </div>
+
+                            <div class="example-table-container">
+
+                                <table mat-table [dataSource]="dataSource" matSort class="example-table"
+                                    (matSortChange)="liveAnnouncements.announceSortChange($event)" aria-describedby="Tabla de roles">
+
+                                    <!-- id Column -->
+                                    <ng-container matColumnDef="id">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by number" disableClear>
+                                            {{ displayedColumns[0] | uppercase }} </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.id}} </td>
+                                    </ng-container>
+
+                                    <!-- Nombre Column -->
+                                    <ng-container matColumnDef="Nombre">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by Nombre">
+                                            {{ displayedColumns[1] | titlecase }}
+                                        </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.Nombre}} </td>
+                                    </ng-container>
+
+                                    <!-- Estatus Column -->
+                                    <ng-container matColumnDef="Estatus">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by Estatus" class="text-center">
+                                            {{ displayedColumns[2] | titlecase }}
+                                        </th>
+                                        <td mat-cell *matCellDef="let element">
+                                            <p class="text-center"
+                                                [ngClass]="!element.status? 'border border-danger':'border border-success'">
+                                                <strong>{{ element.Estatus }}</strong>
+                                            </p>
+                                        </td>
+                                    </ng-container>
+
+                                    <!-- Acciones Column -->
+                                    <ng-container matColumnDef="Acciones">
+                                        <th mat-header-cell *matHeaderCellDef class="text-center">
+                                            Acciones
+                                        </th>
+
+                                        <!-- buttons actions - edit rol, edit actions, delete rol(change status) -->
+                                        <td mat-cell *matCellDef="let element" class="text-center">
+
+                                            <button *ngIf="editarAction" mat-raised-button class="btn btn-info btn-sm" data-toggle="modal" data-target="#myModal" (click)="loadComponent('edit', element)">
+                                                <i class="material-icons">edit</i>
+                                            </button>
+                                            
+                                        </td>
+                                    </ng-container>
+
+                                    <tr mat-header-row *matHeaderRowDef="displayedColumns; sticky: true"></tr>
+                                    <tr mat-row *matRowDef="let row; columns: displayedColumns;" 
+                                    ></tr>
+                                </table>
+
+                            </div>
+                        </div>
+
+                        <mat-paginator #paginator [length]="totalData" [pageSizeOptions]="pageSizes"
+                            showFirstLastButtons></mat-paginator>
+
+                        <!-- end table -->
+
+
+                    </div>
+                    <!-- end content-->
+                </div>
+                <!--  end card  -->
+            </div>
+            <!-- end col-md-12 -->
+        </div>
+        <!-- end row -->
+    </div>
+</div>
+
+<ng-container #modal></ng-container>
+

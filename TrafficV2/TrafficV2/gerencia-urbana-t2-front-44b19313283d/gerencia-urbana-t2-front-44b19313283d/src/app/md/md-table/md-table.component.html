@@ -1,0 +1,26 @@
+
+  <div class="content table-responsive">
+    <table class="table">
+      <thead>
+        <tr>
+          <th *ngFor="let header of data?.headerRow">
+            {{header}}
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr *ngFor="let row of data?.dataRows">
+            <td class="text-left">
+                {{row[0]}}
+            </td>
+            <td class="text-left">
+                {{row[1]}}
+            </td>
+            <td class="text-left">
+                {{row[2]}}
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+  </div>

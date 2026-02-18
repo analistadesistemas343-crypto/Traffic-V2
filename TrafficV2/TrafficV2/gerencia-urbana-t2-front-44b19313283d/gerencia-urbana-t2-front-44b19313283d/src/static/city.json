@@ -1,0 +1,194 @@
+[
+    {
+        "id": 5,
+        "departamento": "Antioquia",
+        "lat": 7,
+        "lng": -75.5
+    },
+    {
+        "id": 8,
+        "departamento": "Atlántico",
+        "lat": 10.75,
+        "lng": -75
+    },
+    {
+        "id": 13,
+        "departamento": "Bolivar",
+        "lat": 9,
+        "lng": -74.3333
+    },
+    {
+        "id": 15,
+        "departamento": "Boyacá",
+        "lat": 5.5,
+        "lng": -72.5
+    },
+    {
+        "id": 17,
+        "departamento": "Caldas",
+        "lat": 5.25,
+        "lng": -75.5
+    },
+    {
+        "id": 18,
+        "departamento": "Caquetá",
+        "lat": 1,
+        "lng": -74
+    },
+    {
+        "id": 19,
+        "departamento": "Cauca",
+        "lat": 2.5,
+        "lng": -76.8333
+    },
+    {
+        "id": 20,
+        "departamento": "Cesar",
+        "lat": 9.33333,
+        "lng": -73.5
+    },
+    {
+        "id": 23,
+        "departamento": "Córdoba",
+        "lat": 8.33333,
+        "lng": -75.6667
+    },
+    {
+        "id": 25,
+        "departamento": "Cundinamarca",
+        "lat": 5,
+        "lng": -74.1667
+    },
+    {
+        "id": 27,
+        "departamento": "Chocó",
+        "lat": 6,
+        "lng": -77
+    },
+    {
+        "id": 41,
+        "departamento": "Huila",
+        "lat": 2.5,
+        "lng": -75.75
+    },
+    {
+        "id": 44,
+        "departamento": "La Guajira",
+        "lat": 11.5,
+        "lng": -72.5
+    },
+    {
+        "id": 47,
+        "departamento": "Magdalena",
+        "lat": 10,
+        "lng": -74.5
+    },
+    {
+        "id": 50,
+        "departamento": "Meta",
+        "lat": 3.5,
+        "lng": -73
+    },
+    {
+        "id": 52,
+        "departamento": "Nariño",
+        "lat": 1.5,
+        "lng": -78
+    },
+    {
+        "id": 54,
+        "departamento": "Norte de Santander",
+        "lat": 8,
+        "lng": -73
+    },
+    {
+        "id": 63,
+        "departamento": "Quindío",
+        "lat": 4.5,
+        "lng": -75.6667
+    },
+    {
+        "id": 66,
+        "departamento": "Risaralda",
+        "lat": 5,
+        "lng": -76
+    },
+    {
+        "id": 68,
+        "departamento": "Santander",
+        "lat": 7,
+        "lng": -73.25
+    },
+    {
+        "id": 70,
+        "departamento": "Sucre",
+        "lat": 9,
+        "lng": -75
+    },
+    {
+        "id": 73,
+        "departamento": "Tolima",
+        "lat": 3.75,
+        "lng": -75.25
+    },
+    {
+        "id": 76,
+        "departamento": "Valle del Cauca",
+        "lat": 3.75,
+        "lng": -76.5
+    },
+    {
+        "id": 81,
+        "departamento": "Arauca",
+        "lat": 7.09028,
+        "lng": -70.7617
+    },
+    {
+        "id": 85,
+        "departamento": "Casanare",
+        "lat": 5.5,
+        "lng": -71.5
+    },
+    {
+        "id": 86,
+        "departamento": "Putumayo",
+        "lat": 0.5,
+        "lng": -76
+    },
+    {
+        "id": 88,
+        "departamento": "San Andrés",
+        "lat": 12.5847,
+        "lng": -81.7006
+    },
+    {
+        "id": 91,
+        "departamento": "Amazonas",
+        "lat": -1.01972,
+        "lng": -71.9383
+    },
+    {
+        "id": 94,
+        "departamento": "Guainía",
+        "lat": 2.5,
+        "lng": -69
+    },
+    {
+        "id": 95,
+        "departamento": "Guaviare",
+        "lat": 1.68944,
+        "lng": -72.8203
+    },
+    {
+        "id": 97,
+        "departamento": "Vaupés",
+        "lat": 0.25,
+        "lng": -70.75
+    },
+    {
+        "id": 99,
+        "departamento": "Vichada",
+        "lat": 5,
+        "lng": -69.5
+    }
+]

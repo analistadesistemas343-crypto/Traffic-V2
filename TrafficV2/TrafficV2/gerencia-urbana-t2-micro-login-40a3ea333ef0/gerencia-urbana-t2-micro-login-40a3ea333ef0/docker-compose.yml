@@ -1,0 +1,49 @@
+version: '3'
+
+services:
+  app:
+    build: 
+      context: .
+      target: ${STAGE}
+      dockerfile: Dockerfile
+    
+    volumes:
+      - ./:/app
+      - /app/node_modules
+    
+    container_name: t2-micro-user
+    ports:
+      - ${PORT}:${PORT}
+    environment:
+      HOST_DB: ${HOST_DB} 
+      PASSWORD_DB: ${PASSWORD_DB} 
+      USER_DB: ${USER_DB} 
+      NAME_DB: ${NAME_DB} 
+      PORT_DB: ${PORT_DB} 
+      SCHEMA_NAME: ${SCHEMA_NAME} 
+      TRAFFIC_V2: ${TRAFFIC_V2} 
+      PORT: ${PORT} 
+      HOST_SMTP: ${HOST_SMTP}
+      PORT_SMTP: ${PORT_SMTP}
+      USER_NAME_SMTP: ${USER_NAME_SMTP}
+      PASSWORD_SMTP: ${PASSWORD_SMTP}
+      MAIL_FROM: ${MAIL_FROM}
+      API_SECRETARIES: ${API_SECRETARIES}
+
+#   db:
+#     image: postgres:14.3
+#     restart: always
+#     ports:
+#       - "${PORT_DB}:${PORT_DB}"
+#     environment:
+#       POSTGRES_PASSWORD: ${PASSWORD_DB}
+#       POSTGRES_DB: ${NAME_DB}
+#       SCHEMA_NAME: ${SCHEMA_NAME}
+#     container_name: ${NAME_DB}
+#     volumes:
+#       - ./db:/docker-entrypoint-initdb.d/
+#       - ./postgres:/var/lib/postgresql/data
+
+# volumes:
+#   postgres-db:
+#     external: false

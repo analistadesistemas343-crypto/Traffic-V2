@@ -1,0 +1,88 @@
+<!-- start form to cameras -->
+<form [formGroup]="form" class="d-flex flex-column" *ngIf="componentRender === 'ranges'">
+
+    <!-- Start header -->
+    <div class="card-header card-header-primary card-header-icon">
+        <div class="card-icon">
+            <i class="material-icons">low_priority</i>
+        </div>
+        <h4 class="card-title">{{ headerModal }}</h4>
+    </div>
+    <!-- End header -->
+
+    <!-- Start body form -->
+
+    <div class="card-body padding-top pt-5 row g-3">
+
+        <!-- field initial_range -->
+        <mat-form-field class="example-full-width col-md-12 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Rango Inicial" [errorStateMatcher]="matcher" formControlName="initial_range"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field end_range -->
+        <mat-form-field class="example-full-width col-md-12 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Rango Final" [errorStateMatcher]="matcher" formControlName="end_range"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field city -->
+        <mat-form-field class="example-full-width col-md-12 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <mat-label>Ciudad</mat-label>
+
+            <mat-select formControlName="secretarie" [errorStateMatcher]="matcher"
+                (ngModelChange)="roleNameValidationRegister($event)">
+                <mat-option *ngFor="let secretarie of secretariesToFrom" [value]="secretarie.id">
+                    {{ secretarie.nameDb }}
+                </mat-option>
+            </mat-select>
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <div class="togglebutton col-md-12 p-4">
+            <label>
+                <input type="checkbox" formControlName="status">
+                <span class="toggle"></span>
+                Estado
+            </label>
+        </div>
+
+    </div>
+
+    <div *ngIf="actionModal !== 'edit'" style="margin-left: 1rem;" class="category form-category">* Required fields
+    </div>
+
+    <!-- End form -->
+
+    <!-- Start footer form - button -->
+    <div class="card-footer text-right">
+        <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success"
+            (click)="roleSubmitForm(actionModal)" [disabled]="form.invalid || !val">
+            {{ buttonFooterModal }}
+        </button>
+
+        <button *ngIf="creation" class="btn btn-success w-100" type="button" disabled>
+            <span class="spinner-grow spinner-grow-sm" role="status" aria-hidden="true"></span>
+            Aguarda un momento...
+        </button>
+
+        <button *ngIf="!creation" mat-raised-button type="button" (click)="clickCancel()" class="btn btn-danger"
+            data-dismiss="modal">Cancelar
+        </button>
+
+    </div>
+    <!-- End footer - button -->
+
+</form>
+<!-- end form to cameras -->

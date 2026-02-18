@@ -1,0 +1,222 @@
+<!-- start form to cameras -->
+<form [formGroup]="form" class="d-flex flex-column" *ngIf="componentRender === 'cameras'">
+
+    <!-- Start header -->
+    <div class="card-header card-header-primary card-header-icon">
+        <div class="card-icon">
+            <i class="material-icons">monochrome_photos</i>
+        </div>
+        <h4 class="card-title">{{ headerModal }}</h4>
+    </div>
+    <!-- End header -->
+
+    <!-- Start body form -->
+
+    <div class="card-body padding-top pt-5 row g-3">
+
+        <!-- field code -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Código" [errorStateMatcher]="matcher" formControlName="code"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field name -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Nombres" [errorStateMatcher]="matcher" formControlName="name"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field url -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="url" matInput placeholder="
+            Url" [errorStateMatcher]="matcher" formControlName="url"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field velMax -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <mat-label>Velocidad Maxima</mat-label>
+
+            <mat-select formControlName="velMax" [errorStateMatcher]="matcher"
+                (ngModelChange)="roleNameValidationRegister($event)">
+                <mat-option *ngFor="let vL of velMax" [value]="vL.id">
+                    {{ vL.name }}
+                </mat-option>
+            </mat-select>
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field city -->
+        <mat-form-field class="example-full-width col-md-12 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <mat-label>Ciudad</mat-label>
+
+            <mat-select formControlName="secretarie_id" [errorStateMatcher]="matcher"
+                (ngModelChange)="roleNameValidationRegister($event)">
+                <mat-option *ngFor="let secretarie of secretariesToFrom" [value]="secretarie.id">
+                    {{ secretarie.nameDb }}
+                </mat-option>
+            </mat-select>
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field latitud -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Latitud" [errorStateMatcher]="matcher" formControlName="latitud"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field longitud -->
+        <mat-form-field class="example-full-width col-md-6 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Longitud" [errorStateMatcher]="matcher" formControlName="longitud"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field Direccion -->
+        <mat-form-field class="example-full-width col-md-12 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Direccion" [errorStateMatcher]="matcher" formControlName="address"
+                (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field localidad -->
+        <mat-form-field class="example-full-width col-md-12 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Localidad o Comuna (Número o Nombre)" [errorStateMatcher]="matcher"
+                formControlName="localidad" (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field pri_via -->
+        <mat-form-field class="example-full-width col-md-3 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Via Principal (Número o Nombre)" [errorStateMatcher]="matcher"
+                formControlName="pri_via" (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field pri_tipo_via -->
+        <mat-form-field class="example-full-width col-md-3 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <mat-label>Tipo de via principal</mat-label>
+
+            <mat-select formControlName="pri_tipo_via" [errorStateMatcher]="matcher"
+                (ngModelChange)="roleNameValidationRegister($event)">
+                <mat-option *ngFor="let vT of viaType" [value]="vT.id">
+                    {{ vT.name }}
+                </mat-option>
+            </mat-select>
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field sec_via -->
+        <mat-form-field class="example-full-width col-md-3 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <input type="text" matInput placeholder="Via Secundaria (Número o Nombre)" [errorStateMatcher]="matcher"
+                formControlName="sec_via" (ngModelChange)="roleNameValidationRegister($event)">
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <!-- field type_status -->
+        <mat-form-field class="example-full-width col-md-3 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <mat-label>Tipo de via segundaria</mat-label>
+
+            <mat-select formControlName="sec_tipo_via" [errorStateMatcher]="matcher"
+                (ngModelChange)="roleNameValidationRegister($event)">
+                <mat-option *ngFor="let vT of viaType" [value]="vT.id">
+                    {{ vT.name }}
+                </mat-option>
+            </mat-select>
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field class="example-full-width col-md-12 p-4"
+            [ngClass]="{'has-success':validNameRoleRegister===true}">
+            <mat-label>Tipo de estado</mat-label>
+
+            <mat-select formControlName="type_status" [errorStateMatcher]="matcher"
+                (ngModelChange)="roleNameValidationRegister($event)">
+                <mat-option *ngFor="let tS of typeStated" [value]="tS.id">
+                    {{ tS.name }}
+                </mat-option>
+            </mat-select>
+            <mat-error *ngIf="form.hasError('required')">
+                Campo <strong>required</strong>
+            </mat-error>
+        </mat-form-field>
+
+        <div class="togglebutton col-md-12 p-4">
+            <label>
+                <input type="checkbox" formControlName="status">
+                <span class="toggle"></span>
+                Estado
+            </label>
+        </div>
+
+    </div>
+
+    <div *ngIf="actionModal !== 'edit'" style="margin-left: 1rem;" class="category form-category">* Required fields
+    </div>
+
+    <!-- End form -->
+
+    <!-- Start footer form - button -->
+    <div class="card-footer text-right">
+        <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success"
+            (click)="roleSubmitForm(actionModal)" [disabled]="form.invalid || !val">
+            {{ buttonFooterModal }}
+        </button>
+
+        <button *ngIf="creation" class="btn btn-success w-100" type="button" disabled>
+            <span class="spinner-grow spinner-grow-sm" role="status" aria-hidden="true"></span>
+            Aguarda un momento...
+        </button>
+
+        <button *ngIf="!creation" mat-raised-button type="button" (click)="clickCancel()" class="btn btn-danger"
+            data-dismiss="modal">Cancelar
+        </button>
+
+    </div>
+    <!-- End footer - button -->
+
+</form>
+<!-- end form to cameras -->

@@ -1,0 +1,379 @@
+/* Center the svg and set the background to white */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #DFA81B;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Make the svg a white circle and give it the default spinning animation */
+svg {
+    position: absolute;
+    margin: 24% 50%;
+    background-color: #DFA81B;
+    border-radius: 50%;
+    animation: spin 0.2s ease infinite alternate;
+}
+
+/*Give each dot a radius of 20*/
+.shape {
+    r: 20;
+}
+
+/*Give each dot its positioning and set the default animation and color for each */
+.shape:nth-child(1) {
+    cy: 50;
+    cx: 50;
+    fill: #c20f00;
+    animation: movein 3s ease infinite alternate;
+}
+
+.shape:nth-child(2) {
+    cy: 50;
+    cx: 150;
+    fill: #ffdd22;
+    animation: movein 3s ease infinite alternate;
+}
+
+.shape:nth-child(3) {
+    cy: 150;
+    cx: 50;
+    fill: #2374c6;
+    animation: movein 3s ease infinite alternate;
+}
+
+.shape:nth-child(4) {
+    cy: 150;
+    cx: 150;
+    fill: #000000;
+    animation: movein 3s ease infinite alternate;
+}
+
+/* Put the two interface options at the bottom of the screen */
+.control-panel {
+    position: fixed;
+    bottom: 5px;
+    display: flex;
+    align-items: center;
+}
+
+/* Set color and placement of labels */
+.switch-label {
+    display: inline-block;
+    color: #000000;
+    margin: 5px;
+}
+
+/* Set area of switches */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 25px;
+}
+
+/* Get rid of checkbox defaults */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Create the slider */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ffdd22;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 19px;
+    width: 19px;
+    left: 3px;
+    bottom: 3px;
+    background-color: #000000;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+}
+
+/* Change color on checked */
+input:checked+.slider {
+    background-color: #c20f00;
+}
+
+/* Set second color change */
+.movement input:checked+.slider {
+    background-color: #2374c6;
+}
+
+/* Set the focus to same color as when checked*/
+input:focus+.slider {
+    box-shadow: 0 0 3px #c20f00;
+}
+
+.movement input:focus+.slider {
+    box-shadow: 0 0 3px #2374c6;
+}
+
+/* Actually move the slider when checked*/
+input:checked+.slider:before {
+    -webkit-transform: translateX(25px);
+    -ms-transform: translateX(25px);
+    transform: translateX(25px);
+}
+
+/* Round the sliders */
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+/*Spin the svg so all the dots spin*/
+@keyframes spin {
+    to {
+        transform: rotate(1turn);
+    }
+}
+
+/* Move all the dots toward the center */
+@keyframes movein {
+    to {
+        cy: 100;
+        cx: 100;
+    }
+}
+
+/* Set a bouncy ball type movement for the dots */
+@keyframes moveup {
+    to {
+        cy: 20;
+    }
+}
+
+@keyframes show {
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes hide {
+    100% {
+        opacity: 0;
+    }
+}
+
+.body {
+    background: url(http://stash.rachelnabors.com/codepen/spinner/bg_spinner-body.png);
+    left: 50%;
+    margin-left: -62px;
+    width: 224px;
+    height: 332px;
+}
+
+.message p:nth-child(1) {
+    animation:
+        show .5s 1 1ms forwards,
+        hide .5s 1 3s forwards;
+}
+
+.message p:nth-child(2) {
+    animation:
+        show .5s 1 4s forwards,
+        hide .5s 1 7s forwards;
+}
+
+.message p:nth-child(3) {
+    animation:
+        show .5s 1 9s forwards,
+        hide .5s 1 10s forwards;
+}
+
+.message p:nth-child(4) {
+    animation:
+        show .5s 1 11s forwards,
+        hide .5s 1 12s forwards;
+}
+
+.message p:nth-child(5) {
+    animation:
+        show .5s 1 12s forwards,
+        hide .5s 1 16s forwards;
+}
+
+.message p:nth-child(6) {
+    animation:
+        show .5s 1 17s forwards,
+        hide .5s 1 21s forwards;
+}
+
+.message p:nth-child(7) {
+    animation: show .5s 1 21s forwards,
+                hide .5s 1 28s forwards;
+}
+
+.message p:nth-child(8) {
+    animation: show .5s 1 32s forwards,
+               hide .5s 1 35s forwards;
+}
+
+.message p:nth-child(9) {
+    animation: show .5s 1 35s forwards,
+               hide .5s 1 38s forwards;
+}
+
+.message p:nth-child(10) {
+    animation: show .5s 1 38s forwards,
+               hide .5s 1 41s forwards;
+}
+
+.face {
+    animation:
+        pfft 1s steps(1) 1 8s,
+        haha .5s steps(2, end) 11s 10,
+        oops 10s steps(1) 16s 1;
+    animation-fill-mode: forwards;
+    background: url(http://stash.rachelnabors.com/codepen/spinner/sprite_spinner-expressions.png);
+    top: 73px;
+    left: 120px;
+    width: 133px;
+    height: 121px;
+}
+
+@keyframes pfft {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 0 -121px;
+    }
+}
+
+@keyframes haha {
+    0% {
+        background-position: 0 -243px;
+    }
+
+    100% {
+        background-position: 0 -486px;
+    }
+}
+
+@keyframes oops {
+    0% {
+        background-position: 0 -486px;
+    }
+
+    100% {
+        background-position: 0 -607px;
+    }
+}
+
+.pupils {
+    background: url(http://stash.rachelnabors.com/codepen/spinner/bg_spinner-pupils.png);
+    opacity: 0;
+    top: 47px;
+    left: 27px;
+    width: 72px;
+    height: 12px;
+    animation:
+        show .01s linear 1 16s forwards,
+        uh-oh 5s 1 18s,
+        hide .01s linear 1 26s forwards;
+}
+
+@keyframes uh-oh {
+
+    0%,
+    100% {
+        margin-left: 0;
+    }
+
+    25% {
+        margin-left: 7px;
+    }
+
+    75% {
+        margin-left: -7px;
+    }
+}
+
+.hands {
+    animation:
+        spin .5s steps(5) infinite;
+    background: url(http://stash.rachelnabors.com/codepen/spinner/sprite_spinner-hands.png);
+    width: 307px;
+    height: 202px;
+}
+
+/* @keyframes spin {
+        0% {background-position: 0 0;}
+        100% {background-position: 0 -1015px;}
+      } */
+
+.rachel {
+    width: 307px;
+    height: 332px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-left: -152px;
+    margin-top: -166px;
+}
+
+.rachel .ir {
+    position: absolute;
+    bottom: 0;
+}
+
+.spinner {
+    background: #e64988;
+    margin-left: -150px;
+    margin-top: -150px;
+    overflow: hidden;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 300px;
+}
+
+/* Image replacement */
+.ir {
+    text-indent: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    position: absolute;
+}
+
+.ir br {
+    display: none;
+}
+
+.message p {
+    color: #000000;
+    font-size: 30px;
+    font-weight: bold;
+    animation-fill-mode: forwards;
+    opacity: 0;
+    text-align: center;
+    margin-left: -150px;
+    margin-top: 160px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+}

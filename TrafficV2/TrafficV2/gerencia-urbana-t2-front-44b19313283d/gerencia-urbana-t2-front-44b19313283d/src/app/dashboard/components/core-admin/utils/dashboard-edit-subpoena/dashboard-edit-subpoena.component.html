@@ -1,0 +1,226 @@
+<div class="main-content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+
+                    <div class="card-header card-header-primary card-header-icon">
+                        <div class="card-icon">
+                            <i class="material-icons">health_and_safety</i>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <h4 class="card-title"> Comparendo {{ idSubpoena }} </h4>
+                            <small class="card-title m-0">{{ rxTime | date:'MMM dd YYYY - hh:mm:ss a' }}</small>
+                        </div>
+                    </div>
+
+                    <!-- start content-->
+                    <div class="card-body">
+
+                        <div class="toolbar d-flex align-items-center justify-content-evenly">
+
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-header d-flex justify-content-between">
+                                        <h4 class="card-title">{{ plate }}</h4>
+                                        <p class="text-center border border-success w-50">
+                                            <strong>{{ state }}</strong>
+                                        </p>
+                                    </div>
+                                    <div class="card-body">
+                                        <div id="accordion" role="tablist">
+                                            <div class="card-collapse">
+                                                <div class="card-header padding-top-0" role="tab" id="headingOne">
+                                                    <h5 class="mb-0">
+                                                        <a data-toggle="collapse" href="#collapseOne"
+                                                            aria-expanded="true" aria-controls="collapseOne"
+                                                            class="collapsed">
+                                                            Editar Placa
+                                                            <i class="material-icons">keyboard_arrow_down</i>
+                                                        </a>
+                                                    </h5>
+                                                </div>
+                                                <div id="collapseOne" class="collapse" role="tabpanel"
+                                                    aria-labelledby="headingOne" data-parent="#accordion">
+                                                    <div class="card-body p-1">
+                                                        <form [formGroup]="form" class="d-flex flex-column">
+                                                            <div class="card-body padding-top row g-3 p-1">
+
+                                                                <!-- field plate -->
+                                                                <mat-form-field class="example-full-width col-md-12">
+                                                                    <input type="text" matInput placeholder="Placa"
+                                                                        formControlName="plate">
+                                                                </mat-form-field>
+                                                            </div>
+
+                                                            <div *ngIf="disabledButtonAndForms" class="card-footer text-right">
+                                                                <button *ngIf="!creation" mat-raised-button
+                                                                    type="submit" class="btn btn-success w-100"
+                                                                    (click)="roleSubmitForm('edit-subpoena')"
+                                                                    [disabled]="form.invalid">
+                                                                    Editar
+                                                                </button>
+
+                                                                <button *ngIf="creation" class="btn btn-success w-100"
+                                                                    type="button" disabled>
+                                                                    <span class="spinner-grow spinner-grow-sm"
+                                                                        role="status" aria-hidden="true"></span>
+                                                                    Aguarda un momento...
+                                                                </button>
+
+                                                            </div>
+
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Init table -->
+                        <div class="example-container mat-elevation-z8 row fix-row">
+                            <div class="example-table-container col-md-8">
+                                <!-- init table-fields -->
+
+                            <swiper effect="coverflow" [slidesPerView]="1" [spaceBetween]="2" [navigation]="true"
+                            [thumbs]="{ swiper: thumbsSwiper }" [allowTouchMove]="false" [grabCursor]="false" class="swiper-container w-100" >
+                                <ng-template swiperSlide *ngFor="let file of files" class="swiper-slide">
+                                    <div class="images-filter" >
+                                        <div class="img-container img-magnifier-container">
+                                            <ng-magnizoom
+                                            *ngIf="file.file_type.split('/')[0] === 'image'"
+                                            [imageClass]="{ 'img_cambio img-fluid rounded': true }"
+                                            zoomMode="LENS"
+                                            zoomCenterUnit="PIXEL"
+                                            [lensSize]="{ width: 0.25, height: 0.25 }"
+                                            [(zoomCenter)]="position"
+                                            [(zoomFactor)]="zoom"
+                                            imageSrc="{{file.path}}"
+                                            [style.filter]="getfilters(file)"
+                                            >
+                                            </ng-magnizoom>
+
+
+
+                                            <!-- <img #imageId class="img_cambio img-fluid rounded" *ngIf="file.file_type.split('/')[0] === 'image'" [src]="file.path" [alt]="file.original_file_name"
+                                            [style.filter]="getfilters(file)"> -->
+                                        </div>
+                                        <div class="img-container">
+                                            <video *ngIf="file.file_type.split('/')[0] === 'video'" width="400" height="400" controls>
+                                                <source  [src]="file.path" [type]="file.file_type">
+                                                Your browser does not support the video tag.
+                                            </video>
+                                        </div>
+
+                                        <div *ngIf="file.file_type.split('/')[0] === 'image'" class="col-11">
+                                            <nouislider [config]="fullConfig" [(ngModel)]="file.brightness"></nouislider>
+                                        </div>
+                                    </div>
+                                </ng-template>
+                            </swiper>
+
+                                <!-- end table-fields -->
+                            </div>
+                            <div class="example-table-container col-md-4">
+                                <!-- init table-fields -->
+                                <div class="card">
+                                    <div class="card-header row row-aling-item">
+                                        <div class="col-md-6">
+                                            <p class="card-title">Fecha y hora</p>
+                                            <p class="text-center border border-dark w-75">
+                                                <strong>{{ creationInfractionsDate }}</strong>
+                                            </p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <p class="card-title">Tipo de infraccion</p>
+                                            <p class="border-dark d-flex w-50">
+                                                <strong> {{ idInfraction }} </strong>
+                                                <i class="material-icons" #tooltip="matTooltip" 
+                                                [matTooltip]="infractionDescription"
+                                                >error_outline</i>
+                                            </p>
+                                        </div>
+                                        <hr>
+                                        <div class="col-md-12">
+                                            <div class="m-1">
+                                                <button *ngIf="disabledButtonAndForms"  mat-raised-button
+                                                type="submit" class="btn btn-danger w-100" (click)="showModalRejectSubpoena(true)">
+                                                Rechazar
+                                                <i class="material-icons" style="padding-left: 1px;">cancel</i>
+                                                </button>
+                                                <button *ngIf="disabledButtonAndForms" mat-raised-button (click)="submitEnviarACertificar()"
+                                                type="submit" class="btn btn-success w-100">
+                                                Enviar a certificar 
+                                                <i class="material-icons" style="padding-left: 1px;">check_circle</i>
+                                                </button>
+                                                <button mat-raised-button
+                                                type="submit" class="btn btn-info w-100"
+                                                (click)="showModalPdf(true)" data-toggle="modal2" data-target="#myModal2">
+                                                Ver PDF 
+                                                <i class="material-icons" style="padding-left: 1px;">find_in_page</i>
+                                                </button>
+                                                <!-- TODO: cambiar este boton de generar pdf adentro del modal de ver pdf -->
+                                                <button *ngIf="disabledButtonAndForms" mat-raised-button (click)="downloadMyFile()"
+                                                type="submit" class="btn btn-primary w-100">
+                                                Descargar PDF
+                                                <i class="material-icons" style="padding-left: 1px;">file_download</i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                
+                                <!-- end table-fields -->
+                            </div>
+                        </div>
+
+                        <!-- end table -->
+
+
+                    </div>
+                    <!-- end content-->
+                </div>
+
+
+                
+                <!--  end card  -->
+            </div>
+            <!-- end col-md-12 -->
+        </div>
+        <!-- end row -->
+    </div>
+</div>
+
+<div *ngIf="openModal" class="modal2 fade2" id="myModal2" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" data-keyboard="false" aria-hidden="true" #myModal (click)="closeYourDialog($event)">
+    <div class="modal-dialog range-modal-dialog ">
+        <div class="modal-content">
+            <!-- Header modal -->
+            <div class="modal-header pt-2">
+                <button mat-button type="button" class="close" data-dismiss="modal2" aria-hidden="true">
+                    <i class="material-icons">clear</i>
+                </button>
+            </div>
+            <!-- Body modal -->
+            <div class="modal-body pt-0">
+                <div class="card">
+                    <pdf-viewer [src]="pathPdf"
+                    [render-text]="true"
+                    [original-size]="false"
+                    style="width: 100%; height: 500px;"
+                    ></pdf-viewer>
+                </div>
+            </div>
+            <!-- End body modal -->
+        </div>
+    </div>
+</div>
+
+
+<code-admin-rejected-modal class="modal4 fade4" *ngIf="openModalRejeted" id="myModal3" [idComparendo]="idSubpoena" (sendedEventRejectSubpoena)="eventFromModalReject($event)"></code-admin-rejected-modal>
+
+
+<app-loader-page *ngIf="creation" class="modal3" [modalCertifyText]="textModal"></app-loader-page>

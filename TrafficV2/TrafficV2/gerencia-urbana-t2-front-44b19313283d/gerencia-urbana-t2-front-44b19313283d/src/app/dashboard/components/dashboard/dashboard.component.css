@@ -1,0 +1,40 @@
+.stats-disply-column {
+    flex-direction: column;
+}
+
+/* .background-created {
+    background: rgb(2,0,36) !important;
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(67,87,173,1) 35%, rgba(0,212,255,1) 100%) !important;
+} */
+
+.cards-fixed {
+    max-width: 60%;
+}
+
+.ct-value-label {
+    font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: bold !important;
+    fill: #333 !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    opacity: 1 !important;
+}
+
+.card-chart .ct-chart .ct-value-label {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.card-chart .ct-chart svg {
+    overflow: visible !important;
+}
+
+.card-chart .card-header {
+    overflow: visible !important;
+}
+
+.card-chart .ct-chart text.ct-value-label[opacity="0"],
+.card-chart .ct-chart text.ct-value-label:not([opacity]) {
+    opacity: 1 !important;
+}

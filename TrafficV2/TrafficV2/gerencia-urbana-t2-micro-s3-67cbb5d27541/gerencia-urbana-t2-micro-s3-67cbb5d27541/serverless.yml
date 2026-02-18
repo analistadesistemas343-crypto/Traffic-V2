@@ -1,0 +1,80 @@
+service: micro-upload-s3-v2
+
+useDotenv: true
+
+frameworkVersion: '3'
+
+package:
+  excludeDevDependencies: true
+  exclude:
+    - src/**
+    - .serverless/**
+
+plugins:
+  # - 'serverless-plugin-typescript'
+  - serverless-offline
+  - serverless-jetpack
+  - serverless-plugin-optimize
+  # - serverless-plugin-common-excludes
+  # - serverless-plugin-include-dependencies
+  
+provider:
+  name: aws
+  runtime: nodejs16.x
+  environment:
+    ENV: ${env:ENV}
+    AMAZON_REGION: ${env:AMAZON_REGION}
+    AMAZON_KEY: ${env:AMAZON_KEY}
+    AMAZON_SECRET_KEY: ${env:AMAZON_SECRET_KEY}
+    BUCKET_NAME: ${env:BUCKET_NAME}
+    TRAFFIC_V2: ${env:TRAFFIC_V2}
+    TRAFFIC_V2_CLOUD: ${env:TRAFFIC_V2_CLOUD}
+    PORT: ${env:PORT}
+
+  architecture: arm64
+  stage: dev
+  region: us-east-1
+  memorySize: 2048
+  logRetentionInDays: 1
+  timeout: 30  	
+  logs:
+    restApi: true
+
+
+functions:
+  api:
+    handler: dist/lambda.handler
+    events:
+      - http:
+          method: POST
+          path: /api/upload/file
+      - http:
+          method: OPTIONS
+          path: /api/upload/file
+      - http:
+          method: POST
+          path: /api/upload/pdf
+      - http:
+          method: OPTIONS
+          path: /api/upload/pdf
+      - http:
+          method: POST
+          path: /api/upload/multifiles
+      - http:
+          method: OPTIONS
+          path: /api/upload/multifiles
+      - http:
+          method: GET
+          path: /api/upload/:id
+      - http:
+          method: OPTIONS
+          path: /api/upload/:id
+      - http:
+          method: POST
+          path: /api/upload/byname/file
+      - http:
+          method: OPTIONS
+          path: /api/upload/byname/file
+      # - http:
+      #     method: ANY
+      #     path: '{proxy+}'

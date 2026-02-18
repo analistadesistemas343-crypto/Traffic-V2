@@ -1,0 +1,43 @@
+.padding-top {
+    padding-top: 40px;
+}
+
+
+.camera-modal-modify {
+    width: 125%;
+}
+
+.range-modal-dialog {
+    max-width: 1200px
+}
+
+.subpoena-modal-dialog {
+    margin-top: 20px;
+    max-width: 1200px
+}
+
+.subpoena-by-certify-modal-dialog {
+    margin-top: 20px;
+    max-width: 1200px;
+}
+
+.subpoena-certified-modal-dialog {
+    margin-top: 20px;
+    max-width: 1200px;
+}
+
+.range-dashboard-modal-modify {
+    width: 100%;
+}
+
+.subpoena-dashboard-modal-modify {
+    width: 100%;
+}
+
+.subpoena-by-cer-dashboard-modal-modify {
+    width: 100%;
+}
+
+.subpoena-certified-dashboard-modal-modify {
+    width: 100%;
+}

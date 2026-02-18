@@ -1,0 +1,53 @@
+.example-section {
+    margin: 12px 0;
+  }
+  
+  .example-margin {
+    margin: 0 12px;
+  }
+  
+  ul {
+    list-style-type: none;
+    margin-top: 4px;
+  }
+
+.container-main {
+  /* max-height: 300px; */
+  height: 230px;
+
+}
+
+.example-container {
+  position: relative;
+  min-height: 200px;
+  overflow: auto;
+}
+
+p {
+  margin: 0;
+}
+
+.disabled-link {
+  pointer-events: none;
+}
+
+
+::ng-deep .mat-form-field-infix {
+  display: flex !important;
+}
+
+
+::ng-deep .mat-form-field-wrapper {
+  /* padding-bottom: 0 !important; */
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+::ng-deep .mat-select-panel {
+  width: auto;
+  max-width: 100%;
+}

@@ -1,0 +1,8818 @@
+[
+    {
+        "id": 5001,
+        "name": "Medellín",
+        "enabled": 1,
+        "lat": 6.29139,
+        "lng": -75.5361,
+        "id_departamento": 5
+    },
+    {
+        "id": 5002,
+        "name": "Abejorral",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -75.4167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5004,
+        "name": "Abriaquí",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -76.0833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5021,
+        "name": "Alejandria",
+        "enabled": 1,
+        "lat": 6.36667,
+        "lng": -75.0833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5030,
+        "name": "Amagá",
+        "enabled": 1,
+        "lat": 6.05,
+        "lng": -75.7,
+        "id_departamento": 5
+    },
+    {
+        "id": 5031,
+        "name": "Amalfi",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -74.9167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5034,
+        "name": "Andes",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -75.9167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5036,
+        "name": "Angelópolis",
+        "enabled": 1,
+        "lat": 6.13333,
+        "lng": -75.7,
+        "id_departamento": 5
+    },
+    {
+        "id": 5038,
+        "name": "Angostura",
+        "enabled": 1,
+        "lat": 6.86667,
+        "lng": -75.3333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5040,
+        "name": "Anorí",
+        "enabled": 1,
+        "lat": 7.16667,
+        "lng": -75.0833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5042,
+        "name": "Santa Fé de Antioquia",
+        "enabled": 1,
+        "lat": 6.55972,
+        "lng": -75.8281,
+        "id_departamento": 5
+    },
+    {
+        "id": 5044,
+        "name": "Anzá",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -75.9167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5045,
+        "name": "Apartadó",
+        "enabled": 1,
+        "lat": 7.88556,
+        "lng": -76.6347,
+        "id_departamento": 5
+    },
+    {
+        "id": 5051,
+        "name": "Arboletes",
+        "enabled": 1,
+        "lat": 8.5,
+        "lng": -76.4167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5055,
+        "name": "Argelia",
+        "enabled": 1,
+        "lat": 5.73417,
+        "lng": -75.1464,
+        "id_departamento": 5
+    },
+    {
+        "id": 5059,
+        "name": "Armenia",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -75.8333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5079,
+        "name": "Barbosa",
+        "enabled": 1,
+        "lat": 6.45,
+        "lng": -75.3333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5086,
+        "name": "Belmira",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -75.6667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5088,
+        "name": "Bello",
+        "enabled": 1,
+        "lat": 6.33889,
+        "lng": -75.5622,
+        "id_departamento": 5
+    },
+    {
+        "id": 5091,
+        "name": "Betania",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -75.9667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5093,
+        "name": "Betulia",
+        "enabled": 1,
+        "lat": 6.2,
+        "lng": -75.9167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5101,
+        "name": "Bolívar",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -76,
+        "id_departamento": 5
+    },
+    {
+        "id": 5107,
+        "name": "Briceño",
+        "enabled": 1,
+        "lat": 7.11222,
+        "lng": -75.5542,
+        "id_departamento": 5
+    },
+    {
+        "id": 5113,
+        "name": "Burítica",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -75.9167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5120,
+        "name": "Cáceres",
+        "enabled": 1,
+        "lat": 7.66667,
+        "lng": -75.3333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5125,
+        "name": "Caicedo",
+        "enabled": 1,
+        "lat": 6.45,
+        "lng": -75.9667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5129,
+        "name": "Caldas",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -75.6333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5134,
+        "name": "Campamento",
+        "enabled": 1,
+        "lat": 7.08333,
+        "lng": -75.25,
+        "id_departamento": 5
+    },
+    {
+        "id": 5138,
+        "name": "Cañasgordas",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -76,
+        "id_departamento": 5
+    },
+    {
+        "id": 5142,
+        "name": "Caracolí",
+        "enabled": 1,
+        "lat": 6.41194,
+        "lng": -74.7606,
+        "id_departamento": 5
+    },
+    {
+        "id": 5145,
+        "name": "Caramanta",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -75.5833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5147,
+        "name": "Carepa",
+        "enabled": 1,
+        "lat": 7.76639,
+        "lng": -76.6611,
+        "id_departamento": 5
+    },
+    {
+        "id": 5148,
+        "name": "Carmen de Viboral",
+        "enabled": 1,
+        "lat": 6.085,
+        "lng": -75.3386,
+        "id_departamento": 5
+    },
+    {
+        "id": 5150,
+        "name": "Carolina",
+        "enabled": 1,
+        "lat": 6.8,
+        "lng": -75.25,
+        "id_departamento": 5
+    },
+    {
+        "id": 5154,
+        "name": "Caucasia",
+        "enabled": 1,
+        "lat": 7.91667,
+        "lng": -75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5172,
+        "name": "Chigorodó",
+        "enabled": 1,
+        "lat": 7.66667,
+        "lng": -76.6667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5190,
+        "name": "Cisneros",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -75.0833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5197,
+        "name": "Cocorná",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5206,
+        "name": "Concepción",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -75.25,
+        "id_departamento": 5
+    },
+    {
+        "id": 5209,
+        "name": "Concordia",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -75.9167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5212,
+        "name": "Copacabana",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -75.5,
+        "id_departamento": 5
+    },
+    {
+        "id": 5234,
+        "name": "Dabeiba",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -76.25,
+        "id_departamento": 5
+    },
+    {
+        "id": 5237,
+        "name": "Don Matías",
+        "enabled": 1,
+        "lat": 6.5,
+        "lng": -75.3333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5240,
+        "name": "Ebéjico",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -75.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5250,
+        "name": "El Bagre",
+        "enabled": 1,
+        "lat": 7.59417,
+        "lng": -74.8119,
+        "id_departamento": 5
+    },
+    {
+        "id": 5264,
+        "name": "Entrerríos",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -75.5833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5266,
+        "name": "Envigado",
+        "enabled": 1,
+        "lat": 6.17306,
+        "lng": -75.5639,
+        "id_departamento": 5
+    },
+    {
+        "id": 5282,
+        "name": "Fredonia",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -75.6667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5284,
+        "name": "Frontino",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -76.3333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5306,
+        "name": "Giraldo",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -75.9167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5308,
+        "name": "Girardota",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -75.45,
+        "id_departamento": 5
+    },
+    {
+        "id": 5310,
+        "name": "Gómez Plata",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -75.8333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5313,
+        "name": "Granada",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -75.1333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5315,
+        "name": "Guadalupe",
+        "enabled": 1,
+        "lat": 6.8175,
+        "lng": -75.2442,
+        "id_departamento": 5
+    },
+    {
+        "id": 5318,
+        "name": "Guarne",
+        "enabled": 1,
+        "lat": 6.25,
+        "lng": -75.4167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5321,
+        "name": "Guatapé",
+        "enabled": 1,
+        "lat": 6.25,
+        "lng": -75.1667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5347,
+        "name": "Heliconia",
+        "enabled": 1,
+        "lat": 6.23333,
+        "lng": -75.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5353,
+        "name": "Hispania",
+        "enabled": 1,
+        "lat": 5.8025,
+        "lng": -75.9117,
+        "id_departamento": 5
+    },
+    {
+        "id": 5360,
+        "name": "Itagüí",
+        "enabled": 1,
+        "lat": 6.17194,
+        "lng": -75.6114,
+        "id_departamento": 5
+    },
+    {
+        "id": 5361,
+        "name": "Ituango",
+        "enabled": 1,
+        "lat": 7.25,
+        "lng": -76,
+        "id_departamento": 5
+    },
+    {
+        "id": 5364,
+        "name": "Jardín",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -75.8333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5368,
+        "name": "Jericó",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -75.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5376,
+        "name": "La Ceja",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -75.4167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5380,
+        "name": "La Estrella",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -75.6667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5390,
+        "name": "La Pintada",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -75.6,
+        "id_departamento": 5
+    },
+    {
+        "id": 5400,
+        "name": "La Unión",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -75.3333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5411,
+        "name": "Liborina",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -75.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5425,
+        "name": "Maceo",
+        "enabled": 1,
+        "lat": 6.5,
+        "lng": -74.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5440,
+        "name": "Marinilla",
+        "enabled": 1,
+        "lat": 6.2,
+        "lng": -75.3,
+        "id_departamento": 5
+    },
+    {
+        "id": 5467,
+        "name": "Montebello",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -75.5,
+        "id_departamento": 5
+    },
+    {
+        "id": 5475,
+        "name": "Murindó",
+        "enabled": 1,
+        "lat": 6.8,
+        "lng": -76.8,
+        "id_departamento": 5
+    },
+    {
+        "id": 5480,
+        "name": "Mutatá",
+        "enabled": 1,
+        "lat": 7.33333,
+        "lng": -76.5,
+        "id_departamento": 5
+    },
+    {
+        "id": 5483,
+        "name": "Nariño",
+        "enabled": 1,
+        "lat": 5.6,
+        "lng": -75.1667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5490,
+        "name": "Necoclí",
+        "enabled": 1,
+        "lat": 8.42389,
+        "lng": -76.7911,
+        "id_departamento": 5
+    },
+    {
+        "id": 5495,
+        "name": "Nechí",
+        "enabled": 1,
+        "lat": 8.09639,
+        "lng": -74.7758,
+        "id_departamento": 5
+    },
+    {
+        "id": 5501,
+        "name": "Olaya",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -75.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5541,
+        "name": "Peñol",
+        "enabled": 1,
+        "lat": 6.25,
+        "lng": -75.25,
+        "id_departamento": 5
+    },
+    {
+        "id": 5543,
+        "name": "Peque",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -75.8333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5576,
+        "name": "Pueblorrico",
+        "enabled": 1,
+        "lat": 5.8,
+        "lng": -75.85,
+        "id_departamento": 5
+    },
+    {
+        "id": 5579,
+        "name": "Puerto Berrío",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -74.5,
+        "id_departamento": 5
+    },
+    {
+        "id": 5585,
+        "name": "Puerto Nare",
+        "enabled": 1,
+        "lat": 6.19167,
+        "lng": -74.5867,
+        "id_departamento": 5
+    },
+    {
+        "id": 5591,
+        "name": "Puerto Triunfo",
+        "enabled": 1,
+        "lat": 5.87083,
+        "lng": -74.6456,
+        "id_departamento": 5
+    },
+    {
+        "id": 5604,
+        "name": "Remedios",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -74.4167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5607,
+        "name": "Retiro",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -75.5,
+        "id_departamento": 5
+    },
+    {
+        "id": 5615,
+        "name": "Ríonegro",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -75.4167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5628,
+        "name": "Sabanalarga",
+        "enabled": 1,
+        "lat": 6.91667,
+        "lng": -75.8,
+        "id_departamento": 5
+    },
+    {
+        "id": 5631,
+        "name": "Sabaneta",
+        "enabled": 1,
+        "lat": 6.15,
+        "lng": -75.6,
+        "id_departamento": 5
+    },
+    {
+        "id": 5642,
+        "name": "Salgar",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -76,
+        "id_departamento": 5
+    },
+    {
+        "id": 5647,
+        "name": "San Andrés de Cuerquía",
+        "enabled": 1,
+        "lat": 6.917,
+        "lng": -75.667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5649,
+        "name": "San Carlos",
+        "enabled": 1,
+        "lat": 6.2,
+        "lng": -74.9167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5652,
+        "name": "San Francisco",
+        "enabled": 1,
+        "lat": 6.11667,
+        "lng": -75.9833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5656,
+        "name": "San Jerónimo",
+        "enabled": 1,
+        "lat": 6.45,
+        "lng": -75.7,
+        "id_departamento": 5
+    },
+    {
+        "id": 5658,
+        "name": "San José de Montaña",
+        "enabled": 1,
+        "lat": 6.85028,
+        "lng": -75.6833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5659,
+        "name": "San Juan de Urabá",
+        "enabled": 1,
+        "lat": 8.76306,
+        "lng": -76.53,
+        "id_departamento": 5
+    },
+    {
+        "id": 5660,
+        "name": "San Luís",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -74.8333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5664,
+        "name": "San Pedro",
+        "enabled": 1,
+        "lat": 6.45,
+        "lng": -75.5833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5665,
+        "name": "San Pedro de Urabá",
+        "enabled": 1,
+        "lat": 8.27611,
+        "lng": -76.3786,
+        "id_departamento": 5
+    },
+    {
+        "id": 5667,
+        "name": "San Rafael",
+        "enabled": 1,
+        "lat": 6.3,
+        "lng": -75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5670,
+        "name": "San Roque",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -74.8333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5674,
+        "name": "San Vicente",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -75.3333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5679,
+        "name": "Santa Bárbara",
+        "enabled": 1,
+        "lat": 5.86667,
+        "lng": -75.5833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5686,
+        "name": "Santa Rosa de Osos",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -75.4167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5690,
+        "name": "Santo Domingo",
+        "enabled": 1,
+        "lat": 6.47222,
+        "lng": -75.1647,
+        "id_departamento": 5
+    },
+    {
+        "id": 5697,
+        "name": "Santuario",
+        "enabled": 1,
+        "lat": 6.13333,
+        "lng": -75.25,
+        "id_departamento": 5
+    },
+    {
+        "id": 5736,
+        "name": "Segovia",
+        "enabled": 1,
+        "lat": 7.25,
+        "lng": -74.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5756,
+        "name": "Sonsón",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5761,
+        "name": "Sopetrán",
+        "enabled": 1,
+        "lat": 6.5,
+        "lng": -75.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5789,
+        "name": "Támesis",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -75.6667,
+        "id_departamento": 5
+    },
+    {
+        "id": 5790,
+        "name": "Tarazá",
+        "enabled": 1,
+        "lat": 7.58333,
+        "lng": -75.35,
+        "id_departamento": 5
+    },
+    {
+        "id": 5792,
+        "name": "Tarso",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -75.8333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5809,
+        "name": "Titiribí",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -75.8,
+        "id_departamento": 5
+    },
+    {
+        "id": 5819,
+        "name": "Toledo",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -75.7,
+        "id_departamento": 5
+    },
+    {
+        "id": 5837,
+        "name": "Turbo",
+        "enabled": 1,
+        "lat": 8,
+        "lng": -76.5833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5842,
+        "name": "Uramita",
+        "enabled": 1,
+        "lat": 6.89944,
+        "lng": -76.1742,
+        "id_departamento": 5
+    },
+    {
+        "id": 5847,
+        "name": "Urrao",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -76.4167,
+        "id_departamento": 5
+    },
+    {
+        "id": 5854,
+        "name": "Valdivia",
+        "enabled": 1,
+        "lat": 7.33333,
+        "lng": -75.3333,
+        "id_departamento": 5
+    },
+    {
+        "id": 5856,
+        "name": "Valparaiso",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -75.5833,
+        "id_departamento": 5
+    },
+    {
+        "id": 5858,
+        "name": "Vegachí",
+        "enabled": 1,
+        "lat": 6.77306,
+        "lng": -74.8017,
+        "id_departamento": 5
+    },
+    {
+        "id": 5861,
+        "name": "Venecia",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -75.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5873,
+        "name": "Vigía del Fuerte",
+        "enabled": 1,
+        "lat": 6.59194,
+        "lng": -76.8986,
+        "id_departamento": 5
+    },
+    {
+        "id": 5885,
+        "name": "Yalí",
+        "enabled": 1,
+        "lat": 6.83333,
+        "lng": -74.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5887,
+        "name": "Yarumal",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -75.5,
+        "id_departamento": 5
+    },
+    {
+        "id": 5890,
+        "name": "Yolombó",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -75,
+        "id_departamento": 5
+    },
+    {
+        "id": 5893,
+        "name": "Yondó (Casabe)",
+        "enabled": 1,
+        "lat": 7.00778,
+        "lng": -73.9142,
+        "id_departamento": 5
+    },
+    {
+        "id": 5895,
+        "name": "Zaragoza",
+        "enabled": 1,
+        "lat": 7.75,
+        "lng": -74.75,
+        "id_departamento": 5
+    },
+    {
+        "id": 8001,
+        "name": "Barranquilla",
+        "enabled": 1,
+        "lat": 10.9639,
+        "lng": -74.7964,
+        "id_departamento": 8
+    },
+    {
+        "id": 8078,
+        "name": "Baranoa",
+        "enabled": 1,
+        "lat": 10.8,
+        "lng": -74.9167,
+        "id_departamento": 8
+    },
+    {
+        "id": 8132,
+        "name": "Juan de Acosta",
+        "enabled": 1,
+        "lat": 10.8333,
+        "lng": -75.0333,
+        "id_departamento": 8
+    },
+    {
+        "id": 8137,
+        "name": "Campo de la Cruz",
+        "enabled": 1,
+        "lat": 10.4167,
+        "lng": -74.9167,
+        "id_departamento": 8
+    },
+    {
+        "id": 8141,
+        "name": "Candelaria",
+        "enabled": 1,
+        "lat": 10.5,
+        "lng": -74.8333,
+        "id_departamento": 8
+    },
+    {
+        "id": 8296,
+        "name": "Galapa",
+        "enabled": 1,
+        "lat": 10.9167,
+        "lng": -74.8333,
+        "id_departamento": 8
+    },
+    {
+        "id": 8421,
+        "name": "Luruaco",
+        "enabled": 1,
+        "lat": 10.6142,
+        "lng": -75.1461,
+        "id_departamento": 8
+    },
+    {
+        "id": 8433,
+        "name": "Malambo",
+        "enabled": 1,
+        "lat": 10.8589,
+        "lng": -74.7731,
+        "id_departamento": 8
+    },
+    {
+        "id": 8436,
+        "name": "Manatí",
+        "enabled": 1,
+        "lat": 10.5,
+        "lng": -75,
+        "id_departamento": 8
+    },
+    {
+        "id": 8520,
+        "name": "Palmar de Varela",
+        "enabled": 1,
+        "lat": 10.7467,
+        "lng": -74.7556,
+        "id_departamento": 8
+    },
+    {
+        "id": 8549,
+        "name": "Piojo",
+        "enabled": 1,
+        "lat": 10.75,
+        "lng": -75.1333,
+        "id_departamento": 8
+    },
+    {
+        "id": 8558,
+        "name": "Polonuevo",
+        "enabled": 1,
+        "lat": 10.75,
+        "lng": -74.7833,
+        "id_departamento": 8
+    },
+    {
+        "id": 8560,
+        "name": "Ponedera",
+        "enabled": 1,
+        "lat": 10.6436,
+        "lng": -74.7544,
+        "id_departamento": 8
+    },
+    {
+        "id": 8573,
+        "name": "Puerto Colombia",
+        "enabled": 1,
+        "lat": 11.0167,
+        "lng": -74.8833,
+        "id_departamento": 8
+    },
+    {
+        "id": 8606,
+        "name": "Repelón",
+        "enabled": 1,
+        "lat": 10.55,
+        "lng": -75.1333,
+        "id_departamento": 8
+    },
+    {
+        "id": 8634,
+        "name": "Sabanagrande",
+        "enabled": 1,
+        "lat": 10.8,
+        "lng": -74.75,
+        "id_departamento": 8
+    },
+    {
+        "id": 8638,
+        "name": "Sabanalarga",
+        "enabled": 1,
+        "lat": 10.6333,
+        "lng": -74.8333,
+        "id_departamento": 8
+    },
+    {
+        "id": 8675,
+        "name": "Santa Lucía",
+        "enabled": 1,
+        "lat": 10.3286,
+        "lng": -74.9644,
+        "id_departamento": 8
+    },
+    {
+        "id": 8685,
+        "name": "Santo Tomás",
+        "enabled": 1,
+        "lat": 10.75,
+        "lng": -74.8333,
+        "id_departamento": 8
+    },
+    {
+        "id": 8758,
+        "name": "Soledad",
+        "enabled": 1,
+        "lat": 10.9172,
+        "lng": -74.7667,
+        "id_departamento": 8
+    },
+    {
+        "id": 8770,
+        "name": "Suan",
+        "enabled": 1,
+        "lat": 10.3333,
+        "lng": -74.9167,
+        "id_departamento": 8
+    },
+    {
+        "id": 8832,
+        "name": "Tubará",
+        "enabled": 1,
+        "lat": 10.9167,
+        "lng": -74.95,
+        "id_departamento": 8
+    },
+    {
+        "id": 8849,
+        "name": "Usiacuri",
+        "enabled": 1,
+        "lat": 10.75,
+        "lng": -74.9667,
+        "id_departamento": 8
+    },
+    {
+        "id": 11001,
+        "name": "Bogotá",
+        "enabled": 1,
+        "lat": 4.6,
+        "lng": -74.0833,
+        "id_departamento": 25
+    },
+    {
+        "id": 13001,
+        "name": "Cartagena",
+        "enabled": 1,
+        "lat": 10.3997,
+        "lng": -75.5144,
+        "id_departamento": 13
+    },
+    {
+        "id": 13006,
+        "name": "Achí",
+        "enabled": 1,
+        "lat": 8.25,
+        "lng": -74.5,
+        "id_departamento": 13
+    },
+    {
+        "id": 13030,
+        "name": "Altos del Rosario",
+        "enabled": 1,
+        "lat": 8.79444,
+        "lng": -74.1658,
+        "id_departamento": 13
+    },
+    {
+        "id": 13042,
+        "name": "Arenal",
+        "enabled": 1,
+        "lat": 8.46667,
+        "lng": -73.95,
+        "id_departamento": 13
+    },
+    {
+        "id": 13052,
+        "name": "Arjona",
+        "enabled": 1,
+        "lat": 10.1667,
+        "lng": -75.3333,
+        "id_departamento": 13
+    },
+    {
+        "id": 13062,
+        "name": "Arroyohondo",
+        "enabled": 1,
+        "lat": 10.2497,
+        "lng": -75.0114,
+        "id_departamento": 13
+    },
+    {
+        "id": 13074,
+        "name": "Barranco de Loba",
+        "enabled": 1,
+        "lat": 8.83333,
+        "lng": -74.1667,
+        "id_departamento": 13
+    },
+    {
+        "id": 13140,
+        "name": "Calamar",
+        "enabled": 1,
+        "lat": 10.25,
+        "lng": -75,
+        "id_departamento": 13
+    },
+    {
+        "id": 13160,
+        "name": "Cantagallo",
+        "enabled": 1,
+        "lat": 7.37917,
+        "lng": -73.9181,
+        "id_departamento": 13
+    },
+    {
+        "id": 13188,
+        "name": "Cicuco",
+        "enabled": 1,
+        "lat": 9.41667,
+        "lng": -74.7333,
+        "id_departamento": 13
+    },
+    {
+        "id": 13212,
+        "name": "Córdoba",
+        "enabled": 1,
+        "lat": 9.5,
+        "lng": -74.9167,
+        "id_departamento": 13
+    },
+    {
+        "id": 13222,
+        "name": "Clemencia",
+        "enabled": 1,
+        "lat": 10.5892,
+        "lng": -75.3342,
+        "id_departamento": 13
+    },
+    {
+        "id": 13244,
+        "name": "El Carmen de Bolívar",
+        "enabled": 1,
+        "lat": 9.75,
+        "lng": -75.1667,
+        "id_departamento": 13
+    },
+    {
+        "id": 13248,
+        "name": "El Guamo",
+        "enabled": 1,
+        "lat": 10.0833,
+        "lng": -74.9167,
+        "id_departamento": 13
+    },
+    {
+        "id": 13268,
+        "name": "El Peñon",
+        "enabled": 1,
+        "lat": 8.98333,
+        "lng": -73.95,
+        "id_departamento": 13
+    },
+    {
+        "id": 13300,
+        "name": "Hatillo de Loba",
+        "enabled": 1,
+        "lat": 8.95861,
+        "lng": -74.0808,
+        "id_departamento": 13
+    },
+    {
+        "id": 13430,
+        "name": "Magangué",
+        "enabled": 1,
+        "lat": 9.24139,
+        "lng": -74.7533,
+        "id_departamento": 13
+    },
+    {
+        "id": 13433,
+        "name": "Mahates",
+        "enabled": 1,
+        "lat": 10.1667,
+        "lng": -75.1667,
+        "id_departamento": 13
+    },
+    {
+        "id": 13440,
+        "name": "Margarita",
+        "enabled": 1,
+        "lat": 9.08333,
+        "lng": -74.2,
+        "id_departamento": 13
+    },
+    {
+        "id": 13442,
+        "name": "María la Baja",
+        "enabled": 1,
+        "lat": 10,
+        "lng": -75.3333,
+        "id_departamento": 13
+    },
+    {
+        "id": 13458,
+        "name": "Montecristo",
+        "enabled": 1,
+        "lat": 8.29944,
+        "lng": -74.4756,
+        "id_departamento": 13
+    },
+    {
+        "id": 13468,
+        "name": "Mompós",
+        "enabled": 1,
+        "lat": 9.25,
+        "lng": -74.5833,
+        "id_departamento": 13
+    },
+    {
+        "id": 13473,
+        "name": "Morales",
+        "enabled": 1,
+        "lat": 8.41667,
+        "lng": -74,
+        "id_departamento": 13
+    },
+    {
+        "id": 13490,
+        "name": "Norosí",
+        "enabled": 1,
+        "lat": 8.53333,
+        "lng": -74.0333,
+        "id_departamento": 13
+    },
+    {
+        "id": 13549,
+        "name": "Pinillos",
+        "enabled": 1,
+        "lat": 8.91722,
+        "lng": -74.4664,
+        "id_departamento": 13
+    },
+    {
+        "id": 13580,
+        "name": "Regidor",
+        "enabled": 1,
+        "lat": 8.66667,
+        "lng": -73.8333,
+        "id_departamento": 13
+    },
+    {
+        "id": 13600,
+        "name": "Río Viejo",
+        "enabled": 1,
+        "lat": 8.59,
+        "lng": -73.8436,
+        "id_departamento": 13
+    },
+    {
+        "id": 13620,
+        "name": "San Cristobal",
+        "enabled": 1,
+        "lat": 9.88333,
+        "lng": -75.25,
+        "id_departamento": 13
+    },
+    {
+        "id": 13647,
+        "name": "San Estanislao",
+        "enabled": 1,
+        "lat": 10.3983,
+        "lng": -75.1511,
+        "id_departamento": 13
+    },
+    {
+        "id": 13650,
+        "name": "San Fernando",
+        "enabled": 1,
+        "lat": 9.08333,
+        "lng": -74.3333,
+        "id_departamento": 13
+    },
+    {
+        "id": 13654,
+        "name": "San Jacinto",
+        "enabled": 1,
+        "lat": 9.83333,
+        "lng": -75.0833,
+        "id_departamento": 13
+    },
+    {
+        "id": 13655,
+        "name": "San Jacinto del Cauca",
+        "enabled": 1,
+        "lat": 9.83167,
+        "lng": -75.1264,
+        "id_departamento": 13
+    },
+    {
+        "id": 13657,
+        "name": "San Juan de Nepomuceno",
+        "enabled": 1,
+        "lat": 9.95667,
+        "lng": -75.0867,
+        "id_departamento": 13
+    },
+    {
+        "id": 13667,
+        "name": "San Martín de Loba",
+        "enabled": 1,
+        "lat": 8.83333,
+        "lng": -73.9167,
+        "id_departamento": 13
+    },
+    {
+        "id": 13670,
+        "name": "San Pablo",
+        "enabled": 1,
+        "lat": 10.0528,
+        "lng": -75.2681,
+        "id_departamento": 13
+    },
+    {
+        "id": 13673,
+        "name": "Santa Catalina",
+        "enabled": 1,
+        "lat": 10.5833,
+        "lng": -75.25,
+        "id_departamento": 13
+    },
+    {
+        "id": 13683,
+        "name": "Santa Rosa",
+        "enabled": 1,
+        "lat": 10.45,
+        "lng": -75.3333,
+        "id_departamento": 13
+    },
+    {
+        "id": 13688,
+        "name": "Santa Rosa del Sur",
+        "enabled": 1,
+        "lat": 7.96444,
+        "lng": -74.0544,
+        "id_departamento": 13
+    },
+    {
+        "id": 13744,
+        "name": "Simití",
+        "enabled": 1,
+        "lat": 7.58333,
+        "lng": -74.1667,
+        "id_departamento": 13
+    },
+    {
+        "id": 13760,
+        "name": "Soplaviento",
+        "enabled": 1,
+        "lat": 10.3333,
+        "lng": -75.1,
+        "id_departamento": 13
+    },
+    {
+        "id": 13780,
+        "name": "Talaigua Nuevo",
+        "enabled": 1,
+        "lat": 9.30694,
+        "lng": -74.5686,
+        "id_departamento": 13
+    },
+    {
+        "id": 13810,
+        "name": "Tiquisio (Puerto Rico)",
+        "enabled": 1,
+        "lat": 8.55972,
+        "lng": -74.2669,
+        "id_departamento": 13
+    },
+    {
+        "id": 13836,
+        "name": "Turbaco",
+        "enabled": 1,
+        "lat": 10.35,
+        "lng": -75.3333,
+        "id_departamento": 13
+    },
+    {
+        "id": 13838,
+        "name": "Turbaná",
+        "enabled": 1,
+        "lat": 10.25,
+        "lng": -75.4167,
+        "id_departamento": 13
+    },
+    {
+        "id": 13873,
+        "name": "Villanueva",
+        "enabled": 1,
+        "lat": 10.45,
+        "lng": -75.25,
+        "id_departamento": 13
+    },
+    {
+        "id": 13894,
+        "name": "Zambrano",
+        "enabled": 1,
+        "lat": 9.75,
+        "lng": -74.8333,
+        "id_departamento": 13
+    },
+    {
+        "id": 15001,
+        "name": "Tunja",
+        "enabled": 1,
+        "lat": 5.53528,
+        "lng": -73.3678,
+        "id_departamento": 15
+    },
+    {
+        "id": 15022,
+        "name": "Almeida",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -73.3333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15047,
+        "name": "Aquitania",
+        "enabled": 1,
+        "lat": 5.51972,
+        "lng": -72.8875,
+        "id_departamento": 15
+    },
+    {
+        "id": 15051,
+        "name": "Arcabuco",
+        "enabled": 1,
+        "lat": 5.8,
+        "lng": -73.3833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15087,
+        "name": "Belén",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -72.9167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15090,
+        "name": "Berbeo",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -73,
+        "id_departamento": 15
+    },
+    {
+        "id": 15092,
+        "name": "Beteitiva",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -72.8333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15097,
+        "name": "Boavita",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -72.5833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15104,
+        "name": "Boyacá",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -72.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15106,
+        "name": "Briceño",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -73.8333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15109,
+        "name": "Buenavista",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -73.9667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15114,
+        "name": "Busbanza",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -72.85,
+        "id_departamento": 15
+    },
+    {
+        "id": 15131,
+        "name": "Caldas",
+        "enabled": 1,
+        "lat": 5.55,
+        "lng": -73.8833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15135,
+        "name": "Campohermoso",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -73,
+        "id_departamento": 15
+    },
+    {
+        "id": 15162,
+        "name": "Cerinza",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -72.9167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15172,
+        "name": "Chinavita",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -73.3333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15176,
+        "name": "Chiquinquirá",
+        "enabled": 1,
+        "lat": 5.63333,
+        "lng": -73.75,
+        "id_departamento": 15
+    },
+    {
+        "id": 15180,
+        "name": "Chiscas",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -72.3333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15183,
+        "name": "Chita",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -72.4167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15185,
+        "name": "Chitaraque",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -73.3667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15187,
+        "name": "Chivatá",
+        "enabled": 1,
+        "lat": 5.53333,
+        "lng": -73.2667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15189,
+        "name": "Ciénaga",
+        "enabled": 1,
+        "lat": 5.46667,
+        "lng": -73.25,
+        "id_departamento": 15
+    },
+    {
+        "id": 15204,
+        "name": "Cómbita",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -73.25,
+        "id_departamento": 15
+    },
+    {
+        "id": 15212,
+        "name": "Coper",
+        "enabled": 1,
+        "lat": 5.43333,
+        "lng": -74.0333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15215,
+        "name": "Corrales",
+        "enabled": 1,
+        "lat": 5.86667,
+        "lng": -72.8333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15218,
+        "name": "Covarachía",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -72.7,
+        "id_departamento": 15
+    },
+    {
+        "id": 15223,
+        "name": "Cubará",
+        "enabled": 1,
+        "lat": 7.04111,
+        "lng": -72.0608,
+        "id_departamento": 15
+    },
+    {
+        "id": 15224,
+        "name": "Cucaita",
+        "enabled": 1,
+        "lat": 5.53333,
+        "lng": -73.4667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15226,
+        "name": "Cuitiva",
+        "enabled": 1,
+        "lat": 5.65,
+        "lng": -72.9167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15232,
+        "name": "Chíquiza",
+        "enabled": 1,
+        "lat": 5.60833,
+        "lng": -73.4886,
+        "id_departamento": 15
+    },
+    {
+        "id": 15236,
+        "name": "Chívor",
+        "enabled": 1,
+        "lat": 4.88556,
+        "lng": -73.3689,
+        "id_departamento": 15
+    },
+    {
+        "id": 15238,
+        "name": "Duitama",
+        "enabled": 1,
+        "lat": 5.82694,
+        "lng": -73.0203,
+        "id_departamento": 15
+    },
+    {
+        "id": 15244,
+        "name": "El Cocuy",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -72.4167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15248,
+        "name": "El Espino",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -72.4167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15272,
+        "name": "Firavitoba",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -72.9667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15276,
+        "name": "Floresta",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -72.9167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15293,
+        "name": "Gachantivá",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -73.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15296,
+        "name": "Gámeza",
+        "enabled": 1,
+        "lat": 5.85,
+        "lng": -72.75,
+        "id_departamento": 15
+    },
+    {
+        "id": 15299,
+        "name": "Garagoa",
+        "enabled": 1,
+        "lat": 5.13333,
+        "lng": -73.3,
+        "id_departamento": 15
+    },
+    {
+        "id": 15317,
+        "name": "Guacamayas",
+        "enabled": 1,
+        "lat": 6.5,
+        "lng": -72.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15322,
+        "name": "Guateque",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -73.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15325,
+        "name": "Guayatá",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -73.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15332,
+        "name": "Guicán",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -72.1667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15362,
+        "name": "Izá",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -72.9167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15367,
+        "name": "Jenesano",
+        "enabled": 1,
+        "lat": 5.38889,
+        "lng": -73.3681,
+        "id_departamento": 15
+    },
+    {
+        "id": 15368,
+        "name": "Jericó",
+        "enabled": 1,
+        "lat": 6.2,
+        "lng": -72.5833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15377,
+        "name": "Labranzagrande",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -72.5833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15380,
+        "name": "La Capilla",
+        "enabled": 1,
+        "lat": 5.15,
+        "lng": -73.45,
+        "id_departamento": 15
+    },
+    {
+        "id": 15401,
+        "name": "La Victoria",
+        "enabled": 1,
+        "lat": 5.52583,
+        "lng": -74.2361,
+        "id_departamento": 15
+    },
+    {
+        "id": 15403,
+        "name": "La Uvita",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -72.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15407,
+        "name": "Villa de Leiva",
+        "enabled": 1,
+        "lat": 5.63333,
+        "lng": -73.5333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15425,
+        "name": "Macanal",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -73.25,
+        "id_departamento": 15
+    },
+    {
+        "id": 15442,
+        "name": "Maripí",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -74,
+        "id_departamento": 15
+    },
+    {
+        "id": 15455,
+        "name": "Miraflores",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -73.1667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15464,
+        "name": "Mongua",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -72.6667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15466,
+        "name": "Monguí",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -72.8333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15469,
+        "name": "Moniquirá",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -73.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15476,
+        "name": "Motavita",
+        "enabled": 1,
+        "lat": 5.57972,
+        "lng": -73.3714,
+        "id_departamento": 15
+    },
+    {
+        "id": 15480,
+        "name": "Muzo",
+        "enabled": 1,
+        "lat": 5.51667,
+        "lng": -74.1167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15491,
+        "name": "Nobsa",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -72.9167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15494,
+        "name": "Nuevo Colón",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -73.4167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15500,
+        "name": "Oicatá",
+        "enabled": 1,
+        "lat": 5.6,
+        "lng": -73.3167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15507,
+        "name": "Otanche",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -74.25,
+        "id_departamento": 15
+    },
+    {
+        "id": 15511,
+        "name": "Pachavita",
+        "enabled": 1,
+        "lat": 5.13333,
+        "lng": -73.4,
+        "id_departamento": 15
+    },
+    {
+        "id": 15514,
+        "name": "Páez",
+        "enabled": 1,
+        "lat": 5.10444,
+        "lng": -73.0556,
+        "id_departamento": 15
+    },
+    {
+        "id": 15516,
+        "name": "Paipa",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -73.1,
+        "id_departamento": 15
+    },
+    {
+        "id": 15518,
+        "name": "Pajarito",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -72.6667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15522,
+        "name": "Panqueba",
+        "enabled": 1,
+        "lat": 6.5,
+        "lng": -72.4167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15531,
+        "name": "Pauna",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -73.9167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15532,
+        "name": "Paya",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -72.3817,
+        "id_departamento": 15
+    },
+    {
+        "id": 15537,
+        "name": "Paz de Río",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -72.75,
+        "id_departamento": 15
+    },
+    {
+        "id": 15542,
+        "name": "Pesca",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -73.05,
+        "id_departamento": 15
+    },
+    {
+        "id": 15550,
+        "name": "Pisva",
+        "enabled": 1,
+        "lat": 5.74278,
+        "lng": -72.4894,
+        "id_departamento": 15
+    },
+    {
+        "id": 15572,
+        "name": "Puerto Boyacá",
+        "enabled": 1,
+        "lat": 5.97806,
+        "lng": -74.5897,
+        "id_departamento": 15
+    },
+    {
+        "id": 15580,
+        "name": "Quipama",
+        "enabled": 1,
+        "lat": 5.52222,
+        "lng": -74.1808,
+        "id_departamento": 15
+    },
+    {
+        "id": 15599,
+        "name": "Ramiriquí",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -73.3333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15600,
+        "name": "Ráquira",
+        "enabled": 1,
+        "lat": 5.61667,
+        "lng": -73.6333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15621,
+        "name": "Rondón",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -73.1667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15632,
+        "name": "Saboyá",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -73.7,
+        "id_departamento": 15
+    },
+    {
+        "id": 15638,
+        "name": "Sáchica",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -73.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15646,
+        "name": "Samacá",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -73.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15660,
+        "name": "San Eduardo",
+        "enabled": 1,
+        "lat": 5.21667,
+        "lng": -73.1333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15664,
+        "name": "San José de Pare",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -73.4667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15667,
+        "name": "San Luís de Gaceno",
+        "enabled": 1,
+        "lat": 4.82139,
+        "lng": -73.1675,
+        "id_departamento": 15
+    },
+    {
+        "id": 15673,
+        "name": "San Mateo",
+        "enabled": 1,
+        "lat": 6.5,
+        "lng": -72.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15676,
+        "name": "San Miguel de Sema",
+        "enabled": 1,
+        "lat": 5.55,
+        "lng": -73.75,
+        "id_departamento": 15
+    },
+    {
+        "id": 15681,
+        "name": "San Pablo de Borbur",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -74.0833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15686,
+        "name": "Santana",
+        "enabled": 1,
+        "lat": 6.05722,
+        "lng": -73.4822,
+        "id_departamento": 15
+    },
+    {
+        "id": 15690,
+        "name": "Santa María",
+        "enabled": 1,
+        "lat": 4.86167,
+        "lng": -73.2642,
+        "id_departamento": 15
+    },
+    {
+        "id": 15693,
+        "name": "Santa Rosa de Viterbo",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -73,
+        "id_departamento": 15
+    },
+    {
+        "id": 15696,
+        "name": "Santa Sofía",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -73.5833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15720,
+        "name": "Sativanorte",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -72.6667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15723,
+        "name": "Sativasur",
+        "enabled": 1,
+        "lat": 6.13333,
+        "lng": -72.6667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15740,
+        "name": "Siachoque",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -73.1667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15753,
+        "name": "Soatá",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -72.6667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15755,
+        "name": "Socotá",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -72.5833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15757,
+        "name": "Socha",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -72.6667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15759,
+        "name": "Sogamoso",
+        "enabled": 1,
+        "lat": 5.72056,
+        "lng": -72.9297,
+        "id_departamento": 15
+    },
+    {
+        "id": 15761,
+        "name": "Somondoco",
+        "enabled": 1,
+        "lat": 4.98778,
+        "lng": -73.4361,
+        "id_departamento": 15
+    },
+    {
+        "id": 15762,
+        "name": "Sora",
+        "enabled": 1,
+        "lat": 5.56667,
+        "lng": -73.4333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15763,
+        "name": "Sotaquirá",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -73.25,
+        "id_departamento": 15
+    },
+    {
+        "id": 15764,
+        "name": "Soracá",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -73.3167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15774,
+        "name": "Susacón",
+        "enabled": 1,
+        "lat": 6.26667,
+        "lng": -72.6667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15776,
+        "name": "Sutamarchán",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -73.5833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15778,
+        "name": "Sutatenza",
+        "enabled": 1,
+        "lat": 5.01667,
+        "lng": -73.45,
+        "id_departamento": 15
+    },
+    {
+        "id": 15790,
+        "name": "Tasco",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -72.7,
+        "id_departamento": 15
+    },
+    {
+        "id": 15798,
+        "name": "Tenza",
+        "enabled": 1,
+        "lat": 5.15,
+        "lng": -73.45,
+        "id_departamento": 15
+    },
+    {
+        "id": 15804,
+        "name": "Tibaná",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -73.3833,
+        "id_departamento": 15
+    },
+    {
+        "id": 15806,
+        "name": "Tibasosa",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -72.9667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15808,
+        "name": "Tinjacá",
+        "enabled": 1,
+        "lat": 5.63333,
+        "lng": -73.65,
+        "id_departamento": 15
+    },
+    {
+        "id": 15810,
+        "name": "Tipacoque",
+        "enabled": 1,
+        "lat": 6.42333,
+        "lng": -72.6953,
+        "id_departamento": 15
+    },
+    {
+        "id": 15814,
+        "name": "Toca",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -73.1667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15816,
+        "name": "Toguí",
+        "enabled": 1,
+        "lat": 5.95,
+        "lng": -73.4167,
+        "id_departamento": 15
+    },
+    {
+        "id": 15820,
+        "name": "Topagá",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -72.8333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15822,
+        "name": "Tota",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -73,
+        "id_departamento": 15
+    },
+    {
+        "id": 15832,
+        "name": "Tunungua",
+        "enabled": 1,
+        "lat": 5.73333,
+        "lng": -73.9333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15835,
+        "name": "Turmequé",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -73.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15837,
+        "name": "Tuta",
+        "enabled": 1,
+        "lat": 5.75,
+        "lng": -73.1667,
+        "id_departamento": 15
+    },
+    {
+        "id": 15839,
+        "name": "Tutasá",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -72.8333,
+        "id_departamento": 15
+    },
+    {
+        "id": 15842,
+        "name": "Úmbita",
+        "enabled": 1,
+        "lat": 5.23333,
+        "lng": -73.45,
+        "id_departamento": 15
+    },
+    {
+        "id": 15861,
+        "name": "Ventaquemada",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -73.5,
+        "id_departamento": 15
+    },
+    {
+        "id": 15879,
+        "name": "Viracachá",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -73.25,
+        "id_departamento": 15
+    },
+    {
+        "id": 15897,
+        "name": "Zetaquirá",
+        "enabled": 1,
+        "lat": 5.35,
+        "lng": -73.1667,
+        "id_departamento": 15
+    },
+    {
+        "id": 17001,
+        "name": "Manizales",
+        "enabled": 1,
+        "lat": 5.07,
+        "lng": -75.5206,
+        "id_departamento": 17
+    },
+    {
+        "id": 17013,
+        "name": "Aguadas",
+        "enabled": 1,
+        "lat": 5.63333,
+        "lng": -75.4167,
+        "id_departamento": 17
+    },
+    {
+        "id": 17042,
+        "name": "Anserma",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -75.75,
+        "id_departamento": 17
+    },
+    {
+        "id": 17050,
+        "name": "Aranzazu",
+        "enabled": 1,
+        "lat": 5.3,
+        "lng": -75.45,
+        "id_departamento": 17
+    },
+    {
+        "id": 17088,
+        "name": "Belalcázar",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -75.8333,
+        "id_departamento": 17
+    },
+    {
+        "id": 17174,
+        "name": "Chinchiná",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -75.6667,
+        "id_departamento": 17
+    },
+    {
+        "id": 17272,
+        "name": "Filadelfia",
+        "enabled": 1,
+        "lat": 5.3,
+        "lng": -75.6,
+        "id_departamento": 17
+    },
+    {
+        "id": 17380,
+        "name": "La Dorada",
+        "enabled": 1,
+        "lat": 5.53333,
+        "lng": -74.7,
+        "id_departamento": 17
+    },
+    {
+        "id": 17388,
+        "name": "La Merced",
+        "enabled": 1,
+        "lat": 5.40194,
+        "lng": -75.8847,
+        "id_departamento": 17
+    },
+    {
+        "id": 17433,
+        "name": "Manzanares",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -75.1667,
+        "id_departamento": 17
+    },
+    {
+        "id": 17442,
+        "name": "Marmato",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -75.5833,
+        "id_departamento": 17
+    },
+    {
+        "id": 17444,
+        "name": "Marquetalia",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -75,
+        "id_departamento": 17
+    },
+    {
+        "id": 17446,
+        "name": "Marulanda",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -75.25,
+        "id_departamento": 17
+    },
+    {
+        "id": 17486,
+        "name": "Neira",
+        "enabled": 1,
+        "lat": 5.16667,
+        "lng": -75.5,
+        "id_departamento": 17
+    },
+    {
+        "id": 17495,
+        "name": "Norcasia",
+        "enabled": 1,
+        "lat": 5.56667,
+        "lng": -74.8833,
+        "id_departamento": 17
+    },
+    {
+        "id": 17513,
+        "name": "Pácora",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -75.5,
+        "id_departamento": 17
+    },
+    {
+        "id": 17524,
+        "name": "Palestina",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -75.6667,
+        "id_departamento": 17
+    },
+    {
+        "id": 17541,
+        "name": "Pensilvania",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -75.0833,
+        "id_departamento": 17
+    },
+    {
+        "id": 17614,
+        "name": "Río Sucio",
+        "enabled": 1,
+        "lat": 5.37917,
+        "lng": -75.6161,
+        "id_departamento": 17
+    },
+    {
+        "id": 17616,
+        "name": "Risaralda",
+        "enabled": 1,
+        "lat": 5.16667,
+        "lng": -75.75,
+        "id_departamento": 17
+    },
+    {
+        "id": 17653,
+        "name": "Salamina",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -75.4167,
+        "id_departamento": 17
+    },
+    {
+        "id": 17662,
+        "name": "Samaná",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -74.9167,
+        "id_departamento": 17
+    },
+    {
+        "id": 17665,
+        "name": "San José",
+        "enabled": 1,
+        "lat": 5.08583,
+        "lng": -75.7883,
+        "id_departamento": 17
+    },
+    {
+        "id": 17777,
+        "name": "Supía",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -75.6333,
+        "id_departamento": 17
+    },
+    {
+        "id": 17867,
+        "name": "La Victoria",
+        "enabled": 1,
+        "lat": 4.52389,
+        "lng": -76.0411,
+        "id_departamento": 17
+    },
+    {
+        "id": 17873,
+        "name": "Villamaría",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -75.5,
+        "id_departamento": 17
+    },
+    {
+        "id": 17877,
+        "name": "Viterbo",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -75.8667,
+        "id_departamento": 17
+    },
+    {
+        "id": 18001,
+        "name": "Florencia",
+        "enabled": 1,
+        "lat": 1.6175,
+        "lng": -75.6175,
+        "id_departamento": 18
+    },
+    {
+        "id": 18029,
+        "name": "Albania",
+        "enabled": 1,
+        "lat": 1.33167,
+        "lng": -75.8822,
+        "id_departamento": 18
+    },
+    {
+        "id": 18094,
+        "name": "Belén de los Andaquíes",
+        "enabled": 1,
+        "lat": 1.41667,
+        "lng": -75.9167,
+        "id_departamento": 18
+    },
+    {
+        "id": 18150,
+        "name": "Cartagena del Chairá",
+        "enabled": 1,
+        "lat": 1.35,
+        "lng": -74.84,
+        "id_departamento": 18
+    },
+    {
+        "id": 18205,
+        "name": "Curillo",
+        "enabled": 1,
+        "lat": 1.03528,
+        "lng": -75.9247,
+        "id_departamento": 18
+    },
+    {
+        "id": 18247,
+        "name": "El Doncello",
+        "enabled": 1,
+        "lat": 1.67944,
+        "lng": -75.2792,
+        "id_departamento": 18
+    },
+    {
+        "id": 18256,
+        "name": "El Paujil",
+        "enabled": 1,
+        "lat": 1.564,
+        "lng": -75.332,
+        "id_departamento": 18
+    },
+    {
+        "id": 18410,
+        "name": "La Montañita",
+        "enabled": 1,
+        "lat": 1.58333,
+        "lng": -75.25,
+        "id_departamento": 18
+    },
+    {
+        "id": 18460,
+        "name": "Milán",
+        "enabled": 1,
+        "lat": 1.34833,
+        "lng": -75.5117,
+        "id_departamento": 18
+    },
+    {
+        "id": 18479,
+        "name": "Morelia",
+        "enabled": 1,
+        "lat": 1.4875,
+        "lng": -75.725,
+        "id_departamento": 18
+    },
+    {
+        "id": 18592,
+        "name": "Puerto Rico",
+        "enabled": 1,
+        "lat": 1.91417,
+        "lng": -75.145,
+        "id_departamento": 18
+    },
+    {
+        "id": 18610,
+        "name": "San José del Fragua",
+        "enabled": 1,
+        "lat": 1.36111,
+        "lng": -75.9883,
+        "id_departamento": 18
+    },
+    {
+        "id": 18753,
+        "name": "San Vicente del Caguán",
+        "enabled": 1,
+        "lat": 2.1525,
+        "lng": -74.7889,
+        "id_departamento": 18
+    },
+    {
+        "id": 18765,
+        "name": "Solano",
+        "enabled": 1,
+        "lat": 0.714722,
+        "lng": -75.2486,
+        "id_departamento": 18
+    },
+    {
+        "id": 18785,
+        "name": "Solita",
+        "enabled": 1,
+        "lat": 0.9,
+        "lng": -75.623,
+        "id_departamento": 18
+    },
+    {
+        "id": 18860,
+        "name": "Valparaiso",
+        "enabled": 1,
+        "lat": 1.19917,
+        "lng": -75.7097,
+        "id_departamento": 18
+    },
+    {
+        "id": 19001,
+        "name": "Popayán",
+        "enabled": 1,
+        "lat": 3.2775,
+        "lng": -75.6214,
+        "id_departamento": 19
+    },
+    {
+        "id": 19022,
+        "name": "Almaguer",
+        "enabled": 1,
+        "lat": 1.91667,
+        "lng": -76.8333,
+        "id_departamento": 19
+    },
+    {
+        "id": 19050,
+        "name": "Argelia",
+        "enabled": 1,
+        "lat": 2.26667,
+        "lng": -77.25,
+        "id_departamento": 19
+    },
+    {
+        "id": 19075,
+        "name": "Balboa",
+        "enabled": 1,
+        "lat": 2.1,
+        "lng": -77.2,
+        "id_departamento": 19
+    },
+    {
+        "id": 19100,
+        "name": "Bolívar",
+        "enabled": 1,
+        "lat": 1.83333,
+        "lng": -76.9167,
+        "id_departamento": 19
+    },
+    {
+        "id": 19110,
+        "name": "Buenos Aires",
+        "enabled": 1,
+        "lat": 2.91667,
+        "lng": -76.6667,
+        "id_departamento": 19
+    },
+    {
+        "id": 19130,
+        "name": "Cajibío",
+        "enabled": 1,
+        "lat": 2.66667,
+        "lng": -76.6667,
+        "id_departamento": 19
+    },
+    {
+        "id": 19137,
+        "name": "Caldono",
+        "enabled": 1,
+        "lat": 2.83333,
+        "lng": -76.4167,
+        "id_departamento": 19
+    },
+    {
+        "id": 19142,
+        "name": "Caloto",
+        "enabled": 1,
+        "lat": 3.08333,
+        "lng": -76.3333,
+        "id_departamento": 19
+    },
+    {
+        "id": 19212,
+        "name": "Corinto",
+        "enabled": 1,
+        "lat": 3.16667,
+        "lng": -76.2,
+        "id_departamento": 19
+    },
+    {
+        "id": 19256,
+        "name": "El Tambo",
+        "enabled": 1,
+        "lat": 2.5,
+        "lng": -77,
+        "id_departamento": 19
+    },
+    {
+        "id": 19290,
+        "name": "Florencia",
+        "enabled": 1,
+        "lat": 1.69444,
+        "lng": -77.0758,
+        "id_departamento": 19
+    },
+    {
+        "id": 19300,
+        "name": "Guachené",
+        "enabled": 1,
+        "lat": 3.13333,
+        "lng": -76.3833,
+        "id_departamento": 19
+    },
+    {
+        "id": 19318,
+        "name": "Guapí",
+        "enabled": 1,
+        "lat": 2.41667,
+        "lng": -77.6,
+        "id_departamento": 19
+    },
+    {
+        "id": 19355,
+        "name": "Inzá",
+        "enabled": 1,
+        "lat": 2.66667,
+        "lng": -76.0833,
+        "id_departamento": 19
+    },
+    {
+        "id": 19364,
+        "name": "Jambaló",
+        "enabled": 1,
+        "lat": 2.85,
+        "lng": -76.3167,
+        "id_departamento": 19
+    },
+    {
+        "id": 19392,
+        "name": "La Sierra",
+        "enabled": 1,
+        "lat": 2.25,
+        "lng": -76.8333,
+        "id_departamento": 19
+    },
+    {
+        "id": 19397,
+        "name": "La Vega",
+        "enabled": 1,
+        "lat": 2.08333,
+        "lng": -76.8333,
+        "id_departamento": 19
+    },
+    {
+        "id": 19418,
+        "name": "López (Micay)",
+        "enabled": 1,
+        "lat": 2.43333,
+        "lng": -76.8,
+        "id_departamento": 19
+    },
+    {
+        "id": 19450,
+        "name": "Mercaderes",
+        "enabled": 1,
+        "lat": 1.75,
+        "lng": -77.1667,
+        "id_departamento": 19
+    },
+    {
+        "id": 19455,
+        "name": "Miranda",
+        "enabled": 1,
+        "lat": 3.25,
+        "lng": -76.25,
+        "id_departamento": 19
+    },
+    {
+        "id": 19473,
+        "name": "Morales",
+        "enabled": 1,
+        "lat": 2.8,
+        "lng": -76.6667,
+        "id_departamento": 19
+    },
+    {
+        "id": 19513,
+        "name": "Padilla",
+        "enabled": 1,
+        "lat": 3.06667,
+        "lng": -76.3167,
+        "id_departamento": 19
+    },
+    {
+        "id": 19517,
+        "name": "Páez (Belalcazar)",
+        "enabled": 1,
+        "lat": 5.10444,
+        "lng": -73.0556,
+        "id_departamento": 19
+    },
+    {
+        "id": 19532,
+        "name": "Patía (El Bordo)",
+        "enabled": 1,
+        "lat": 2.11556,
+        "lng": -76.9892,
+        "id_departamento": 19
+    },
+    {
+        "id": 19533,
+        "name": "Piamonte",
+        "enabled": 1,
+        "lat": 7.78333,
+        "lng": -75.2,
+        "id_departamento": 19
+    },
+    {
+        "id": 19548,
+        "name": "Piendamó",
+        "enabled": 1,
+        "lat": 2.75,
+        "lng": -76.5,
+        "id_departamento": 19
+    },
+    {
+        "id": 19573,
+        "name": "Puerto Tejada",
+        "enabled": 1,
+        "lat": 3.25,
+        "lng": -76.4167,
+        "id_departamento": 19
+    },
+    {
+        "id": 19585,
+        "name": "Puracé (Coconuco)",
+        "enabled": 1,
+        "lat": 2.34806,
+        "lng": -76.5008,
+        "id_departamento": 19
+    },
+    {
+        "id": 19622,
+        "name": "Rosas",
+        "enabled": 1,
+        "lat": 2.33333,
+        "lng": -76.75,
+        "id_departamento": 19
+    },
+    {
+        "id": 19693,
+        "name": "San Sebastián",
+        "enabled": 1,
+        "lat": 1.91667,
+        "lng": -76.6667,
+        "id_departamento": 19
+    },
+    {
+        "id": 19698,
+        "name": "Santander de Quilichao",
+        "enabled": 1,
+        "lat": 3.01306,
+        "lng": -76.4867,
+        "id_departamento": 19
+    },
+    {
+        "id": 19701,
+        "name": "Santa Rosa",
+        "enabled": 1,
+        "lat": 1.5,
+        "lng": -76.5,
+        "id_departamento": 19
+    },
+    {
+        "id": 19743,
+        "name": "Silvia",
+        "enabled": 1,
+        "lat": 2.75,
+        "lng": -76.3333,
+        "id_departamento": 19
+    },
+    {
+        "id": 19760,
+        "name": "Sotara (Paispamba)",
+        "enabled": 1,
+        "lat": 2.25667,
+        "lng": -76.6186,
+        "id_departamento": 19
+    },
+    {
+        "id": 19780,
+        "name": "Suárez",
+        "enabled": 1,
+        "lat": 2.95889,
+        "lng": -76.6953,
+        "id_departamento": 19
+    },
+    {
+        "id": 19785,
+        "name": "Sucre",
+        "enabled": 1,
+        "lat": 2.03333,
+        "lng": -76.9167,
+        "id_departamento": 19
+    },
+    {
+        "id": 19807,
+        "name": "Timbío",
+        "enabled": 1,
+        "lat": 2.41667,
+        "lng": -76.75,
+        "id_departamento": 19
+    },
+    {
+        "id": 19809,
+        "name": "Timbiquí",
+        "enabled": 1,
+        "lat": 2.75,
+        "lng": -77.5833,
+        "id_departamento": 19
+    },
+    {
+        "id": 19821,
+        "name": "Toribío",
+        "enabled": 1,
+        "lat": 3,
+        "lng": -76.1667,
+        "id_departamento": 19
+    },
+    {
+        "id": 19824,
+        "name": "Totoró",
+        "enabled": 1,
+        "lat": 2.58333,
+        "lng": -76.3333,
+        "id_departamento": 19
+    },
+    {
+        "id": 19845,
+        "name": "Villa Rica",
+        "enabled": 1,
+        "lat": 2.51361,
+        "lng": -76.8478,
+        "id_departamento": 19
+    },
+    {
+        "id": 20001,
+        "name": "Valledupar",
+        "enabled": 1,
+        "lat": 10.4769,
+        "lng": -73.2506,
+        "id_departamento": 20
+    },
+    {
+        "id": 20011,
+        "name": "Aguachica",
+        "enabled": 1,
+        "lat": 8.33333,
+        "lng": -73.5833,
+        "id_departamento": 20
+    },
+    {
+        "id": 20013,
+        "name": "Agustín Codazzi",
+        "enabled": 1,
+        "lat": 9.91667,
+        "lng": -73.25,
+        "id_departamento": 20
+    },
+    {
+        "id": 20032,
+        "name": "Astrea",
+        "enabled": 1,
+        "lat": 9.50111,
+        "lng": -73.9803,
+        "id_departamento": 20
+    },
+    {
+        "id": 20045,
+        "name": "Becerríl",
+        "enabled": 1,
+        "lat": 9.705,
+        "lng": -73.2847,
+        "id_departamento": 20
+    },
+    {
+        "id": 20060,
+        "name": "Bosconia",
+        "enabled": 1,
+        "lat": 9.97611,
+        "lng": -73.8903,
+        "id_departamento": 20
+    },
+    {
+        "id": 20175,
+        "name": "Chimichagua",
+        "enabled": 1,
+        "lat": 9.25778,
+        "lng": -73.8178,
+        "id_departamento": 20
+    },
+    {
+        "id": 20178,
+        "name": "Chiriguaná",
+        "enabled": 1,
+        "lat": 9.5,
+        "lng": -73.4167,
+        "id_departamento": 20
+    },
+    {
+        "id": 20228,
+        "name": "Curumaní",
+        "enabled": 1,
+        "lat": 9.20417,
+        "lng": -73.5486,
+        "id_departamento": 20
+    },
+    {
+        "id": 20238,
+        "name": "El Copey",
+        "enabled": 1,
+        "lat": 10.1506,
+        "lng": -73.965,
+        "id_departamento": 20
+    },
+    {
+        "id": 20250,
+        "name": "El Paso",
+        "enabled": 1,
+        "lat": 9.66222,
+        "lng": -73.7519,
+        "id_departamento": 20
+    },
+    {
+        "id": 20295,
+        "name": "Gamarra",
+        "enabled": 1,
+        "lat": 8.33333,
+        "lng": -73.6667,
+        "id_departamento": 20
+    },
+    {
+        "id": 20310,
+        "name": "Gonzalez",
+        "enabled": 1,
+        "lat": 8.4,
+        "lng": -73.3333,
+        "id_departamento": 20
+    },
+    {
+        "id": 20383,
+        "name": "La Gloria",
+        "enabled": 1,
+        "lat": 8.58333,
+        "lng": -73.5833,
+        "id_departamento": 20
+    },
+    {
+        "id": 20400,
+        "name": "La Jagua de Ibirico",
+        "enabled": 1,
+        "lat": 9.56417,
+        "lng": -73.3375,
+        "id_departamento": 20
+    },
+    {
+        "id": 20443,
+        "name": "Manaure Balcón del Cesar",
+        "enabled": 1,
+        "lat": 10.3928,
+        "lng": -73.0325,
+        "id_departamento": 20
+    },
+    {
+        "id": 20517,
+        "name": "Pailitas",
+        "enabled": 1,
+        "lat": 8.96611,
+        "lng": -73.6317,
+        "id_departamento": 20
+    },
+    {
+        "id": 20550,
+        "name": "Pelaya",
+        "enabled": 1,
+        "lat": 8.69167,
+        "lng": -73.6664,
+        "id_departamento": 20
+    },
+    {
+        "id": 20570,
+        "name": "Pueblo Bello",
+        "enabled": 1,
+        "lat": 10.3667,
+        "lng": -73.6333,
+        "id_departamento": 20
+    },
+    {
+        "id": 20614,
+        "name": "Río de oro",
+        "enabled": 1,
+        "lat": 8,
+        "lng": -73.5,
+        "id_departamento": 20
+    },
+    {
+        "id": 20621,
+        "name": "La Paz (Robles)",
+        "enabled": 1,
+        "lat": 10.1667,
+        "lng": -73.25,
+        "id_departamento": 20
+    },
+    {
+        "id": 20710,
+        "name": "San Alberto",
+        "enabled": 1,
+        "lat": 7.7525,
+        "lng": -73.3892,
+        "id_departamento": 20
+    },
+    {
+        "id": 20750,
+        "name": "San Diego",
+        "enabled": 1,
+        "lat": 10.3375,
+        "lng": -73.1825,
+        "id_departamento": 20
+    },
+    {
+        "id": 20770,
+        "name": "San Martín",
+        "enabled": 1,
+        "lat": 8.00472,
+        "lng": -73.5153,
+        "id_departamento": 20
+    },
+    {
+        "id": 20787,
+        "name": "Tamalameque",
+        "enabled": 1,
+        "lat": 8.83333,
+        "lng": -73.5833,
+        "id_departamento": 20
+    },
+    {
+        "id": 23001,
+        "name": "Monteria",
+        "enabled": 1,
+        "lat": 8.7575,
+        "lng": -75.89,
+        "id_departamento": 23
+    },
+    {
+        "id": 23068,
+        "name": "Ayapel",
+        "enabled": 1,
+        "lat": 8.25,
+        "lng": -75.25,
+        "id_departamento": 23
+    },
+    {
+        "id": 23079,
+        "name": "Buenavista",
+        "enabled": 1,
+        "lat": 8.7575,
+        "lng": -75.89,
+        "id_departamento": 23
+    },
+    {
+        "id": 23090,
+        "name": "Canalete",
+        "enabled": 1,
+        "lat": 8.67611,
+        "lng": -76.2042,
+        "id_departamento": 23
+    },
+    {
+        "id": 23162,
+        "name": "Cereté",
+        "enabled": 1,
+        "lat": 8.91667,
+        "lng": -76,
+        "id_departamento": 23
+    },
+    {
+        "id": 23168,
+        "name": "Chimá",
+        "enabled": 1,
+        "lat": 9.08333,
+        "lng": -75.6333,
+        "id_departamento": 23
+    },
+    {
+        "id": 23182,
+        "name": "Chinú",
+        "enabled": 1,
+        "lat": 9.08333,
+        "lng": -75.3333,
+        "id_departamento": 23
+    },
+    {
+        "id": 23189,
+        "name": "Ciénaga de Oro",
+        "enabled": 1,
+        "lat": 8.83333,
+        "lng": -75.6667,
+        "id_departamento": 23
+    },
+    {
+        "id": 23300,
+        "name": "Cotorra",
+        "enabled": 1,
+        "lat": 9.05,
+        "lng": -75.8,
+        "id_departamento": 23
+    },
+    {
+        "id": 23350,
+        "name": "La Apartada y La Frontera",
+        "enabled": 1,
+        "lat": 0,
+        "lng": 0,
+        "id_departamento": 23
+    },
+    {
+        "id": 23417,
+        "name": "Lorica",
+        "enabled": 1,
+        "lat": 9.16667,
+        "lng": -75.8333,
+        "id_departamento": 23
+    },
+    {
+        "id": 23419,
+        "name": "Los Córdobas",
+        "enabled": 1,
+        "lat": 8.9,
+        "lng": -76.3597,
+        "id_departamento": 23
+    },
+    {
+        "id": 23464,
+        "name": "Momil",
+        "enabled": 1,
+        "lat": 9.23722,
+        "lng": -75.6781,
+        "id_departamento": 23
+    },
+    {
+        "id": 23466,
+        "name": "Montelíbano",
+        "enabled": 1,
+        "lat": 7.75,
+        "lng": -75.6667,
+        "id_departamento": 23
+    },
+    {
+        "id": 23500,
+        "name": "Moñitos",
+        "enabled": 1,
+        "lat": 8.25,
+        "lng": -76.05,
+        "id_departamento": 23
+    },
+    {
+        "id": 23555,
+        "name": "Planeta Rica",
+        "enabled": 1,
+        "lat": 8.33333,
+        "lng": -75.5833,
+        "id_departamento": 23
+    },
+    {
+        "id": 23570,
+        "name": "Pueblo Nuevo",
+        "enabled": 1,
+        "lat": 8.23333,
+        "lng": -74.9667,
+        "id_departamento": 23
+    },
+    {
+        "id": 23574,
+        "name": "Puerto Escondido",
+        "enabled": 1,
+        "lat": 8.95,
+        "lng": -76.25,
+        "id_departamento": 23
+    },
+    {
+        "id": 23580,
+        "name": "Puerto Libertador",
+        "enabled": 1,
+        "lat": 4.6,
+        "lng": -74.1167,
+        "id_departamento": 23
+    },
+    {
+        "id": 23586,
+        "name": "Purísima",
+        "enabled": 1,
+        "lat": 9.3,
+        "lng": -75.6667,
+        "id_departamento": 23
+    },
+    {
+        "id": 23660,
+        "name": "Sahagún",
+        "enabled": 1,
+        "lat": 8.83333,
+        "lng": -75.4167,
+        "id_departamento": 23
+    },
+    {
+        "id": 23670,
+        "name": "San Andrés Sotavento",
+        "enabled": 1,
+        "lat": 9.16667,
+        "lng": -75.55,
+        "id_departamento": 23
+    },
+    {
+        "id": 23672,
+        "name": "San Antero",
+        "enabled": 1,
+        "lat": 9.35,
+        "lng": -75.75,
+        "id_departamento": 23
+    },
+    {
+        "id": 23675,
+        "name": "San Bernardo del Viento",
+        "enabled": 1,
+        "lat": 9.25,
+        "lng": -76,
+        "id_departamento": 23
+    },
+    {
+        "id": 23678,
+        "name": "San Carlos",
+        "enabled": 1,
+        "lat": 8.7,
+        "lng": -75.7,
+        "id_departamento": 23
+    },
+    {
+        "id": 23682,
+        "name": "San José de Uré",
+        "enabled": 1,
+        "lat": 7.767,
+        "lng": -75.517,
+        "id_departamento": 23
+    },
+    {
+        "id": 23686,
+        "name": "San Pelayo",
+        "enabled": 1,
+        "lat": 9,
+        "lng": -75.9167,
+        "id_departamento": 23
+    },
+    {
+        "id": 23807,
+        "name": "Tierralta",
+        "enabled": 1,
+        "lat": 8.17361,
+        "lng": -76.0592,
+        "id_departamento": 23
+    },
+    {
+        "id": 23815,
+        "name": "Tuchín",
+        "enabled": 1,
+        "lat": 9.18333,
+        "lng": -75.55,
+        "id_departamento": 23
+    },
+    {
+        "id": 23855,
+        "name": "Valencia",
+        "enabled": 1,
+        "lat": 8.3,
+        "lng": -76.1667,
+        "id_departamento": 23
+    },
+    {
+        "id": 25001,
+        "name": "Agua de Dios",
+        "enabled": 1,
+        "lat": 4.41667,
+        "lng": -74.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25019,
+        "name": "Albán",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -74.45,
+        "id_departamento": 25
+    },
+    {
+        "id": 25035,
+        "name": "Anapoima",
+        "enabled": 1,
+        "lat": 4.61667,
+        "lng": -74.55,
+        "id_departamento": 25
+    },
+    {
+        "id": 25040,
+        "name": "Anolaima",
+        "enabled": 1,
+        "lat": 4.83333,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25053,
+        "name": "Arbeláez",
+        "enabled": 1,
+        "lat": 4.3,
+        "lng": -74.5833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25086,
+        "name": "Beltrán",
+        "enabled": 1,
+        "lat": 4.8,
+        "lng": -74.75,
+        "id_departamento": 25
+    },
+    {
+        "id": 25095,
+        "name": "Bituima",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -74.55,
+        "id_departamento": 25
+    },
+    {
+        "id": 25099,
+        "name": "Bojacá",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -74.3333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25120,
+        "name": "Cabrera",
+        "enabled": 1,
+        "lat": 3.97806,
+        "lng": -74.4858,
+        "id_departamento": 25
+    },
+    {
+        "id": 25123,
+        "name": "Cachipay",
+        "enabled": 1,
+        "lat": 5.26667,
+        "lng": -74.5667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25126,
+        "name": "Cajicá",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -74.05,
+        "id_departamento": 25
+    },
+    {
+        "id": 25148,
+        "name": "Caparrapí",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -74.5833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25151,
+        "name": "Cáqueza",
+        "enabled": 1,
+        "lat": 4.45,
+        "lng": -73.95,
+        "id_departamento": 25
+    },
+    {
+        "id": 25154,
+        "name": "Carmen de Carupa",
+        "enabled": 1,
+        "lat": 5.35028,
+        "lng": -73.9053,
+        "id_departamento": 25
+    },
+    {
+        "id": 25168,
+        "name": "Chaguaní",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -74.65,
+        "id_departamento": 25
+    },
+    {
+        "id": 25175,
+        "name": "Chía",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -74.05,
+        "id_departamento": 25
+    },
+    {
+        "id": 25178,
+        "name": "Chipaque",
+        "enabled": 1,
+        "lat": 4.5,
+        "lng": -74.0833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25181,
+        "name": "Choachí",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -73.9167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25183,
+        "name": "Chocontá",
+        "enabled": 1,
+        "lat": 5.16667,
+        "lng": -73.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25200,
+        "name": "Cogua",
+        "enabled": 1,
+        "lat": 5.15,
+        "lng": -73.9667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25214,
+        "name": "Cota",
+        "enabled": 1,
+        "lat": 4.83333,
+        "lng": -74.1333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25224,
+        "name": "Cucunubá",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -73.75,
+        "id_departamento": 25
+    },
+    {
+        "id": 25245,
+        "name": "El Colegio",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -74.45,
+        "id_departamento": 25
+    },
+    {
+        "id": 25258,
+        "name": "El Peñón",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -74.3333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25260,
+        "name": "El Rosal",
+        "enabled": 1,
+        "lat": 4.85,
+        "lng": -74.2667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25269,
+        "name": "Facatativá",
+        "enabled": 1,
+        "lat": 4.81667,
+        "lng": -74.3667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25279,
+        "name": "Fómeque",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -73.8333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25281,
+        "name": "Fosca",
+        "enabled": 1,
+        "lat": 4.33333,
+        "lng": -73.9167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25286,
+        "name": "Funza",
+        "enabled": 1,
+        "lat": 4.78333,
+        "lng": -74.2,
+        "id_departamento": 25
+    },
+    {
+        "id": 25288,
+        "name": "Fúquene",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -73.8,
+        "id_departamento": 25
+    },
+    {
+        "id": 25290,
+        "name": "Fusagasugá",
+        "enabled": 1,
+        "lat": 4.41667,
+        "lng": -74.4,
+        "id_departamento": 25
+    },
+    {
+        "id": 25293,
+        "name": "Gachalá",
+        "enabled": 1,
+        "lat": 4.66667,
+        "lng": -73.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25295,
+        "name": "Gachancipá",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -73.8833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25297,
+        "name": "Gachetá",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -73.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25299,
+        "name": "Gama",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -73.6,
+        "id_departamento": 25
+    },
+    {
+        "id": 25307,
+        "name": "Girardot",
+        "enabled": 1,
+        "lat": 4.30306,
+        "lng": -74.8008,
+        "id_departamento": 25
+    },
+    {
+        "id": 25312,
+        "name": "Granada",
+        "enabled": 1,
+        "lat": 5.06667,
+        "lng": -74.5667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25317,
+        "name": "Guachetá",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -73.7,
+        "id_departamento": 25
+    },
+    {
+        "id": 25320,
+        "name": "Guaduas",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -74.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25322,
+        "name": "Guasca",
+        "enabled": 1,
+        "lat": 4.83333,
+        "lng": -73.8333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25324,
+        "name": "Guataquí",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -74.8,
+        "id_departamento": 25
+    },
+    {
+        "id": 25326,
+        "name": "Guatavita",
+        "enabled": 1,
+        "lat": 4.96667,
+        "lng": -73.75,
+        "id_departamento": 25
+    },
+    {
+        "id": 25328,
+        "name": "Guayabal de Siquima",
+        "enabled": 1,
+        "lat": 4.88139,
+        "lng": -74.4703,
+        "id_departamento": 25
+    },
+    {
+        "id": 25335,
+        "name": "Guayabetal",
+        "enabled": 1,
+        "lat": 4.21639,
+        "lng": -73.8133,
+        "id_departamento": 25
+    },
+    {
+        "id": 25339,
+        "name": "Gutiérrez",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -74,
+        "id_departamento": 25
+    },
+    {
+        "id": 25368,
+        "name": "Jerusalén",
+        "enabled": 1,
+        "lat": 4.66667,
+        "lng": -74.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25372,
+        "name": "Junín",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -73.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25377,
+        "name": "La Calera",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -73.9167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25386,
+        "name": "La Mesa",
+        "enabled": 1,
+        "lat": 4.66667,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25394,
+        "name": "La Palma",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -74.4167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25398,
+        "name": "La Peña",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -74.4167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25402,
+        "name": "La Vega",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -74.35,
+        "id_departamento": 25
+    },
+    {
+        "id": 25407,
+        "name": "Lenguazaque",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -73.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25426,
+        "name": "Machetá",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -73.6167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25430,
+        "name": "Madrid",
+        "enabled": 1,
+        "lat": 4.83333,
+        "lng": -74.3,
+        "id_departamento": 25
+    },
+    {
+        "id": 25436,
+        "name": "Manta",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -73.5833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25438,
+        "name": "Medina",
+        "enabled": 1,
+        "lat": 4.5,
+        "lng": -73.3333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25473,
+        "name": "Mosquera",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -74.3333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25483,
+        "name": "Nariño",
+        "enabled": 1,
+        "lat": 4.45,
+        "lng": -74.8,
+        "id_departamento": 25
+    },
+    {
+        "id": 25486,
+        "name": "Nemocón",
+        "enabled": 1,
+        "lat": 5.13333,
+        "lng": -73.9,
+        "id_departamento": 25
+    },
+    {
+        "id": 25488,
+        "name": "Nilo",
+        "enabled": 1,
+        "lat": 4.33333,
+        "lng": -74.5833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25489,
+        "name": "Nimaima",
+        "enabled": 1,
+        "lat": 5.2,
+        "lng": -74.4167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25491,
+        "name": "Nocaima",
+        "enabled": 1,
+        "lat": 5.11667,
+        "lng": -74.4167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25506,
+        "name": "Venecia (Ospina Pérez)",
+        "enabled": 1,
+        "lat": 4.13333,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25513,
+        "name": "Pacho",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -74.1667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25518,
+        "name": "Paime",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -74.1667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25524,
+        "name": "Pandi",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25530,
+        "name": "Paratebueno",
+        "enabled": 1,
+        "lat": 4.37306,
+        "lng": -73.2214,
+        "id_departamento": 25
+    },
+    {
+        "id": 25535,
+        "name": "Pasca",
+        "enabled": 1,
+        "lat": 4.33333,
+        "lng": -74.2833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25572,
+        "name": "Puerto Salgar",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -74.5833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25580,
+        "name": "Pulí",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -74.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25592,
+        "name": "Quebradanegra",
+        "enabled": 1,
+        "lat": 5.15,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25594,
+        "name": "Quetame",
+        "enabled": 1,
+        "lat": 4.33333,
+        "lng": -73.8333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25596,
+        "name": "Quipile",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -74.5833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25599,
+        "name": "Apulo",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -74.5833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25612,
+        "name": "Ricaurte",
+        "enabled": 1,
+        "lat": 4.27972,
+        "lng": -74.7761,
+        "id_departamento": 25
+    },
+    {
+        "id": 25645,
+        "name": "San Antonio de Tequendama",
+        "enabled": 1,
+        "lat": 4.13333,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25649,
+        "name": "San Bernardo",
+        "enabled": 1,
+        "lat": 4.2,
+        "lng": -74.3333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25653,
+        "name": "San Cayetano",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -74.0833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25658,
+        "name": "San Francisco",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -74.2833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25662,
+        "name": "San Juan de Río Seco",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -74.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25718,
+        "name": "Sasaima",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -74.45,
+        "id_departamento": 25
+    },
+    {
+        "id": 25736,
+        "name": "Sesquilé",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -73.8333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25740,
+        "name": "Sibaté",
+        "enabled": 1,
+        "lat": 4.49139,
+        "lng": -74.2606,
+        "id_departamento": 25
+    },
+    {
+        "id": 25743,
+        "name": "Silvania",
+        "enabled": 1,
+        "lat": 4.5,
+        "lng": -74.3333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25745,
+        "name": "Simijaca",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -73.8333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25754,
+        "name": "Soacha",
+        "enabled": 1,
+        "lat": 4.58722,
+        "lng": -74.2214,
+        "id_departamento": 25
+    },
+    {
+        "id": 25758,
+        "name": "Sopó",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -73.95,
+        "id_departamento": 25
+    },
+    {
+        "id": 25769,
+        "name": "Subachoque",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -74.1667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25772,
+        "name": "Suesca",
+        "enabled": 1,
+        "lat": 5.16667,
+        "lng": -73.8333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25777,
+        "name": "Supatá",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -74.25,
+        "id_departamento": 25
+    },
+    {
+        "id": 25779,
+        "name": "Susa",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -73.8333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25781,
+        "name": "Sutatausa",
+        "enabled": 1,
+        "lat": 5.251,
+        "lng": -73.856,
+        "id_departamento": 25
+    },
+    {
+        "id": 25785,
+        "name": "Tabio",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -74.0833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25793,
+        "name": "Tausa",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -73.9167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25797,
+        "name": "Tena",
+        "enabled": 1,
+        "lat": 4.7,
+        "lng": -74.4167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25799,
+        "name": "Tenjo",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -74.1667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25805,
+        "name": "Tibacuy",
+        "enabled": 1,
+        "lat": 4.38333,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25807,
+        "name": "Tibirita",
+        "enabled": 1,
+        "lat": 5.13333,
+        "lng": -73.5333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25815,
+        "name": "Tocaima",
+        "enabled": 1,
+        "lat": 4.5,
+        "lng": -74.6667,
+        "id_departamento": 25
+    },
+    {
+        "id": 25817,
+        "name": "Tocancipá",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -73.9167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25823,
+        "name": "Topaipí",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -74.3333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25839,
+        "name": "Ubalá",
+        "enabled": 1,
+        "lat": 4.83333,
+        "lng": -73.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25841,
+        "name": "Ubaque",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -74,
+        "id_departamento": 25
+    },
+    {
+        "id": 25843,
+        "name": "Ubaté",
+        "enabled": 1,
+        "lat": 5.35,
+        "lng": -73.8333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25845,
+        "name": "Une",
+        "enabled": 1,
+        "lat": 4.33333,
+        "lng": -74.0833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25851,
+        "name": "Útica",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25862,
+        "name": "Vergara",
+        "enabled": 1,
+        "lat": 5.16667,
+        "lng": -74.3333,
+        "id_departamento": 25
+    },
+    {
+        "id": 25867,
+        "name": "Viani",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -74.55,
+        "id_departamento": 25
+    },
+    {
+        "id": 25871,
+        "name": "Villagómez",
+        "enabled": 1,
+        "lat": 5.27611,
+        "lng": -74.1989,
+        "id_departamento": 25
+    },
+    {
+        "id": 25873,
+        "name": "Villapinzón",
+        "enabled": 1,
+        "lat": 5.28333,
+        "lng": -73.5833,
+        "id_departamento": 25
+    },
+    {
+        "id": 25875,
+        "name": "Villeta",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25878,
+        "name": "Viotá",
+        "enabled": 1,
+        "lat": 4.5,
+        "lng": -74.5,
+        "id_departamento": 25
+    },
+    {
+        "id": 25885,
+        "name": "Yacopí",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -74.4167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25888,
+        "name": "Zipacón",
+        "enabled": 1,
+        "lat": 4.83333,
+        "lng": -74.4167,
+        "id_departamento": 25
+    },
+    {
+        "id": 25899,
+        "name": "Zipaquirá",
+        "enabled": 1,
+        "lat": 5.02833,
+        "lng": -74.0058,
+        "id_departamento": 25
+    },
+    {
+        "id": 27001,
+        "name": "Quibdó",
+        "enabled": 1,
+        "lat": 5.69472,
+        "lng": -76.6611,
+        "id_departamento": 27
+    },
+    {
+        "id": 27006,
+        "name": "Acandí",
+        "enabled": 1,
+        "lat": 8.33333,
+        "lng": -77.1667,
+        "id_departamento": 27
+    },
+    {
+        "id": 27025,
+        "name": "Alto Baudó (Pie de Pato)",
+        "enabled": 1,
+        "lat": 5.66667,
+        "lng": -77,
+        "id_departamento": 27
+    },
+    {
+        "id": 27050,
+        "name": "Atrato (Yuto)",
+        "enabled": 1,
+        "lat": 5.53333,
+        "lng": -76.6333,
+        "id_departamento": 27
+    },
+    {
+        "id": 27073,
+        "name": "Bagadó",
+        "enabled": 1,
+        "lat": 5.5,
+        "lng": -76.25,
+        "id_departamento": 27
+    },
+    {
+        "id": 27075,
+        "name": "Bahía Solano (Mútis)",
+        "enabled": 1,
+        "lat": 6.21917,
+        "lng": -77.4078,
+        "id_departamento": 27
+    },
+    {
+        "id": 27077,
+        "name": "Bajo Baudó (Pizarro)",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -77.0833,
+        "id_departamento": 27
+    },
+    {
+        "id": 27086,
+        "name": "Belén de Bajirá",
+        "enabled": 1,
+        "lat": 7.3725,
+        "lng": -76.7147,
+        "id_departamento": 27
+    },
+    {
+        "id": 27099,
+        "name": "Bojayá (Bellavista)",
+        "enabled": 1,
+        "lat": 6.52361,
+        "lng": -76.9744,
+        "id_departamento": 27
+    },
+    {
+        "id": 27135,
+        "name": "Cantón de San Pablo",
+        "enabled": 1,
+        "lat": 5.33889,
+        "lng": -76.7314,
+        "id_departamento": 27
+    },
+    {
+        "id": 27150,
+        "name": "Carmen del Darién (CURBARADÓ)",
+        "enabled": 1,
+        "lat": 7.158,
+        "lng": -76.971,
+        "id_departamento": 27
+    },
+    {
+        "id": 27160,
+        "name": "Cértegui",
+        "enabled": 1,
+        "lat": 5.4,
+        "lng": -76.6,
+        "id_departamento": 27
+    },
+    {
+        "id": 27205,
+        "name": "Condoto",
+        "enabled": 1,
+        "lat": 5.16667,
+        "lng": -76.5,
+        "id_departamento": 27
+    },
+    {
+        "id": 27245,
+        "name": "El Carmen de Atrato",
+        "enabled": 1,
+        "lat": 0,
+        "lng": 0,
+        "id_departamento": 27
+    },
+    {
+        "id": 27250,
+        "name": "Santa Genoveva de Docorodó",
+        "enabled": 1,
+        "lat": 4.25861,
+        "lng": -77.3675,
+        "id_departamento": 27
+    },
+    {
+        "id": 27361,
+        "name": "Istmina",
+        "enabled": 1,
+        "lat": 5.15889,
+        "lng": -76.6917,
+        "id_departamento": 27
+    },
+    {
+        "id": 27372,
+        "name": "Juradó",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -77.6667,
+        "id_departamento": 27
+    },
+    {
+        "id": 27413,
+        "name": "Lloró",
+        "enabled": 1,
+        "lat": 5.58333,
+        "lng": -76.4167,
+        "id_departamento": 27
+    },
+    {
+        "id": 27425,
+        "name": "Medio Atrato",
+        "enabled": 1,
+        "lat": 0,
+        "lng": 0,
+        "id_departamento": 27
+    },
+    {
+        "id": 27430,
+        "name": "Medio Baudó",
+        "enabled": 1,
+        "lat": 0,
+        "lng": 0,
+        "id_departamento": 27
+    },
+    {
+        "id": 27450,
+        "name": "Medio San Juan (ANDAGOYA)",
+        "enabled": 1,
+        "lat": 5.1,
+        "lng": -76.683,
+        "id_departamento": 27
+    },
+    {
+        "id": 27491,
+        "name": "Novita",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -76.5833,
+        "id_departamento": 27
+    },
+    {
+        "id": 27495,
+        "name": "Nuquí",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -77.3333,
+        "id_departamento": 27
+    },
+    {
+        "id": 27580,
+        "name": "Río Iró",
+        "enabled": 1,
+        "lat": 5.1,
+        "lng": -76.6667,
+        "id_departamento": 27
+    },
+    {
+        "id": 27600,
+        "name": "Río Quito",
+        "enabled": 1,
+        "lat": 5.7,
+        "lng": -76.6667,
+        "id_departamento": 27
+    },
+    {
+        "id": 27615,
+        "name": "Ríosucio",
+        "enabled": 1,
+        "lat": 7.41667,
+        "lng": -77.1667,
+        "id_departamento": 27
+    },
+    {
+        "id": 27660,
+        "name": "San José del Palmar",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -76.25,
+        "id_departamento": 27
+    },
+    {
+        "id": 27745,
+        "name": "Sipí",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -76.5,
+        "id_departamento": 27
+    },
+    {
+        "id": 27787,
+        "name": "Tadó",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -76.4167,
+        "id_departamento": 27
+    },
+    {
+        "id": 27800,
+        "name": "Unguía",
+        "enabled": 1,
+        "lat": 8.04306,
+        "lng": -77.0961,
+        "id_departamento": 27
+    },
+    {
+        "id": 27810,
+        "name": "Unión Panamericana (ÁNIMAS)",
+        "enabled": 1,
+        "lat": 5.283,
+        "lng": -76.617,
+        "id_departamento": 27
+    },
+    {
+        "id": 41001,
+        "name": "Neiva",
+        "enabled": 1,
+        "lat": 2.93056,
+        "lng": -75.3303,
+        "id_departamento": 41
+    },
+    {
+        "id": 41006,
+        "name": "Acevedo",
+        "enabled": 1,
+        "lat": 1.75,
+        "lng": -75.9167,
+        "id_departamento": 41
+    },
+    {
+        "id": 41013,
+        "name": "Agrado",
+        "enabled": 1,
+        "lat": 2.33333,
+        "lng": -75.75,
+        "id_departamento": 41
+    },
+    {
+        "id": 41016,
+        "name": "Aipe",
+        "enabled": 1,
+        "lat": 3.25,
+        "lng": -75.3333,
+        "id_departamento": 41
+    },
+    {
+        "id": 41020,
+        "name": "Algeciras",
+        "enabled": 1,
+        "lat": 2.58333,
+        "lng": -75.25,
+        "id_departamento": 41
+    },
+    {
+        "id": 41026,
+        "name": "Altamira",
+        "enabled": 1,
+        "lat": 2.16667,
+        "lng": -75.8333,
+        "id_departamento": 41
+    },
+    {
+        "id": 41078,
+        "name": "Baraya",
+        "enabled": 1,
+        "lat": 3.16667,
+        "lng": -75,
+        "id_departamento": 41
+    },
+    {
+        "id": 41132,
+        "name": "Campoalegre",
+        "enabled": 1,
+        "lat": 2.66667,
+        "lng": -75.3333,
+        "id_departamento": 41
+    },
+    {
+        "id": 41206,
+        "name": "Colombia",
+        "enabled": 1,
+        "lat": 2.5,
+        "lng": -75.75,
+        "id_departamento": 41
+    },
+    {
+        "id": 41244,
+        "name": "Elías",
+        "enabled": 1,
+        "lat": 2.08333,
+        "lng": -76,
+        "id_departamento": 41
+    },
+    {
+        "id": 41298,
+        "name": "Garzón",
+        "enabled": 1,
+        "lat": 2.25,
+        "lng": -75.5833,
+        "id_departamento": 41
+    },
+    {
+        "id": 41306,
+        "name": "Gigante",
+        "enabled": 1,
+        "lat": 2.5,
+        "lng": -75.5,
+        "id_departamento": 41
+    },
+    {
+        "id": 41319,
+        "name": "Guadalupe",
+        "enabled": 1,
+        "lat": 2.08333,
+        "lng": -75.6667,
+        "id_departamento": 41
+    },
+    {
+        "id": 41349,
+        "name": "Hobo",
+        "enabled": 1,
+        "lat": 2.58333,
+        "lng": -75.5,
+        "id_departamento": 41
+    },
+    {
+        "id": 41357,
+        "name": "Íquira",
+        "enabled": 1,
+        "lat": 2.75,
+        "lng": -75.75,
+        "id_departamento": 41
+    },
+    {
+        "id": 41359,
+        "name": "Isnos",
+        "enabled": 1,
+        "lat": 2.08333,
+        "lng": -76.25,
+        "id_departamento": 41
+    },
+    {
+        "id": 41378,
+        "name": "La Argentina",
+        "enabled": 1,
+        "lat": 2.25,
+        "lng": -76.1667,
+        "id_departamento": 41
+    },
+    {
+        "id": 41396,
+        "name": "La Plata",
+        "enabled": 1,
+        "lat": 2.41667,
+        "lng": -76.1667,
+        "id_departamento": 41
+    },
+    {
+        "id": 41483,
+        "name": "Nátaga",
+        "enabled": 1,
+        "lat": 2.65,
+        "lng": -75.8,
+        "id_departamento": 41
+    },
+    {
+        "id": 41503,
+        "name": "Oporapa",
+        "enabled": 1,
+        "lat": 2.08333,
+        "lng": -76.0167,
+        "id_departamento": 41
+    },
+    {
+        "id": 41518,
+        "name": "Paicol",
+        "enabled": 1,
+        "lat": 2.45,
+        "lng": -75.75,
+        "id_departamento": 41
+    },
+    {
+        "id": 41524,
+        "name": "Palermo",
+        "enabled": 1,
+        "lat": 3,
+        "lng": -75.5,
+        "id_departamento": 41
+    },
+    {
+        "id": 41530,
+        "name": "Palestina",
+        "enabled": 1,
+        "lat": 1.75,
+        "lng": -76.0667,
+        "id_departamento": 41
+    },
+    {
+        "id": 41548,
+        "name": "Pital",
+        "enabled": 1,
+        "lat": 2.33333,
+        "lng": -75.8333,
+        "id_departamento": 41
+    },
+    {
+        "id": 41551,
+        "name": "Pitalito",
+        "enabled": 1,
+        "lat": 1.75,
+        "lng": -76.1667,
+        "id_departamento": 41
+    },
+    {
+        "id": 41615,
+        "name": "Rivera",
+        "enabled": 1,
+        "lat": 2.83333,
+        "lng": -75.1667,
+        "id_departamento": 41
+    },
+    {
+        "id": 41660,
+        "name": "Saladoblanco",
+        "enabled": 1,
+        "lat": 2.01444,
+        "lng": -76.0503,
+        "id_departamento": 41
+    },
+    {
+        "id": 41668,
+        "name": "San Agustín",
+        "enabled": 1,
+        "lat": 1.91667,
+        "lng": -76.3333,
+        "id_departamento": 41
+    },
+    {
+        "id": 41676,
+        "name": "Santa María",
+        "enabled": 1,
+        "lat": 3,
+        "lng": -75.7,
+        "id_departamento": 41
+    },
+    {
+        "id": 41770,
+        "name": "Suaza",
+        "enabled": 1,
+        "lat": 1.91667,
+        "lng": -75.8333,
+        "id_departamento": 41
+    },
+    {
+        "id": 41791,
+        "name": "Tarqui",
+        "enabled": 1,
+        "lat": 2.16667,
+        "lng": -75.9167,
+        "id_departamento": 41
+    },
+    {
+        "id": 41797,
+        "name": "Tesalia",
+        "enabled": 1,
+        "lat": 2.66667,
+        "lng": -75.75,
+        "id_departamento": 41
+    },
+    {
+        "id": 41799,
+        "name": "Tello",
+        "enabled": 1,
+        "lat": 3.08333,
+        "lng": -75.0833,
+        "id_departamento": 41
+    },
+    {
+        "id": 41801,
+        "name": "Teruel",
+        "enabled": 1,
+        "lat": 2.91667,
+        "lng": -75.6667,
+        "id_departamento": 41
+    },
+    {
+        "id": 41807,
+        "name": "Timaná",
+        "enabled": 1,
+        "lat": 2,
+        "lng": -75.9167,
+        "id_departamento": 41
+    },
+    {
+        "id": 41872,
+        "name": "Villavieja",
+        "enabled": 1,
+        "lat": 3.33333,
+        "lng": -75.1667,
+        "id_departamento": 41
+    },
+    {
+        "id": 41885,
+        "name": "Yaguará",
+        "enabled": 1,
+        "lat": 2.66667,
+        "lng": -75.5833,
+        "id_departamento": 41
+    },
+    {
+        "id": 44001,
+        "name": "Riohacha",
+        "enabled": 1,
+        "lat": 11.5444,
+        "lng": -72.9072,
+        "id_departamento": 44
+    },
+    {
+        "id": 44035,
+        "name": "Albania",
+        "enabled": 1,
+        "lat": 11.1597,
+        "lng": -72.5856,
+        "id_departamento": 44
+    },
+    {
+        "id": 44078,
+        "name": "Barrancas",
+        "enabled": 1,
+        "lat": 11,
+        "lng": -72.75,
+        "id_departamento": 44
+    },
+    {
+        "id": 44090,
+        "name": "Dibulla",
+        "enabled": 1,
+        "lat": 11.2722,
+        "lng": -73.3056,
+        "id_departamento": 44
+    },
+    {
+        "id": 44098,
+        "name": "Distracción",
+        "enabled": 1,
+        "lat": 10.8978,
+        "lng": -72.8869,
+        "id_departamento": 44
+    },
+    {
+        "id": 44110,
+        "name": "El Molino",
+        "enabled": 1,
+        "lat": 10.6533,
+        "lng": -72.9242,
+        "id_departamento": 44
+    },
+    {
+        "id": 44279,
+        "name": "Fonseca",
+        "enabled": 1,
+        "lat": 10.8333,
+        "lng": -72.8333,
+        "id_departamento": 44
+    },
+    {
+        "id": 44378,
+        "name": "Hatonuevo",
+        "enabled": 1,
+        "lat": 11.0694,
+        "lng": -72.7669,
+        "id_departamento": 44
+    },
+    {
+        "id": 44420,
+        "name": "La Jagua del Pilar",
+        "enabled": 1,
+        "lat": 10.5167,
+        "lng": -73.0833,
+        "id_departamento": 44
+    },
+    {
+        "id": 44430,
+        "name": "Maicao",
+        "enabled": 1,
+        "lat": 11.3842,
+        "lng": -72.2442,
+        "id_departamento": 44
+    },
+    {
+        "id": 44560,
+        "name": "Manaure",
+        "enabled": 1,
+        "lat": 11.7792,
+        "lng": -72.4494,
+        "id_departamento": 44
+    },
+    {
+        "id": 44650,
+        "name": "San Juan del Cesar",
+        "enabled": 1,
+        "lat": 10.8333,
+        "lng": -73.0833,
+        "id_departamento": 44
+    },
+    {
+        "id": 44847,
+        "name": "Uribia",
+        "enabled": 1,
+        "lat": 11.9167,
+        "lng": -72,
+        "id_departamento": 44
+    },
+    {
+        "id": 44855,
+        "name": "Urumita",
+        "enabled": 1,
+        "lat": 10.5667,
+        "lng": -73.0167,
+        "id_departamento": 44
+    },
+    {
+        "id": 44874,
+        "name": "Villanueva",
+        "enabled": 1,
+        "lat": 10.5833,
+        "lng": -73,
+        "id_departamento": 44
+    },
+    {
+        "id": 47001,
+        "name": "Santa Marta",
+        "enabled": 1,
+        "lat": 11.2472,
+        "lng": -74.2017,
+        "id_departamento": 47
+    },
+    {
+        "id": 47030,
+        "name": "Algarrobo",
+        "enabled": 1,
+        "lat": 10.1869,
+        "lng": -74.5753,
+        "id_departamento": 47
+    },
+    {
+        "id": 47053,
+        "name": "Aracataca",
+        "enabled": 1,
+        "lat": 10.5833,
+        "lng": -74,
+        "id_departamento": 47
+    },
+    {
+        "id": 47058,
+        "name": "Ariguaní (El Difícil)",
+        "enabled": 1,
+        "lat": 10.25,
+        "lng": -74,
+        "id_departamento": 47
+    },
+    {
+        "id": 47161,
+        "name": "Cerro San Antonio",
+        "enabled": 1,
+        "lat": 10.25,
+        "lng": -74.8333,
+        "id_departamento": 47
+    },
+    {
+        "id": 47170,
+        "name": "Chivolo",
+        "enabled": 1,
+        "lat": 10.0281,
+        "lng": -74.6436,
+        "id_departamento": 47
+    },
+    {
+        "id": 47189,
+        "name": "Ciénaga",
+        "enabled": 1,
+        "lat": 10.8333,
+        "lng": -74.0833,
+        "id_departamento": 47
+    },
+    {
+        "id": 47205,
+        "name": "Concordia",
+        "enabled": 1,
+        "lat": 9.84028,
+        "lng": -74.4447,
+        "id_departamento": 47
+    },
+    {
+        "id": 47245,
+        "name": "El Banco",
+        "enabled": 1,
+        "lat": 9.04556,
+        "lng": -73.9747,
+        "id_departamento": 47
+    },
+    {
+        "id": 47258,
+        "name": "El Piñon",
+        "enabled": 1,
+        "lat": 10.3333,
+        "lng": -74.6667,
+        "id_departamento": 47
+    },
+    {
+        "id": 47268,
+        "name": "El Retén",
+        "enabled": 1,
+        "lat": 10.6167,
+        "lng": -74.2667,
+        "id_departamento": 47
+    },
+    {
+        "id": 47288,
+        "name": "Fundación",
+        "enabled": 1,
+        "lat": 10.4167,
+        "lng": -73.9167,
+        "id_departamento": 47
+    },
+    {
+        "id": 47318,
+        "name": "Guamal",
+        "enabled": 1,
+        "lat": 9.25,
+        "lng": -74.1667,
+        "id_departamento": 47
+    },
+    {
+        "id": 47441,
+        "name": "Pedraza",
+        "enabled": 1,
+        "lat": 10.1667,
+        "lng": -74.75,
+        "id_departamento": 47
+    },
+    {
+        "id": 47460,
+        "name": "Nueva Granada",
+        "enabled": 1,
+        "lat": 9.80306,
+        "lng": -74.3903,
+        "id_departamento": 47
+    },
+    {
+        "id": 47545,
+        "name": "Pijiño",
+        "enabled": 1,
+        "lat": 0,
+        "lng": -74.4497,
+        "id_departamento": 47
+    },
+    {
+        "id": 47551,
+        "name": "Pivijay",
+        "enabled": 1,
+        "lat": 10.4167,
+        "lng": -74.3333,
+        "id_departamento": 47
+    },
+    {
+        "id": 47555,
+        "name": "Plato",
+        "enabled": 1,
+        "lat": 9.83333,
+        "lng": -74.3333,
+        "id_departamento": 47
+    },
+    {
+        "id": 47570,
+        "name": "Puebloviejo",
+        "enabled": 1,
+        "lat": 10.9833,
+        "lng": -74.3333,
+        "id_departamento": 47
+    },
+    {
+        "id": 47605,
+        "name": "Remolino",
+        "enabled": 1,
+        "lat": 10.6667,
+        "lng": -74.5833,
+        "id_departamento": 47
+    },
+    {
+        "id": 47660,
+        "name": "Sabanas de San Angel (SAN ANGEL)",
+        "enabled": 1,
+        "lat": 10.033,
+        "lng": -74.217,
+        "id_departamento": 47
+    },
+    {
+        "id": 47675,
+        "name": "Salamina",
+        "enabled": 1,
+        "lat": 10.5,
+        "lng": -74.7,
+        "id_departamento": 47
+    },
+    {
+        "id": 47692,
+        "name": "San Sebastián de Buenavista",
+        "enabled": 1,
+        "lat": 9.33333,
+        "lng": -74.3333,
+        "id_departamento": 47
+    },
+    {
+        "id": 47703,
+        "name": "San Zenón",
+        "enabled": 1,
+        "lat": 9.33333,
+        "lng": -74.3,
+        "id_departamento": 47
+    },
+    {
+        "id": 47707,
+        "name": "Santa Ana",
+        "enabled": 1,
+        "lat": 9.31667,
+        "lng": -74.5833,
+        "id_departamento": 47
+    },
+    {
+        "id": 47720,
+        "name": "Santa Bárbara de Pinto",
+        "enabled": 1,
+        "lat": 10.6,
+        "lng": -74.167,
+        "id_departamento": 47
+    },
+    {
+        "id": 47745,
+        "name": "Sitionuevo",
+        "enabled": 1,
+        "lat": 10.9167,
+        "lng": -74.5833,
+        "id_departamento": 47
+    },
+    {
+        "id": 47798,
+        "name": "Tenerife",
+        "enabled": 1,
+        "lat": 10,
+        "lng": -74.6667,
+        "id_departamento": 47
+    },
+    {
+        "id": 47960,
+        "name": "Zapayán (PUNTA DE PIEDRAS)",
+        "enabled": 1,
+        "lat": 10.171,
+        "lng": -74.719,
+        "id_departamento": 47
+    },
+    {
+        "id": 47980,
+        "name": "Zona Bananera (PRADO - SEVILLA)",
+        "enabled": 1,
+        "lat": 0,
+        "lng": 0,
+        "id_departamento": 47
+    },
+    {
+        "id": 50001,
+        "name": "Villavicencio",
+        "enabled": 1,
+        "lat": 4.15333,
+        "lng": -73.635,
+        "id_departamento": 50
+    },
+    {
+        "id": 50006,
+        "name": "Acacías",
+        "enabled": 1,
+        "lat": 3.91667,
+        "lng": -73.8333,
+        "id_departamento": 50
+    },
+    {
+        "id": 50110,
+        "name": "Barranca de Upía",
+        "enabled": 1,
+        "lat": 4.57556,
+        "lng": -72.9611,
+        "id_departamento": 50
+    },
+    {
+        "id": 50124,
+        "name": "Cabuyaro",
+        "enabled": 1,
+        "lat": 4.29028,
+        "lng": -72.7906,
+        "id_departamento": 50
+    },
+    {
+        "id": 50150,
+        "name": "Castilla la Nueva",
+        "enabled": 1,
+        "lat": 3.8,
+        "lng": -73.5833,
+        "id_departamento": 50
+    },
+    {
+        "id": 50223,
+        "name": "Cubarral",
+        "enabled": 1,
+        "lat": 3.77139,
+        "lng": -73.8378,
+        "id_departamento": 50
+    },
+    {
+        "id": 50226,
+        "name": "Cumaral",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -73.3333,
+        "id_departamento": 50
+    },
+    {
+        "id": 50245,
+        "name": "El Calvario",
+        "enabled": 1,
+        "lat": 4.41667,
+        "lng": -73.6667,
+        "id_departamento": 50
+    },
+    {
+        "id": 50251,
+        "name": "El Castillo",
+        "enabled": 1,
+        "lat": 3.56806,
+        "lng": -73.7839,
+        "id_departamento": 50
+    },
+    {
+        "id": 50270,
+        "name": "El Dorado",
+        "enabled": 1,
+        "lat": 2.77917,
+        "lng": -72.8719,
+        "id_departamento": 50
+    },
+    {
+        "id": 50287,
+        "name": "Fuente de Oro",
+        "enabled": 1,
+        "lat": 3.45944,
+        "lng": -73.6128,
+        "id_departamento": 50
+    },
+    {
+        "id": 50313,
+        "name": "Granada",
+        "enabled": 1,
+        "lat": 3.53861,
+        "lng": -73.7006,
+        "id_departamento": 50
+    },
+    {
+        "id": 50318,
+        "name": "Guamal",
+        "enabled": 1,
+        "lat": 3.91667,
+        "lng": -74,
+        "id_departamento": 50
+    },
+    {
+        "id": 50325,
+        "name": "Mapiripan",
+        "enabled": 1,
+        "lat": 2.89111,
+        "lng": -72.1322,
+        "id_departamento": 50
+    },
+    {
+        "id": 50330,
+        "name": "Mesetas",
+        "enabled": 1,
+        "lat": 3.37806,
+        "lng": -74.0447,
+        "id_departamento": 50
+    },
+    {
+        "id": 50350,
+        "name": "La Macarena",
+        "enabled": 1,
+        "lat": 2.85361,
+        "lng": -73.9436,
+        "id_departamento": 50
+    },
+    {
+        "id": 50370,
+        "name": "Uribe",
+        "enabled": 1,
+        "lat": 3.254,
+        "lng": -74.358,
+        "id_departamento": 50
+    },
+    {
+        "id": 50400,
+        "name": "Lejanías",
+        "enabled": 1,
+        "lat": 3.51361,
+        "lng": -74.0517,
+        "id_departamento": 50
+    },
+    {
+        "id": 50450,
+        "name": "Puerto Concordia",
+        "enabled": 1,
+        "lat": 2.67944,
+        "lng": -72.7608,
+        "id_departamento": 50
+    },
+    {
+        "id": 50568,
+        "name": "Puerto Gaitán",
+        "enabled": 1,
+        "lat": 4.31417,
+        "lng": -72.0825,
+        "id_departamento": 50
+    },
+    {
+        "id": 50573,
+        "name": "Puerto López",
+        "enabled": 1,
+        "lat": 4.08333,
+        "lng": -72.9667,
+        "id_departamento": 50
+    },
+    {
+        "id": 50577,
+        "name": "Puerto Lleras",
+        "enabled": 1,
+        "lat": 3,
+        "lng": -72.5,
+        "id_departamento": 50
+    },
+    {
+        "id": 50590,
+        "name": "Puerto Rico",
+        "enabled": 1,
+        "lat": 2.93833,
+        "lng": -73.2083,
+        "id_departamento": 50
+    },
+    {
+        "id": 50606,
+        "name": "Restrepo",
+        "enabled": 1,
+        "lat": 4.16667,
+        "lng": -73.4167,
+        "id_departamento": 50
+    },
+    {
+        "id": 50680,
+        "name": "San Carlos de Guaroa",
+        "enabled": 1,
+        "lat": 3.71222,
+        "lng": -73.2436,
+        "id_departamento": 50
+    },
+    {
+        "id": 50683,
+        "name": "San Juan de Arama",
+        "enabled": 1,
+        "lat": 3.34639,
+        "lng": -73.8894,
+        "id_departamento": 50
+    },
+    {
+        "id": 50686,
+        "name": "San Juanito",
+        "enabled": 1,
+        "lat": 4.45861,
+        "lng": -73.6731,
+        "id_departamento": 50
+    },
+    {
+        "id": 50689,
+        "name": "San Martín",
+        "enabled": 1,
+        "lat": 3.7,
+        "lng": -73.7,
+        "id_departamento": 50
+    },
+    {
+        "id": 50711,
+        "name": "Vista Hermosa",
+        "enabled": 1,
+        "lat": 3.08639,
+        "lng": -73.7514,
+        "id_departamento": 50
+    },
+    {
+        "id": 52001,
+        "name": "San Juan de Pasto",
+        "enabled": 1,
+        "lat": 1.21467,
+        "lng": -77.2786,
+        "id_departamento": 52
+    },
+    {
+        "id": 52019,
+        "name": "Albán (San José)",
+        "enabled": 1,
+        "lat": 1.47444,
+        "lng": -77.0836,
+        "id_departamento": 52
+    },
+    {
+        "id": 52022,
+        "name": "Aldana",
+        "enabled": 1,
+        "lat": 0.916667,
+        "lng": -77.6833,
+        "id_departamento": 52
+    },
+    {
+        "id": 52036,
+        "name": "Ancuya",
+        "enabled": 1,
+        "lat": 1.25,
+        "lng": -77.5,
+        "id_departamento": 52
+    },
+    {
+        "id": 52051,
+        "name": "Arboleda (Berruecos)",
+        "enabled": 1,
+        "lat": 1.50333,
+        "lng": -77.0878,
+        "id_departamento": 52
+    },
+    {
+        "id": 52079,
+        "name": "Barbacoas",
+        "enabled": 1,
+        "lat": 1.58333,
+        "lng": -78,
+        "id_departamento": 52
+    },
+    {
+        "id": 52083,
+        "name": "Belén",
+        "enabled": 1,
+        "lat": 1.5975,
+        "lng": -77.0175,
+        "id_departamento": 52
+    },
+    {
+        "id": 52110,
+        "name": "Buesaco",
+        "enabled": 1,
+        "lat": 1.25,
+        "lng": -77.0833,
+        "id_departamento": 52
+    },
+    {
+        "id": 52203,
+        "name": "Colón (Génova)",
+        "enabled": 1,
+        "lat": 1.58333,
+        "lng": -77,
+        "id_departamento": 52
+    },
+    {
+        "id": 52207,
+        "name": "Consaca",
+        "enabled": 1,
+        "lat": 1.20841,
+        "lng": -77.4632,
+        "id_departamento": 52
+    },
+    {
+        "id": 52210,
+        "name": "Contadero",
+        "enabled": 1,
+        "lat": 0.916667,
+        "lng": -77.5333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52215,
+        "name": "Córdoba",
+        "enabled": 1,
+        "lat": 0.783333,
+        "lng": -77.3333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52224,
+        "name": "Cuaspud (Carlosama)",
+        "enabled": 1,
+        "lat": 0.865833,
+        "lng": -77.7294,
+        "id_departamento": 52
+    },
+    {
+        "id": 52227,
+        "name": "Cumbal",
+        "enabled": 1,
+        "lat": 0.916667,
+        "lng": -77.9167,
+        "id_departamento": 52
+    },
+    {
+        "id": 52233,
+        "name": "Cumbitara",
+        "enabled": 1,
+        "lat": 1.65333,
+        "lng": -77.5833,
+        "id_departamento": 52
+    },
+    {
+        "id": 52240,
+        "name": "Chachaguí",
+        "enabled": 1,
+        "lat": 1.35943,
+        "lng": -77.2837,
+        "id_departamento": 52
+    },
+    {
+        "id": 52250,
+        "name": "El Charco",
+        "enabled": 1,
+        "lat": 2.33333,
+        "lng": -78.35,
+        "id_departamento": 52
+    },
+    {
+        "id": 52254,
+        "name": "El Peñol",
+        "enabled": 1,
+        "lat": 1.43333,
+        "lng": -77.4333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52256,
+        "name": "El Rosario",
+        "enabled": 1,
+        "lat": 1.83333,
+        "lng": -77.3333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52258,
+        "name": "El Tablón de Gómez",
+        "enabled": 1,
+        "lat": 0,
+        "lng": 0,
+        "id_departamento": 52
+    },
+    {
+        "id": 52260,
+        "name": "El Tambo",
+        "enabled": 1,
+        "lat": 1.4,
+        "lng": -77.3333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52287,
+        "name": "Funes",
+        "enabled": 1,
+        "lat": 0.95,
+        "lng": -77.3333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52317,
+        "name": "Guachucal",
+        "enabled": 1,
+        "lat": 1,
+        "lng": -77.75,
+        "id_departamento": 52
+    },
+    {
+        "id": 52320,
+        "name": "Guaitarilla",
+        "enabled": 1,
+        "lat": 1.15,
+        "lng": -77.5,
+        "id_departamento": 52
+    },
+    {
+        "id": 52323,
+        "name": "Gualmatán",
+        "enabled": 1,
+        "lat": 0.833333,
+        "lng": -77.5833,
+        "id_departamento": 52
+    },
+    {
+        "id": 52352,
+        "name": "Iles",
+        "enabled": 1,
+        "lat": 0.95,
+        "lng": -77.5333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52354,
+        "name": "Imúes",
+        "enabled": 1,
+        "lat": 1.05,
+        "lng": -77.5,
+        "id_departamento": 52
+    },
+    {
+        "id": 52356,
+        "name": "Ipiales",
+        "enabled": 1,
+        "lat": 0.830278,
+        "lng": -77.6444,
+        "id_departamento": 52
+    },
+    {
+        "id": 52378,
+        "name": "La Cruz",
+        "enabled": 1,
+        "lat": 1.55,
+        "lng": -76.8833,
+        "id_departamento": 52
+    },
+    {
+        "id": 52381,
+        "name": "La Florida",
+        "enabled": 1,
+        "lat": 1.25,
+        "lng": -77.4167,
+        "id_departamento": 52
+    },
+    {
+        "id": 52385,
+        "name": "La Llanada",
+        "enabled": 1,
+        "lat": 1.47778,
+        "lng": -77.5839,
+        "id_departamento": 52
+    },
+    {
+        "id": 52390,
+        "name": "La Tola",
+        "enabled": 1,
+        "lat": 2.41083,
+        "lng": -78.2428,
+        "id_departamento": 52
+    },
+    {
+        "id": 52399,
+        "name": "La Unión",
+        "enabled": 1,
+        "lat": 1.58333,
+        "lng": -77.0833,
+        "id_departamento": 52
+    },
+    {
+        "id": 52405,
+        "name": "Leiva",
+        "enabled": 1,
+        "lat": 1.9375,
+        "lng": -77.3081,
+        "id_departamento": 52
+    },
+    {
+        "id": 52411,
+        "name": "Linares",
+        "enabled": 1,
+        "lat": 1.38333,
+        "lng": -77.45,
+        "id_departamento": 52
+    },
+    {
+        "id": 52418,
+        "name": "Sotomayor (Los Andes)",
+        "enabled": 1,
+        "lat": 1.51556,
+        "lng": -77.495,
+        "id_departamento": 52
+    },
+    {
+        "id": 52427,
+        "name": "Magüi (Payán)",
+        "enabled": 1,
+        "lat": 1.91667,
+        "lng": -77.8333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52435,
+        "name": "Mallama (Piedrancha)",
+        "enabled": 1,
+        "lat": 1.08333,
+        "lng": -77.8167,
+        "id_departamento": 52
+    },
+    {
+        "id": 52473,
+        "name": "Mosquera",
+        "enabled": 1,
+        "lat": 2.35,
+        "lng": -78.35,
+        "id_departamento": 52
+    },
+    {
+        "id": 52480,
+        "name": "Nariño",
+        "enabled": 1,
+        "lat": 1.5,
+        "lng": -78,
+        "id_departamento": 52
+    },
+    {
+        "id": 52490,
+        "name": "Olaya Herrera",
+        "enabled": 1,
+        "lat": 1.26667,
+        "lng": -77.4833,
+        "id_departamento": 52
+    },
+    {
+        "id": 52506,
+        "name": "Ospina",
+        "enabled": 1,
+        "lat": 1.03333,
+        "lng": -77.55,
+        "id_departamento": 52
+    },
+    {
+        "id": 52520,
+        "name": "Francisco Pizarro",
+        "enabled": 1,
+        "lat": 2.10194,
+        "lng": -78.7217,
+        "id_departamento": 52
+    },
+    {
+        "id": 52540,
+        "name": "Policarpa",
+        "enabled": 1,
+        "lat": 1.63167,
+        "lng": -77.4617,
+        "id_departamento": 52
+    },
+    {
+        "id": 52560,
+        "name": "Potosí",
+        "enabled": 1,
+        "lat": 0.75,
+        "lng": -77.4167,
+        "id_departamento": 52
+    },
+    {
+        "id": 52565,
+        "name": "Providencia",
+        "enabled": 1,
+        "lat": 1.57028,
+        "lng": -77.4694,
+        "id_departamento": 52
+    },
+    {
+        "id": 52573,
+        "name": "Puerres",
+        "enabled": 1,
+        "lat": 0.916667,
+        "lng": -77.25,
+        "id_departamento": 52
+    },
+    {
+        "id": 52585,
+        "name": "Pupiales",
+        "enabled": 1,
+        "lat": 0.916667,
+        "lng": -77.6667,
+        "id_departamento": 52
+    },
+    {
+        "id": 52612,
+        "name": "Ricaurte",
+        "enabled": 1,
+        "lat": 1.16667,
+        "lng": -78.1667,
+        "id_departamento": 52
+    },
+    {
+        "id": 52621,
+        "name": "Roberto Payán (San José)",
+        "enabled": 1,
+        "lat": 1.91667,
+        "lng": -78.3333,
+        "id_departamento": 52
+    },
+    {
+        "id": 52678,
+        "name": "Samaniego",
+        "enabled": 1,
+        "lat": 1.41667,
+        "lng": -77.6667,
+        "id_departamento": 52
+    },
+    {
+        "id": 52683,
+        "name": "Sandoná",
+        "enabled": 1,
+        "lat": 1.25,
+        "lng": -77.45,
+        "id_departamento": 52
+    },
+    {
+        "id": 52685,
+        "name": "San Bernardo",
+        "enabled": 1,
+        "lat": 1.51639,
+        "lng": -77.0467,
+        "id_departamento": 52
+    },
+    {
+        "id": 52687,
+        "name": "San Lorenzo",
+        "enabled": 1,
+        "lat": 1.5,
+        "lng": -77.1667,
+        "id_departamento": 52
+    },
+    {
+        "id": 52693,
+        "name": "San Pablo",
+        "enabled": 1,
+        "lat": 1.66667,
+        "lng": -76.9167,
+        "id_departamento": 52
+    },
+    {
+        "id": 52694,
+        "name": "San Pedro de Cartago",
+        "enabled": 1,
+        "lat": 1.56139,
+        "lng": -77.1181,
+        "id_departamento": 52
+    },
+    {
+        "id": 52695,
+        "name": "Santa Bárbara (Iscuandé)",
+        "enabled": 1,
+        "lat": 2.33333,
+        "lng": -77.9167,
+        "id_departamento": 52
+    },
+    {
+        "id": 52699,
+        "name": "Guachavés",
+        "enabled": 1,
+        "lat": 1.22472,
+        "lng": -77.68,
+        "id_departamento": 52
+    },
+    {
+        "id": 52720,
+        "name": "Sapuyes",
+        "enabled": 1,
+        "lat": 1.03333,
+        "lng": -77.6,
+        "id_departamento": 52
+    },
+    {
+        "id": 52786,
+        "name": "Taminango",
+        "enabled": 1,
+        "lat": 1.58333,
+        "lng": -77.25,
+        "id_departamento": 52
+    },
+    {
+        "id": 52788,
+        "name": "Tangua",
+        "enabled": 1,
+        "lat": 1.08333,
+        "lng": -77.3,
+        "id_departamento": 52
+    },
+    {
+        "id": 52835,
+        "name": "Tumaco",
+        "enabled": 1,
+        "lat": 1.79861,
+        "lng": -78.8156,
+        "id_departamento": 52
+    },
+    {
+        "id": 52838,
+        "name": "Túquerres",
+        "enabled": 1,
+        "lat": 1.16667,
+        "lng": -77.5833,
+        "id_departamento": 52
+    },
+    {
+        "id": 52885,
+        "name": "Yacuanquer",
+        "enabled": 1,
+        "lat": 1.08333,
+        "lng": -77.4167,
+        "id_departamento": 52
+    },
+    {
+        "id": 54001,
+        "name": "San José de Cúcuta",
+        "enabled": 1,
+        "lat": 7.88333,
+        "lng": -72.5053,
+        "id_departamento": 54
+    },
+    {
+        "id": 54003,
+        "name": "Ábrego",
+        "enabled": 1,
+        "lat": 8,
+        "lng": -73.2,
+        "id_departamento": 54
+    },
+    {
+        "id": 54051,
+        "name": "Arboledas",
+        "enabled": 1,
+        "lat": 7.66667,
+        "lng": -72.75,
+        "id_departamento": 54
+    },
+    {
+        "id": 54099,
+        "name": "Bochalema",
+        "enabled": 1,
+        "lat": 7.66667,
+        "lng": -72.5833,
+        "id_departamento": 54
+    },
+    {
+        "id": 54109,
+        "name": "Bucarasica",
+        "enabled": 1,
+        "lat": 8.08333,
+        "lng": -73,
+        "id_departamento": 54
+    },
+    {
+        "id": 54125,
+        "name": "Cácota",
+        "enabled": 1,
+        "lat": 7.25,
+        "lng": -72.5833,
+        "id_departamento": 54
+    },
+    {
+        "id": 54128,
+        "name": "Cáchira",
+        "enabled": 1,
+        "lat": 7.75,
+        "lng": -73.1667,
+        "id_departamento": 54
+    },
+    {
+        "id": 54172,
+        "name": "Chinácota",
+        "enabled": 1,
+        "lat": 7.75,
+        "lng": -72.55,
+        "id_departamento": 54
+    },
+    {
+        "id": 54174,
+        "name": "Chitagá",
+        "enabled": 1,
+        "lat": 7.16667,
+        "lng": -72.5833,
+        "id_departamento": 54
+    },
+    {
+        "id": 54206,
+        "name": "Convención",
+        "enabled": 1,
+        "lat": 8.83333,
+        "lng": -73.2,
+        "id_departamento": 54
+    },
+    {
+        "id": 54223,
+        "name": "Cucutilla",
+        "enabled": 1,
+        "lat": 7.5,
+        "lng": -72.75,
+        "id_departamento": 54
+    },
+    {
+        "id": 54239,
+        "name": "Durania",
+        "enabled": 1,
+        "lat": 7.75,
+        "lng": -72.6333,
+        "id_departamento": 54
+    },
+    {
+        "id": 54245,
+        "name": "El Carmen",
+        "enabled": 1,
+        "lat": 8.75,
+        "lng": -73.3333,
+        "id_departamento": 54
+    },
+    {
+        "id": 54250,
+        "name": "El Tarra",
+        "enabled": 1,
+        "lat": 8.58472,
+        "lng": -73.0883,
+        "id_departamento": 54
+    },
+    {
+        "id": 54261,
+        "name": "El Zulia",
+        "enabled": 1,
+        "lat": 7.93556,
+        "lng": -72.605,
+        "id_departamento": 54
+    },
+    {
+        "id": 54313,
+        "name": "Gramalote",
+        "enabled": 1,
+        "lat": 7.91667,
+        "lng": -72.75,
+        "id_departamento": 54
+    },
+    {
+        "id": 54344,
+        "name": "Hacarí",
+        "enabled": 1,
+        "lat": 8.5,
+        "lng": -73.0833,
+        "id_departamento": 54
+    },
+    {
+        "id": 54347,
+        "name": "Herrán",
+        "enabled": 1,
+        "lat": 7.5,
+        "lng": -72.4667,
+        "id_departamento": 54
+    },
+    {
+        "id": 54377,
+        "name": "Labateca",
+        "enabled": 1,
+        "lat": 7.33333,
+        "lng": -72.5,
+        "id_departamento": 54
+    },
+    {
+        "id": 54385,
+        "name": "La Esperanza",
+        "enabled": 1,
+        "lat": 8.16667,
+        "lng": -72.4667,
+        "id_departamento": 54
+    },
+    {
+        "id": 54398,
+        "name": "La Playa",
+        "enabled": 1,
+        "lat": 8.25,
+        "lng": -73.1667,
+        "id_departamento": 54
+    },
+    {
+        "id": 54405,
+        "name": "Los Patios",
+        "enabled": 1,
+        "lat": 7.83833,
+        "lng": -72.5133,
+        "id_departamento": 54
+    },
+    {
+        "id": 54418,
+        "name": "Lourdes",
+        "enabled": 1,
+        "lat": 7.96667,
+        "lng": -72.8333,
+        "id_departamento": 54
+    },
+    {
+        "id": 54480,
+        "name": "Mutiscua",
+        "enabled": 1,
+        "lat": 7.33333,
+        "lng": -72.7167,
+        "id_departamento": 54
+    },
+    {
+        "id": 54498,
+        "name": "Ocaña",
+        "enabled": 1,
+        "lat": 8.25,
+        "lng": -73.3,
+        "id_departamento": 54
+    },
+    {
+        "id": 54518,
+        "name": "Pamplona",
+        "enabled": 1,
+        "lat": 7.37806,
+        "lng": -72.6525,
+        "id_departamento": 54
+    },
+    {
+        "id": 54520,
+        "name": "Pamplonita",
+        "enabled": 1,
+        "lat": 7.5,
+        "lng": -72.5833,
+        "id_departamento": 54
+    },
+    {
+        "id": 54553,
+        "name": "Puerto Santander",
+        "enabled": 1,
+        "lat": 8.36361,
+        "lng": -72.4075,
+        "id_departamento": 54
+    },
+    {
+        "id": 54599,
+        "name": "Ragonvalia",
+        "enabled": 1,
+        "lat": 7.58333,
+        "lng": -72.5,
+        "id_departamento": 54
+    },
+    {
+        "id": 54660,
+        "name": "Salazar",
+        "enabled": 1,
+        "lat": 7.8,
+        "lng": -72.8333,
+        "id_departamento": 54
+    },
+    {
+        "id": 54670,
+        "name": "San Calixto",
+        "enabled": 1,
+        "lat": 8.75,
+        "lng": -73.0333,
+        "id_departamento": 54
+    },
+    {
+        "id": 54673,
+        "name": "San Cayetano",
+        "enabled": 1,
+        "lat": 7.88333,
+        "lng": -72.5833,
+        "id_departamento": 54
+    },
+    {
+        "id": 54680,
+        "name": "Santiago",
+        "enabled": 1,
+        "lat": 7.91667,
+        "lng": -72.6667,
+        "id_departamento": 54
+    },
+    {
+        "id": 54720,
+        "name": "Sardinata",
+        "enabled": 1,
+        "lat": 8.25,
+        "lng": -72.75,
+        "id_departamento": 54
+    },
+    {
+        "id": 54743,
+        "name": "Silos",
+        "enabled": 1,
+        "lat": 7.2,
+        "lng": -72.75,
+        "id_departamento": 54
+    },
+    {
+        "id": 54800,
+        "name": "Teorama",
+        "enabled": 1,
+        "lat": 8.75,
+        "lng": -73.1667,
+        "id_departamento": 54
+    },
+    {
+        "id": 54810,
+        "name": "Tibú",
+        "enabled": 1,
+        "lat": 8.64806,
+        "lng": -72.7394,
+        "id_departamento": 54
+    },
+    {
+        "id": 54820,
+        "name": "Toledo",
+        "enabled": 1,
+        "lat": 7.3,
+        "lng": -72.25,
+        "id_departamento": 54
+    },
+    {
+        "id": 54871,
+        "name": "Villa Caro",
+        "enabled": 1,
+        "lat": 7.91694,
+        "lng": -72.9764,
+        "id_departamento": 54
+    },
+    {
+        "id": 54874,
+        "name": "Villa del Rosario",
+        "enabled": 1,
+        "lat": 7.83389,
+        "lng": -72.4742,
+        "id_departamento": 54
+    },
+    {
+        "id": 63001,
+        "name": "Armenia",
+        "enabled": 1,
+        "lat": 4.53389,
+        "lng": -75.6811,
+        "id_departamento": 63
+    },
+    {
+        "id": 63111,
+        "name": "Buenavista",
+        "enabled": 1,
+        "lat": 4.36222,
+        "lng": -75.7394,
+        "id_departamento": 63
+    },
+    {
+        "id": 63130,
+        "name": "Calarcá",
+        "enabled": 1,
+        "lat": 4.5325,
+        "lng": -75.6436,
+        "id_departamento": 63
+    },
+    {
+        "id": 63190,
+        "name": "Circasia",
+        "enabled": 1,
+        "lat": 4.61667,
+        "lng": -75.6333,
+        "id_departamento": 63
+    },
+    {
+        "id": 63212,
+        "name": "Cordobá",
+        "enabled": 1,
+        "lat": 4.39056,
+        "lng": -75.6889,
+        "id_departamento": 63
+    },
+    {
+        "id": 63272,
+        "name": "Filandia",
+        "enabled": 1,
+        "lat": 4.66667,
+        "lng": -75.6333,
+        "id_departamento": 63
+    },
+    {
+        "id": 63302,
+        "name": "Génova",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -75.6667,
+        "id_departamento": 63
+    },
+    {
+        "id": 63401,
+        "name": "La Tebaida",
+        "enabled": 1,
+        "lat": 4.45,
+        "lng": -75.8,
+        "id_departamento": 63
+    },
+    {
+        "id": 63470,
+        "name": "Montenegro",
+        "enabled": 1,
+        "lat": 4.5,
+        "lng": -75.8,
+        "id_departamento": 63
+    },
+    {
+        "id": 63548,
+        "name": "Pijao",
+        "enabled": 1,
+        "lat": 4.33333,
+        "lng": -75.6667,
+        "id_departamento": 63
+    },
+    {
+        "id": 63594,
+        "name": "Quimbaya",
+        "enabled": 1,
+        "lat": 4.63333,
+        "lng": -75.75,
+        "id_departamento": 63
+    },
+    {
+        "id": 63690,
+        "name": "Salento",
+        "enabled": 1,
+        "lat": 4.66667,
+        "lng": -75.5,
+        "id_departamento": 63
+    },
+    {
+        "id": 66001,
+        "name": "Pereira",
+        "enabled": 1,
+        "lat": 4.81333,
+        "lng": -75.6961,
+        "id_departamento": 66
+    },
+    {
+        "id": 66045,
+        "name": "Apía",
+        "enabled": 1,
+        "lat": 5.16667,
+        "lng": -76,
+        "id_departamento": 66
+    },
+    {
+        "id": 66075,
+        "name": "Balboa",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -75.95,
+        "id_departamento": 66
+    },
+    {
+        "id": 66088,
+        "name": "Belén de Umbría",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -75.9167,
+        "id_departamento": 66
+    },
+    {
+        "id": 66170,
+        "name": "Dos Quebradas",
+        "enabled": 1,
+        "lat": 4.83472,
+        "lng": -75.6725,
+        "id_departamento": 66
+    },
+    {
+        "id": 66318,
+        "name": "Guática",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -75.8333,
+        "id_departamento": 66
+    },
+    {
+        "id": 66383,
+        "name": "La Celia",
+        "enabled": 1,
+        "lat": 4.96667,
+        "lng": -76,
+        "id_departamento": 66
+    },
+    {
+        "id": 66400,
+        "name": "La Virginia",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -75.8333,
+        "id_departamento": 66
+    },
+    {
+        "id": 66440,
+        "name": "Marsella",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -75.75,
+        "id_departamento": 66
+    },
+    {
+        "id": 66456,
+        "name": "Mistrató",
+        "enabled": 1,
+        "lat": 5.41667,
+        "lng": -76,
+        "id_departamento": 66
+    },
+    {
+        "id": 66572,
+        "name": "Pueblo Rico",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -76.1667,
+        "id_departamento": 66
+    },
+    {
+        "id": 66594,
+        "name": "Quinchía",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -75.6667,
+        "id_departamento": 66
+    },
+    {
+        "id": 66682,
+        "name": "Santa Rosa de Cabal",
+        "enabled": 1,
+        "lat": 4.86806,
+        "lng": -75.6214,
+        "id_departamento": 66
+    },
+    {
+        "id": 66687,
+        "name": "Santuario",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -76,
+        "id_departamento": 66
+    },
+    {
+        "id": 68001,
+        "name": "Bucaramanga",
+        "enabled": 1,
+        "lat": 7.12972,
+        "lng": -73.1258,
+        "id_departamento": 68
+    },
+    {
+        "id": 68013,
+        "name": "Aguada",
+        "enabled": 1,
+        "lat": 6.25,
+        "lng": -73.4667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68020,
+        "name": "Albania",
+        "enabled": 1,
+        "lat": 5.83333,
+        "lng": -73.75,
+        "id_departamento": 68
+    },
+    {
+        "id": 68051,
+        "name": "Aratoca",
+        "enabled": 1,
+        "lat": 6.83333,
+        "lng": -72.9667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68077,
+        "name": "Barbosa",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -73.55,
+        "id_departamento": 68
+    },
+    {
+        "id": 68079,
+        "name": "Barichara",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -73.1667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68081,
+        "name": "Barrancabermeja",
+        "enabled": 1,
+        "lat": 7.06528,
+        "lng": -73.8547,
+        "id_departamento": 68
+    },
+    {
+        "id": 68092,
+        "name": "Betulia",
+        "enabled": 1,
+        "lat": 7.08333,
+        "lng": -73.3333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68101,
+        "name": "Bolívar",
+        "enabled": 1,
+        "lat": 6.25,
+        "lng": -74,
+        "id_departamento": 68
+    },
+    {
+        "id": 68121,
+        "name": "Cabrera",
+        "enabled": 1,
+        "lat": 6.63333,
+        "lng": -73.2,
+        "id_departamento": 68
+    },
+    {
+        "id": 68132,
+        "name": "California",
+        "enabled": 1,
+        "lat": 7.41667,
+        "lng": -72.85,
+        "id_departamento": 68
+    },
+    {
+        "id": 68147,
+        "name": "Capitanejo",
+        "enabled": 1,
+        "lat": 6.6,
+        "lng": -72.6333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68152,
+        "name": "Carcasí",
+        "enabled": 1,
+        "lat": 6.83333,
+        "lng": -72.5,
+        "id_departamento": 68
+    },
+    {
+        "id": 68160,
+        "name": "Cepita",
+        "enabled": 1,
+        "lat": 6.83333,
+        "lng": -72.9167,
+        "id_departamento": 68
+    },
+    {
+        "id": 68162,
+        "name": "Cerrito",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -72.5833,
+        "id_departamento": 68
+    },
+    {
+        "id": 68167,
+        "name": "Charalá",
+        "enabled": 1,
+        "lat": 6.25,
+        "lng": -73.0833,
+        "id_departamento": 68
+    },
+    {
+        "id": 68169,
+        "name": "Charta",
+        "enabled": 1,
+        "lat": 7.3,
+        "lng": -72.9667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68176,
+        "name": "Chima",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -73.3333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68179,
+        "name": "Chipatá",
+        "enabled": 1,
+        "lat": 6.13333,
+        "lng": -73.55,
+        "id_departamento": 68
+    },
+    {
+        "id": 68190,
+        "name": "Cimitarra",
+        "enabled": 1,
+        "lat": 6.31611,
+        "lng": -73.9506,
+        "id_departamento": 68
+    },
+    {
+        "id": 68207,
+        "name": "Concepción",
+        "enabled": 1,
+        "lat": 6.91667,
+        "lng": -72.5,
+        "id_departamento": 68
+    },
+    {
+        "id": 68209,
+        "name": "Confines",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -73.1667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68211,
+        "name": "Contratación",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -73.4167,
+        "id_departamento": 68
+    },
+    {
+        "id": 68217,
+        "name": "Coromoro",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -73,
+        "id_departamento": 68
+    },
+    {
+        "id": 68229,
+        "name": "Curití",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -73,
+        "id_departamento": 68
+    },
+    {
+        "id": 68235,
+        "name": "El Carmen",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -73.511,
+        "id_departamento": 68
+    },
+    {
+        "id": 68245,
+        "name": "El Guacamayo",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -73.4667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68250,
+        "name": "El Peñon",
+        "enabled": 1,
+        "lat": 6.55,
+        "lng": -72.8333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68255,
+        "name": "El Playón",
+        "enabled": 1,
+        "lat": 7.47667,
+        "lng": -73.2081,
+        "id_departamento": 68
+    },
+    {
+        "id": 68264,
+        "name": "Encino",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -73,
+        "id_departamento": 68
+    },
+    {
+        "id": 68266,
+        "name": "Enciso",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -72.6333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68271,
+        "name": "Florián",
+        "enabled": 1,
+        "lat": 5.80472,
+        "lng": -73.9742,
+        "id_departamento": 68
+    },
+    {
+        "id": 68276,
+        "name": "Floridablanca",
+        "enabled": 1,
+        "lat": 7.06472,
+        "lng": -73.0897,
+        "id_departamento": 68
+    },
+    {
+        "id": 68296,
+        "name": "Galán",
+        "enabled": 1,
+        "lat": 6.7,
+        "lng": -73.3,
+        "id_departamento": 68
+    },
+    {
+        "id": 68298,
+        "name": "Gámbita",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -73.25,
+        "id_departamento": 68
+    },
+    {
+        "id": 68306,
+        "name": "Girón",
+        "enabled": 1,
+        "lat": 7.07083,
+        "lng": -73.1731,
+        "id_departamento": 68
+    },
+    {
+        "id": 68318,
+        "name": "Guaca",
+        "enabled": 1,
+        "lat": 7,
+        "lng": -72.7667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68320,
+        "name": "Guadalupe",
+        "enabled": 1,
+        "lat": 6.3,
+        "lng": -73.3333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68322,
+        "name": "Guapota",
+        "enabled": 1,
+        "lat": 6.38333,
+        "lng": -73.25,
+        "id_departamento": 68
+    },
+    {
+        "id": 68324,
+        "name": "Guavatá",
+        "enabled": 1,
+        "lat": 6,
+        "lng": -73.65,
+        "id_departamento": 68
+    },
+    {
+        "id": 68327,
+        "name": "Guepsa",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -73.5,
+        "id_departamento": 68
+    },
+    {
+        "id": 68344,
+        "name": "Hato",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -73.3333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68368,
+        "name": "Jesús María",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -73.8333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68370,
+        "name": "Jordán",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -73.0667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68377,
+        "name": "La Belleza",
+        "enabled": 1,
+        "lat": 5.86139,
+        "lng": -73.9683,
+        "id_departamento": 68
+    },
+    {
+        "id": 68385,
+        "name": "Landázuri",
+        "enabled": 1,
+        "lat": 6.22389,
+        "lng": -73.8128,
+        "id_departamento": 68
+    },
+    {
+        "id": 68397,
+        "name": "La Paz",
+        "enabled": 1,
+        "lat": 6.25,
+        "lng": -73.4667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68406,
+        "name": "Lebrija",
+        "enabled": 1,
+        "lat": 7.41667,
+        "lng": -73.4167,
+        "id_departamento": 68
+    },
+    {
+        "id": 68418,
+        "name": "Los Santos",
+        "enabled": 1,
+        "lat": 6.91667,
+        "lng": -73.0833,
+        "id_departamento": 68
+    },
+    {
+        "id": 68425,
+        "name": "Macaravita",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -72.5333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68432,
+        "name": "Málaga",
+        "enabled": 1,
+        "lat": 6.78333,
+        "lng": -72.6667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68444,
+        "name": "Matanza",
+        "enabled": 1,
+        "lat": 7.41667,
+        "lng": -73.0833,
+        "id_departamento": 68
+    },
+    {
+        "id": 68464,
+        "name": "Mogotes",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -72.9167,
+        "id_departamento": 68
+    },
+    {
+        "id": 68468,
+        "name": "Molagavita",
+        "enabled": 1,
+        "lat": 6.75,
+        "lng": -72.75,
+        "id_departamento": 68
+    },
+    {
+        "id": 68498,
+        "name": "Ocamonte",
+        "enabled": 1,
+        "lat": 6.41667,
+        "lng": -73.0833,
+        "id_departamento": 68
+    },
+    {
+        "id": 68500,
+        "name": "Oiba",
+        "enabled": 1,
+        "lat": 6.3,
+        "lng": -73.25,
+        "id_departamento": 68
+    },
+    {
+        "id": 68502,
+        "name": "Onzaga",
+        "enabled": 1,
+        "lat": 6.33333,
+        "lng": -72.75,
+        "id_departamento": 68
+    },
+    {
+        "id": 68522,
+        "name": "Palmar",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -73.25,
+        "id_departamento": 68
+    },
+    {
+        "id": 68524,
+        "name": "Palmas del Socorro",
+        "enabled": 1,
+        "lat": 6.45,
+        "lng": -73.25,
+        "id_departamento": 68
+    },
+    {
+        "id": 68533,
+        "name": "Páramo",
+        "enabled": 1,
+        "lat": 6.5,
+        "lng": -73.1333,
+        "id_departamento": 68
+    },
+    {
+        "id": 68547,
+        "name": "Pie de Cuesta",
+        "enabled": 1,
+        "lat": 5.83833,
+        "lng": -74.0367,
+        "id_departamento": 68
+    },
+    {
+        "id": 68549,
+        "name": "Pinchote",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -73.1667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68572,
+        "name": "Puente Nacional",
+        "enabled": 1,
+        "lat": 5.91667,
+        "lng": -73.5833,
+        "id_departamento": 68
+    },
+    {
+        "id": 68573,
+        "name": "Puerto Parra",
+        "enabled": 1,
+        "lat": 6.65167,
+        "lng": -74.0608,
+        "id_departamento": 68
+    },
+    {
+        "id": 68575,
+        "name": "Puerto Wilches",
+        "enabled": 1,
+        "lat": 7.58333,
+        "lng": -73.6667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68615,
+        "name": "Rio Negro",
+        "enabled": 1,
+        "lat": 7.21917,
+        "lng": -73.1558,
+        "id_departamento": 68
+    },
+    {
+        "id": 68655,
+        "name": "Sabana de Torres",
+        "enabled": 1,
+        "lat": 7.39806,
+        "lng": -73.4969,
+        "id_departamento": 68
+    },
+    {
+        "id": 68669,
+        "name": "San Andrés",
+        "enabled": 1,
+        "lat": 6.83333,
+        "lng": -72.75,
+        "id_departamento": 68
+    },
+    {
+        "id": 68673,
+        "name": "San Benito",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -73.4667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68679,
+        "name": "San Gíl",
+        "enabled": 1,
+        "lat": 6.58333,
+        "lng": -73.0833,
+        "id_departamento": 68
+    },
+    {
+        "id": 68682,
+        "name": "San Joaquín",
+        "enabled": 1,
+        "lat": 6.43333,
+        "lng": -72.8667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68684,
+        "name": "San Miguel",
+        "enabled": 1,
+        "lat": 6.66667,
+        "lng": -72.55,
+        "id_departamento": 68
+    },
+    {
+        "id": 68686,
+        "name": "San José de Miranda",
+        "enabled": 1,
+        "lat": 6.7,
+        "lng": -72.6667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68689,
+        "name": "San Vicente del Chucurí",
+        "enabled": 1,
+        "lat": 6.88361,
+        "lng": -73.4139,
+        "id_departamento": 68
+    },
+    {
+        "id": 68705,
+        "name": "Santa Bárbara",
+        "enabled": 1,
+        "lat": 6.99278,
+        "lng": -72.9103,
+        "id_departamento": 68
+    },
+    {
+        "id": 68720,
+        "name": "Santa Helena del Opón",
+        "enabled": 1,
+        "lat": 6.3375,
+        "lng": -73.5919,
+        "id_departamento": 68
+    },
+    {
+        "id": 68745,
+        "name": "Simacota",
+        "enabled": 1,
+        "lat": 6.44722,
+        "lng": -73.3414,
+        "id_departamento": 68
+    },
+    {
+        "id": 68755,
+        "name": "Socorro",
+        "enabled": 1,
+        "lat": 6.53333,
+        "lng": -73.2,
+        "id_departamento": 68
+    },
+    {
+        "id": 68770,
+        "name": "Suaita",
+        "enabled": 1,
+        "lat": 6.16667,
+        "lng": -73.3,
+        "id_departamento": 68
+    },
+    {
+        "id": 68773,
+        "name": "Sucre",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -73.9167,
+        "id_departamento": 68
+    },
+    {
+        "id": 68780,
+        "name": "Suratá",
+        "enabled": 1,
+        "lat": 7.5,
+        "lng": -72.9667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68820,
+        "name": "Tona",
+        "enabled": 1,
+        "lat": 7.25,
+        "lng": -72.9,
+        "id_departamento": 68
+    },
+    {
+        "id": 68855,
+        "name": "Valle de San José",
+        "enabled": 1,
+        "lat": 6.5,
+        "lng": -73.0667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68861,
+        "name": "Vélez",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -73.5833,
+        "id_departamento": 68
+    },
+    {
+        "id": 68867,
+        "name": "Vetas",
+        "enabled": 1,
+        "lat": 7.33333,
+        "lng": -72.8667,
+        "id_departamento": 68
+    },
+    {
+        "id": 68872,
+        "name": "Villanueva",
+        "enabled": 1,
+        "lat": 6.67417,
+        "lng": -73.1778,
+        "id_departamento": 68
+    },
+    {
+        "id": 68895,
+        "name": "Zapatoca",
+        "enabled": 1,
+        "lat": 6.83333,
+        "lng": -73.25,
+        "id_departamento": 68
+    },
+    {
+        "id": 70001,
+        "name": "Sincelejo",
+        "enabled": 1,
+        "lat": 9.30472,
+        "lng": -75.3978,
+        "id_departamento": 70
+    },
+    {
+        "id": 70110,
+        "name": "Buenavista",
+        "enabled": 1,
+        "lat": 9.32222,
+        "lng": -74.9772,
+        "id_departamento": 70
+    },
+    {
+        "id": 70124,
+        "name": "Caimito",
+        "enabled": 1,
+        "lat": 8.83333,
+        "lng": -75.1667,
+        "id_departamento": 70
+    },
+    {
+        "id": 70204,
+        "name": "Colosó (Ricaurte)",
+        "enabled": 1,
+        "lat": 9.49667,
+        "lng": -75.3556,
+        "id_departamento": 70
+    },
+    {
+        "id": 70215,
+        "name": "Corozal",
+        "enabled": 1,
+        "lat": 9.33333,
+        "lng": -75.25,
+        "id_departamento": 70
+    },
+    {
+        "id": 70221,
+        "name": "Coveñas",
+        "enabled": 1,
+        "lat": 9.41667,
+        "lng": -75.7,
+        "id_departamento": 70
+    },
+    {
+        "id": 70230,
+        "name": "Chalán",
+        "enabled": 1,
+        "lat": 9.54917,
+        "lng": -75.3161,
+        "id_departamento": 70
+    },
+    {
+        "id": 70233,
+        "name": "El Roble",
+        "enabled": 1,
+        "lat": 9.1,
+        "lng": -75.2,
+        "id_departamento": 70
+    },
+    {
+        "id": 70235,
+        "name": "Galeras (Nueva Granada)",
+        "enabled": 1,
+        "lat": 9.16306,
+        "lng": -75.0525,
+        "id_departamento": 70
+    },
+    {
+        "id": 70265,
+        "name": "Guaranda",
+        "enabled": 1,
+        "lat": 8.46972,
+        "lng": -75.5383,
+        "id_departamento": 70
+    },
+    {
+        "id": 70400,
+        "name": "La Unión",
+        "enabled": 1,
+        "lat": 8.86056,
+        "lng": -75.2806,
+        "id_departamento": 70
+    },
+    {
+        "id": 70418,
+        "name": "Los Palmitos",
+        "enabled": 1,
+        "lat": 9.38111,
+        "lng": -75.2714,
+        "id_departamento": 70
+    },
+    {
+        "id": 70429,
+        "name": "Majagual",
+        "enabled": 1,
+        "lat": 8.5,
+        "lng": -74.6667,
+        "id_departamento": 70
+    },
+    {
+        "id": 70473,
+        "name": "Morroa",
+        "enabled": 1,
+        "lat": 9.41667,
+        "lng": -75.3333,
+        "id_departamento": 70
+    },
+    {
+        "id": 70508,
+        "name": "Ovejas",
+        "enabled": 1,
+        "lat": 9.5,
+        "lng": -75.1667,
+        "id_departamento": 70
+    },
+    {
+        "id": 70523,
+        "name": "Palmito",
+        "enabled": 1,
+        "lat": 9.33333,
+        "lng": -75.55,
+        "id_departamento": 70
+    },
+    {
+        "id": 70670,
+        "name": "Sampués",
+        "enabled": 1,
+        "lat": 9.16667,
+        "lng": -75.3,
+        "id_departamento": 70
+    },
+    {
+        "id": 70678,
+        "name": "San Benito Abad",
+        "enabled": 1,
+        "lat": 8.75,
+        "lng": -74.9167,
+        "id_departamento": 70
+    },
+    {
+        "id": 70702,
+        "name": "San Juan de Betulia",
+        "enabled": 1,
+        "lat": 9.27556,
+        "lng": -75.2456,
+        "id_departamento": 70
+    },
+    {
+        "id": 70708,
+        "name": "San Marcos",
+        "enabled": 1,
+        "lat": 8.58333,
+        "lng": -75.1667,
+        "id_departamento": 70
+    },
+    {
+        "id": 70713,
+        "name": "San Onofre",
+        "enabled": 1,
+        "lat": 9.83333,
+        "lng": -75.5,
+        "id_departamento": 70
+    },
+    {
+        "id": 70717,
+        "name": "San Pedro",
+        "enabled": 1,
+        "lat": 9.41667,
+        "lng": -75,
+        "id_departamento": 70
+    },
+    {
+        "id": 70742,
+        "name": "Sincé",
+        "enabled": 1,
+        "lat": 9.16667,
+        "lng": -75,
+        "id_departamento": 70
+    },
+    {
+        "id": 70771,
+        "name": "Sucre",
+        "enabled": 1,
+        "lat": 9,
+        "lng": -75,
+        "id_departamento": 70
+    },
+    {
+        "id": 70820,
+        "name": "Tolú",
+        "enabled": 1,
+        "lat": 9.5,
+        "lng": -75.5333,
+        "id_departamento": 70
+    },
+    {
+        "id": 70823,
+        "name": "Tolú Viejo",
+        "enabled": 1,
+        "lat": 0,
+        "lng": 0,
+        "id_departamento": 70
+    },
+    {
+        "id": 73001,
+        "name": "Ibagué",
+        "enabled": 1,
+        "lat": 4.43889,
+        "lng": -75.2322,
+        "id_departamento": 73
+    },
+    {
+        "id": 73024,
+        "name": "Alpujarra",
+        "enabled": 1,
+        "lat": 3.41667,
+        "lng": -74.9167,
+        "id_departamento": 73
+    },
+    {
+        "id": 73026,
+        "name": "Alvarado",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -75,
+        "id_departamento": 73
+    },
+    {
+        "id": 73030,
+        "name": "Ambalema",
+        "enabled": 1,
+        "lat": 4.83333,
+        "lng": -74.8333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73043,
+        "name": "Anzoátegui",
+        "enabled": 1,
+        "lat": 4.66667,
+        "lng": -75.25,
+        "id_departamento": 73
+    },
+    {
+        "id": 73055,
+        "name": "Armero (Guayabal)",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -74.8333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73067,
+        "name": "Ataco",
+        "enabled": 1,
+        "lat": 3.33333,
+        "lng": -75.6667,
+        "id_departamento": 73
+    },
+    {
+        "id": 73124,
+        "name": "Cajamarca",
+        "enabled": 1,
+        "lat": 4.41667,
+        "lng": -75.5,
+        "id_departamento": 73
+    },
+    {
+        "id": 73148,
+        "name": "Carmen de Apicalá",
+        "enabled": 1,
+        "lat": 4.15,
+        "lng": -74.7333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73152,
+        "name": "Casabianca",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -75.1667,
+        "id_departamento": 73
+    },
+    {
+        "id": 73168,
+        "name": "Chaparral",
+        "enabled": 1,
+        "lat": 3.75,
+        "lng": -75.5833,
+        "id_departamento": 73
+    },
+    {
+        "id": 73200,
+        "name": "Coello",
+        "enabled": 1,
+        "lat": 4.33333,
+        "lng": -74.9167,
+        "id_departamento": 73
+    },
+    {
+        "id": 73217,
+        "name": "Coyaima",
+        "enabled": 1,
+        "lat": 3.83333,
+        "lng": -75.0833,
+        "id_departamento": 73
+    },
+    {
+        "id": 73226,
+        "name": "Cunday",
+        "enabled": 1,
+        "lat": 4.08333,
+        "lng": -74.6667,
+        "id_departamento": 73
+    },
+    {
+        "id": 73236,
+        "name": "Dolores",
+        "enabled": 1,
+        "lat": 3.66667,
+        "lng": -74.75,
+        "id_departamento": 73
+    },
+    {
+        "id": 73268,
+        "name": "Espinal",
+        "enabled": 1,
+        "lat": 4.2,
+        "lng": -74.8333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73270,
+        "name": "Falan",
+        "enabled": 1,
+        "lat": 5.13333,
+        "lng": -75,
+        "id_departamento": 73
+    },
+    {
+        "id": 73275,
+        "name": "Flandes",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -74.8333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73283,
+        "name": "Fresno",
+        "enabled": 1,
+        "lat": 5.16667,
+        "lng": -75.0833,
+        "id_departamento": 73
+    },
+    {
+        "id": 73319,
+        "name": "Guamo",
+        "enabled": 1,
+        "lat": 4.08333,
+        "lng": -74.9167,
+        "id_departamento": 73
+    },
+    {
+        "id": 73347,
+        "name": "Herveo",
+        "enabled": 1,
+        "lat": 5.08333,
+        "lng": -75.1667,
+        "id_departamento": 73
+    },
+    {
+        "id": 73349,
+        "name": "Honda",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -74.8333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73352,
+        "name": "Icononzo",
+        "enabled": 1,
+        "lat": 4.16667,
+        "lng": -74.55,
+        "id_departamento": 73
+    },
+    {
+        "id": 73408,
+        "name": "Lérida",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -74.9167,
+        "id_departamento": 73
+    },
+    {
+        "id": 73411,
+        "name": "Líbano",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -75.1667,
+        "id_departamento": 73
+    },
+    {
+        "id": 73443,
+        "name": "Mariquita",
+        "enabled": 1,
+        "lat": 5.25,
+        "lng": -74.9167,
+        "id_departamento": 73
+    },
+    {
+        "id": 73449,
+        "name": "Melgar",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -74.5833,
+        "id_departamento": 73
+    },
+    {
+        "id": 73461,
+        "name": "Murillo",
+        "enabled": 1,
+        "lat": 4.87694,
+        "lng": -75.1739,
+        "id_departamento": 73
+    },
+    {
+        "id": 73483,
+        "name": "Natagaima",
+        "enabled": 1,
+        "lat": 3.58333,
+        "lng": -75.0833,
+        "id_departamento": 73
+    },
+    {
+        "id": 73504,
+        "name": "Ortega",
+        "enabled": 1,
+        "lat": 3.91667,
+        "lng": -75.25,
+        "id_departamento": 73
+    },
+    {
+        "id": 73520,
+        "name": "Palocabildo",
+        "enabled": 1,
+        "lat": 5.13333,
+        "lng": -75.0333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73547,
+        "name": "Piedras",
+        "enabled": 1,
+        "lat": 4.5,
+        "lng": -74.9167,
+        "id_departamento": 73
+    },
+    {
+        "id": 73555,
+        "name": "Planadas",
+        "enabled": 1,
+        "lat": 3.25,
+        "lng": -75.75,
+        "id_departamento": 73
+    },
+    {
+        "id": 73563,
+        "name": "Prado",
+        "enabled": 1,
+        "lat": 3.75,
+        "lng": -74.8333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73585,
+        "name": "Purificación",
+        "enabled": 1,
+        "lat": 3.91667,
+        "lng": -74.9167,
+        "id_departamento": 73
+    },
+    {
+        "id": 73616,
+        "name": "Rioblanco",
+        "enabled": 1,
+        "lat": 3.5,
+        "lng": -75.8333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73622,
+        "name": "Roncesvalles",
+        "enabled": 1,
+        "lat": 4.08333,
+        "lng": -75.5833,
+        "id_departamento": 73
+    },
+    {
+        "id": 73624,
+        "name": "Rovira",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -75.3333,
+        "id_departamento": 73
+    },
+    {
+        "id": 73671,
+        "name": "Saldaña",
+        "enabled": 1,
+        "lat": 3.93472,
+        "lng": -75.0203,
+        "id_departamento": 73
+    },
+    {
+        "id": 73675,
+        "name": "San Antonio",
+        "enabled": 1,
+        "lat": 3.91667,
+        "lng": -75.5,
+        "id_departamento": 73
+    },
+    {
+        "id": 73678,
+        "name": "San Luis",
+        "enabled": 1,
+        "lat": 4.16667,
+        "lng": -75.0833,
+        "id_departamento": 73
+    },
+    {
+        "id": 73686,
+        "name": "Santa Isabel",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -75.1667,
+        "id_departamento": 73
+    },
+    {
+        "id": 73770,
+        "name": "Suárez",
+        "enabled": 1,
+        "lat": 4.08333,
+        "lng": -74.7833,
+        "id_departamento": 73
+    },
+    {
+        "id": 73854,
+        "name": "Valle de San Juan",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -75.1667,
+        "id_departamento": 73
+    },
+    {
+        "id": 73861,
+        "name": "Venadillo",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -74.9167,
+        "id_departamento": 73
+    },
+    {
+        "id": 73870,
+        "name": "Villahermosa",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -75.1667,
+        "id_departamento": 73
+    },
+    {
+        "id": 73873,
+        "name": "Villarrica",
+        "enabled": 1,
+        "lat": 4,
+        "lng": -74.5833,
+        "id_departamento": 73
+    },
+    {
+        "id": 76001,
+        "name": "Cali",
+        "enabled": 1,
+        "lat": 3.43722,
+        "lng": -76.5225,
+        "id_departamento": 76
+    },
+    {
+        "id": 76020,
+        "name": "Alcalá",
+        "enabled": 1,
+        "lat": 4.66667,
+        "lng": -75.75,
+        "id_departamento": 76
+    },
+    {
+        "id": 76036,
+        "name": "Andalucía",
+        "enabled": 1,
+        "lat": 4.17417,
+        "lng": -76.1703,
+        "id_departamento": 76
+    },
+    {
+        "id": 76041,
+        "name": "Ansermanuevo",
+        "enabled": 1,
+        "lat": 4.79722,
+        "lng": -75.995,
+        "id_departamento": 76
+    },
+    {
+        "id": 76054,
+        "name": "Argelia",
+        "enabled": 1,
+        "lat": 4.7,
+        "lng": -76.1333,
+        "id_departamento": 76
+    },
+    {
+        "id": 76100,
+        "name": "Bolívar",
+        "enabled": 1,
+        "lat": 4.33333,
+        "lng": -76.3333,
+        "id_departamento": 76
+    },
+    {
+        "id": 76109,
+        "name": "Buenaventura",
+        "enabled": 1,
+        "lat": 3.89333,
+        "lng": -77.0697,
+        "id_departamento": 76
+    },
+    {
+        "id": 76111,
+        "name": "Buga",
+        "enabled": 1,
+        "lat": 3.90222,
+        "lng": -76.3028,
+        "id_departamento": 76
+    },
+    {
+        "id": 76113,
+        "name": "Bugalagrande",
+        "enabled": 1,
+        "lat": 4.20944,
+        "lng": -76.1603,
+        "id_departamento": 76
+    },
+    {
+        "id": 76122,
+        "name": "Caicedonia",
+        "enabled": 1,
+        "lat": 4.33366,
+        "lng": -75.8342,
+        "id_departamento": 76
+    },
+    {
+        "id": 76126,
+        "name": "Calima (Darién)",
+        "enabled": 1,
+        "lat": 3.91667,
+        "lng": -76.6667,
+        "id_departamento": 76
+    },
+    {
+        "id": 76130,
+        "name": "Candelaria",
+        "enabled": 1,
+        "lat": 3.41306,
+        "lng": -76.3511,
+        "id_departamento": 76
+    },
+    {
+        "id": 76147,
+        "name": "Cartago",
+        "enabled": 1,
+        "lat": 4.74639,
+        "lng": -75.9117,
+        "id_departamento": 76
+    },
+    {
+        "id": 76233,
+        "name": "Dagua",
+        "enabled": 1,
+        "lat": 3.66028,
+        "lng": -76.6928,
+        "id_departamento": 76
+    },
+    {
+        "id": 76243,
+        "name": "El Águila",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -76.0833,
+        "id_departamento": 76
+    },
+    {
+        "id": 76246,
+        "name": "El Cairo",
+        "enabled": 1,
+        "lat": 4.75,
+        "lng": -76.25,
+        "id_departamento": 76
+    },
+    {
+        "id": 76248,
+        "name": "El Cerrito",
+        "enabled": 1,
+        "lat": 3.66667,
+        "lng": -76.1667,
+        "id_departamento": 76
+    },
+    {
+        "id": 76250,
+        "name": "El Dovio",
+        "enabled": 1,
+        "lat": 4.5,
+        "lng": -76.25,
+        "id_departamento": 76
+    },
+    {
+        "id": 76275,
+        "name": "Florida",
+        "enabled": 1,
+        "lat": 3.3275,
+        "lng": -76.2386,
+        "id_departamento": 76
+    },
+    {
+        "id": 76306,
+        "name": "Ginebra",
+        "enabled": 1,
+        "lat": 3.75,
+        "lng": -76.1667,
+        "id_departamento": 76
+    },
+    {
+        "id": 76318,
+        "name": "Guacarí",
+        "enabled": 1,
+        "lat": 3.76944,
+        "lng": -76.3381,
+        "id_departamento": 76
+    },
+    {
+        "id": 76364,
+        "name": "Jamundí",
+        "enabled": 1,
+        "lat": 3.16667,
+        "lng": -76.5833,
+        "id_departamento": 76
+    },
+    {
+        "id": 76400,
+        "name": "La Unión",
+        "enabled": 1,
+        "lat": 4.53583,
+        "lng": -76.1067,
+        "id_departamento": 76
+    },
+    {
+        "id": 76403,
+        "name": "La Victoria",
+        "enabled": 1,
+        "lat": 4.52389,
+        "lng": -76.0411,
+        "id_departamento": 76
+    },
+    {
+        "id": 76497,
+        "name": "Obando",
+        "enabled": 1,
+        "lat": 4.58333,
+        "lng": -75.9167,
+        "id_departamento": 76
+    },
+    {
+        "id": 76520,
+        "name": "Palmira",
+        "enabled": 1,
+        "lat": 3.53944,
+        "lng": -76.3036,
+        "id_departamento": 76
+    },
+    {
+        "id": 76563,
+        "name": "Pradera",
+        "enabled": 1,
+        "lat": 3.42111,
+        "lng": -76.2447,
+        "id_departamento": 76
+    },
+    {
+        "id": 76606,
+        "name": "Restrepo",
+        "enabled": 1,
+        "lat": 3.78333,
+        "lng": -76.5,
+        "id_departamento": 76
+    },
+    {
+        "id": 76616,
+        "name": "Riofrío",
+        "enabled": 1,
+        "lat": 4.08333,
+        "lng": -76.3333,
+        "id_departamento": 76
+    },
+    {
+        "id": 76622,
+        "name": "Roldanillo",
+        "enabled": 1,
+        "lat": 4.41472,
+        "lng": -76.1547,
+        "id_departamento": 76
+    },
+    {
+        "id": 76670,
+        "name": "San Pedro",
+        "enabled": 1,
+        "lat": 4,
+        "lng": -76.1667,
+        "id_departamento": 76
+    },
+    {
+        "id": 76677,
+        "name": "La Cumbre",
+        "enabled": 1,
+        "lat": 3.66667,
+        "lng": -76.5833,
+        "id_departamento": 76
+    },
+    {
+        "id": 76736,
+        "name": "Sevilla",
+        "enabled": 1,
+        "lat": 4.26889,
+        "lng": -75.9361,
+        "id_departamento": 76
+    },
+    {
+        "id": 76823,
+        "name": "Toro",
+        "enabled": 1,
+        "lat": 4.61167,
+        "lng": -76.0814,
+        "id_departamento": 76
+    },
+    {
+        "id": 76828,
+        "name": "Trujillo",
+        "enabled": 1,
+        "lat": 4.25,
+        "lng": -76.3333,
+        "id_departamento": 76
+    },
+    {
+        "id": 76834,
+        "name": "Tulúa",
+        "enabled": 1,
+        "lat": 4.08667,
+        "lng": -76.2,
+        "id_departamento": 76
+    },
+    {
+        "id": 76845,
+        "name": "Ulloa",
+        "enabled": 1,
+        "lat": 4.71667,
+        "lng": -75.75,
+        "id_departamento": 76
+    },
+    {
+        "id": 76863,
+        "name": "Versalles",
+        "enabled": 1,
+        "lat": 4.66667,
+        "lng": -76.25,
+        "id_departamento": 76
+    },
+    {
+        "id": 76869,
+        "name": "Vijes",
+        "enabled": 1,
+        "lat": 3.69861,
+        "lng": -76.4492,
+        "id_departamento": 76
+    },
+    {
+        "id": 76890,
+        "name": "Yotoco",
+        "enabled": 1,
+        "lat": 3.91667,
+        "lng": -76.3333,
+        "id_departamento": 76
+    },
+    {
+        "id": 76892,
+        "name": "Yumbo",
+        "enabled": 1,
+        "lat": 3.585,
+        "lng": -76.4958,
+        "id_departamento": 76
+    },
+    {
+        "id": 76895,
+        "name": "Zarzal",
+        "enabled": 1,
+        "lat": 4.39833,
+        "lng": -76.0772,
+        "id_departamento": 76
+    },
+    {
+        "id": 81001,
+        "name": "Arauca",
+        "enabled": 1,
+        "lat": 7.09028,
+        "lng": -70.7617,
+        "id_departamento": 81
+    },
+    {
+        "id": 81065,
+        "name": "Arauquita",
+        "enabled": 1,
+        "lat": 6.82194,
+        "lng": -71.3236,
+        "id_departamento": 81
+    },
+    {
+        "id": 81220,
+        "name": "Cravo Norte",
+        "enabled": 1,
+        "lat": 6.30306,
+        "lng": -70.2017,
+        "id_departamento": 81
+    },
+    {
+        "id": 81300,
+        "name": "Fortúl",
+        "enabled": 1,
+        "lat": 6.74611,
+        "lng": -71.8567,
+        "id_departamento": 81
+    },
+    {
+        "id": 81591,
+        "name": "Puerto Rondón",
+        "enabled": 1,
+        "lat": 6.27806,
+        "lng": -71.1,
+        "id_departamento": 81
+    },
+    {
+        "id": 81736,
+        "name": "Saravena",
+        "enabled": 1,
+        "lat": 6.92056,
+        "lng": -71.8533,
+        "id_departamento": 81
+    },
+    {
+        "id": 81794,
+        "name": "Tame",
+        "enabled": 1,
+        "lat": 6.46417,
+        "lng": -71.7289,
+        "id_departamento": 81
+    },
+    {
+        "id": 85001,
+        "name": "Yopal",
+        "enabled": 1,
+        "lat": 5.33944,
+        "lng": -72.3942,
+        "id_departamento": 85
+    },
+    {
+        "id": 85010,
+        "name": "Aguazul",
+        "enabled": 1,
+        "lat": 5.17306,
+        "lng": -72.5547,
+        "id_departamento": 85
+    },
+    {
+        "id": 85015,
+        "name": "Chámeza",
+        "enabled": 1,
+        "lat": 5,
+        "lng": -72.75,
+        "id_departamento": 85
+    },
+    {
+        "id": 85125,
+        "name": "Hato Corozal",
+        "enabled": 1,
+        "lat": 6.15556,
+        "lng": -71.7656,
+        "id_departamento": 85
+    },
+    {
+        "id": 85136,
+        "name": "La Salina",
+        "enabled": 1,
+        "lat": 6.18528,
+        "lng": -72.3444,
+        "id_departamento": 85
+    },
+    {
+        "id": 85139,
+        "name": "Maní",
+        "enabled": 1,
+        "lat": 4.83333,
+        "lng": -72.3333,
+        "id_departamento": 85
+    },
+    {
+        "id": 85162,
+        "name": "Monterrey",
+        "enabled": 1,
+        "lat": 4.91667,
+        "lng": -72.8333,
+        "id_departamento": 85
+    },
+    {
+        "id": 85225,
+        "name": "Nunchía",
+        "enabled": 1,
+        "lat": 5.64056,
+        "lng": -72.1986,
+        "id_departamento": 85
+    },
+    {
+        "id": 85230,
+        "name": "Orocué",
+        "enabled": 1,
+        "lat": 4.79417,
+        "lng": -71.34,
+        "id_departamento": 85
+    },
+    {
+        "id": 85250,
+        "name": "Paz de Ariporo",
+        "enabled": 1,
+        "lat": 5.88333,
+        "lng": -71.9,
+        "id_departamento": 85
+    },
+    {
+        "id": 85263,
+        "name": "Pore",
+        "enabled": 1,
+        "lat": 5.67083,
+        "lng": -71.93,
+        "id_departamento": 85
+    },
+    {
+        "id": 85279,
+        "name": "Recetor",
+        "enabled": 1,
+        "lat": 5.33333,
+        "lng": -72.75,
+        "id_departamento": 85
+    },
+    {
+        "id": 85300,
+        "name": "Sabanalarga",
+        "enabled": 1,
+        "lat": 4.85361,
+        "lng": -73.0431,
+        "id_departamento": 85
+    },
+    {
+        "id": 85315,
+        "name": "Sácama",
+        "enabled": 1,
+        "lat": 6.08333,
+        "lng": -72.0833,
+        "id_departamento": 85
+    },
+    {
+        "id": 85325,
+        "name": "San Luís de Palenque",
+        "enabled": 1,
+        "lat": 5.28056,
+        "lng": -71.5819,
+        "id_departamento": 85
+    },
+    {
+        "id": 85400,
+        "name": "Támara",
+        "enabled": 1,
+        "lat": 5.82972,
+        "lng": -72.1633,
+        "id_departamento": 85
+    },
+    {
+        "id": 85410,
+        "name": "Tauramena",
+        "enabled": 1,
+        "lat": 5.01861,
+        "lng": -72.7553,
+        "id_departamento": 85
+    },
+    {
+        "id": 85430,
+        "name": "Trinidad",
+        "enabled": 1,
+        "lat": 5.43056,
+        "lng": -71.6311,
+        "id_departamento": 85
+    },
+    {
+        "id": 85440,
+        "name": "Villanueva",
+        "enabled": 1,
+        "lat": 5.28333,
+        "lng": -71.9667,
+        "id_departamento": 85
+    },
+    {
+        "id": 86001,
+        "name": "Mocoa",
+        "enabled": 1,
+        "lat": 1.14889,
+        "lng": -76.6478,
+        "id_departamento": 86
+    },
+    {
+        "id": 86219,
+        "name": "Colón",
+        "enabled": 1,
+        "lat": 1.19361,
+        "lng": -76.9769,
+        "id_departamento": 86
+    },
+    {
+        "id": 86320,
+        "name": "Orito",
+        "enabled": 1,
+        "lat": 0.696667,
+        "lng": -76.8747,
+        "id_departamento": 86
+    },
+    {
+        "id": 86568,
+        "name": "Puerto Asís",
+        "enabled": 1,
+        "lat": 0.515833,
+        "lng": -76.495,
+        "id_departamento": 86
+    },
+    {
+        "id": 86569,
+        "name": "Puerto Caicedo",
+        "enabled": 1,
+        "lat": 0.683889,
+        "lng": -76.5858,
+        "id_departamento": 86
+    },
+    {
+        "id": 86571,
+        "name": "Puerto Guzmán",
+        "enabled": 1,
+        "lat": 0.970278,
+        "lng": -76.5858,
+        "id_departamento": 86
+    },
+    {
+        "id": 86573,
+        "name": "Puerto Leguízamo",
+        "enabled": 1,
+        "lat": -0.2,
+        "lng": -74.7667,
+        "id_departamento": 86
+    },
+    {
+        "id": 86749,
+        "name": "Sibundoy",
+        "enabled": 1,
+        "lat": 1.18333,
+        "lng": -76.9167,
+        "id_departamento": 86
+    },
+    {
+        "id": 86755,
+        "name": "San Francisco",
+        "enabled": 1,
+        "lat": 1.17722,
+        "lng": -76.8831,
+        "id_departamento": 86
+    },
+    {
+        "id": 86757,
+        "name": "San Miguel",
+        "enabled": 1,
+        "lat": 0.339444,
+        "lng": -76.8831,
+        "id_departamento": 86
+    },
+    {
+        "id": 86760,
+        "name": "Santiago",
+        "enabled": 1,
+        "lat": 1.15111,
+        "lng": -77.0075,
+        "id_departamento": 86
+    },
+    {
+        "id": 86865,
+        "name": "Valle del Guamuez",
+        "enabled": 1,
+        "lat": 0.4525,
+        "lng": -76.9192,
+        "id_departamento": 86
+    },
+    {
+        "id": 86885,
+        "name": "Villagarzón",
+        "enabled": 1,
+        "lat": 1.038,
+        "lng": -76.627,
+        "id_departamento": 86
+    },
+    {
+        "id": 88564,
+        "name": "Providencia",
+        "enabled": 1,
+        "lat": 12.5,
+        "lng": -81.75,
+        "id_departamento": 88
+    },
+    {
+        "id": 91001,
+        "name": "Leticia",
+        "enabled": 1,
+        "lat": -4.21528,
+        "lng": -69.9406,
+        "id_departamento": 91
+    },
+    {
+        "id": 91540,
+        "name": "Puerto Nariño",
+        "enabled": 1,
+        "lat": -3.77028,
+        "lng": -70.3831,
+        "id_departamento": 91
+    },
+    {
+        "id": 94001,
+        "name": "Inírida",
+        "enabled": 1,
+        "lat": 3.86528,
+        "lng": -67.9239,
+        "id_departamento": 94
+    },
+    {
+        "id": 95001,
+        "name": "San José del Guaviare",
+        "enabled": 1,
+        "lat": 2.56833,
+        "lng": -72.6417,
+        "id_departamento": 95
+    },
+    {
+        "id": 95015,
+        "name": "Calamar",
+        "enabled": 1,
+        "lat": 1.95972,
+        "lng": -72.6539,
+        "id_departamento": 95
+    },
+    {
+        "id": 95025,
+        "name": "El Retorno",
+        "enabled": 1,
+        "lat": 2.33056,
+        "lng": -72.6278,
+        "id_departamento": 95
+    },
+    {
+        "id": 95200,
+        "name": "Miraflores",
+        "enabled": 1,
+        "lat": 1.33667,
+        "lng": -71.9511,
+        "id_departamento": 95
+    },
+    {
+        "id": 97001,
+        "name": "Mitú",
+        "enabled": 1,
+        "lat": 1.19833,
+        "lng": -70.1733,
+        "id_departamento": 97
+    },
+    {
+        "id": 97161,
+        "name": "Carurú",
+        "enabled": 1,
+        "lat": 0.916667,
+        "lng": -70.7333,
+        "id_departamento": 97
+    },
+    {
+        "id": 97666,
+        "name": "Taraira",
+        "enabled": 1,
+        "lat": 0.493889,
+        "lng": -69.6669,
+        "id_departamento": 97
+    },
+    {
+        "id": 99001,
+        "name": "Puerto Carreño",
+        "enabled": 1,
+        "lat": 6.18778,
+        "lng": -67.4731,
+        "id_departamento": 99
+    },
+    {
+        "id": 99524,
+        "name": "La Primavera",
+        "enabled": 1,
+        "lat": 5.49056,
+        "lng": -70.4092,
+        "id_departamento": 99
+    },
+    {
+        "id": 99624,
+        "name": "Santa Rosalía",
+        "enabled": 1,
+        "lat": 5.12611,
+        "lng": -70.8758,
+        "id_departamento": 99
+    },
+    {
+        "id": 99773,
+        "name": "Cumaribo",
+        "enabled": 1,
+        "lat": 4.44444,
+        "lng": -69.8003,
+        "id_departamento": 99
+    }
+]

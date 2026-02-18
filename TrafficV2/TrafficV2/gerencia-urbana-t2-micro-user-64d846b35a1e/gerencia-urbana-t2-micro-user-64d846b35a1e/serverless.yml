@@ -1,0 +1,103 @@
+service: micro-user-v2
+
+useDotenv: true
+
+frameworkVersion: '3'
+
+package:
+  excludeDevDependencies: true
+  exclude:
+    - postgres/**
+    - test/**
+    - db/**
+    - src/**
+
+plugins:
+  # - 'serverless-plugin-typescript'
+  - serverless-offline
+  - serverless-jetpack
+  - serverless-plugin-optimize
+  # - serverless-plugin-common-excludes
+  # - serverless-plugin-include-dependencies
+  
+provider:
+  name: aws
+  runtime: nodejs16.x
+  environment:
+    ENV: ${env:ENV}
+    HOST_DB: ${env:HOST_DB}
+    PASSWORD_DB: ${env:PASSWORD_DB}
+    USER_DB: ${env:USER_DB}
+    NAME_DB: ${env:NAME_DB}
+    PORT_DB: ${env:PORT_DB}
+    SCHEMA_NAME: ${env:SCHEMA_NAME}
+
+    TRAFFIC_V2: ${env:TRAFFIC_V2}
+    API_SECRETARIES: ${env:API_SECRETARIES}
+    PORT: ${env:PORT}
+
+    HOST_SMTP: ${env:HOST_SMTP}
+    PORT_SMTP: ${env:PORT_SMTP}
+    USER_NAME_SMTP: ${env:USER_NAME_SMTP}
+    PASSWORD_SMTP: ${env:PASSWORD_SMTP}
+    MAIL_FROM:  ${env:MAIL_FROM}
+
+    JWT_SECRET_PUBLIC: ${env:JWT_SECRET_PUBLIC}
+    JWT_SECRET_PRIVATE: ${env:JWT_SECRET_PRIVATE}
+
+  architecture: arm64
+  stage: dev
+  region: us-east-1
+  memorySize: 2048
+  logRetentionInDays: 1
+  timeout: 30  	
+  logs:
+    restApi: false
+
+
+functions:
+  api:
+    handler: dist/lambda.handler
+    events:
+      - http:
+          method: POST
+          path: /api/users
+      - http:
+          method: GET
+          path: /api/users
+      - http:
+          method: POST
+          path: /api/users/insert_urls/:id
+      - http:
+          method: GET
+          path: /api/users/find_parameter/:id/parameter/:param
+      - http:
+          method: POST
+          path: /api/users/:id
+      - http:
+          method: PATCH
+          path: /api/users/:id
+      - http:
+          method: POST
+          path: /api/role
+      - http:
+          method: GET
+          path: /api/role
+      - http:
+          method: GET
+          path: /api/role/user_form
+      - http:
+          method: GET
+          path: /api/role/:id
+      - http:
+          method: PATCH
+          path: /api/role/:id
+      - http:
+          method: GET
+          path: /api/categories
+      - http:
+          method: GET
+          path: /api/actions
+      - http:
+          method: ANY
+          path: '{proxy+}'

@@ -1,0 +1,153 @@
+<div class="main-content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+
+
+                    <div class="card-header card-header-primary card-header-icon">
+                        <div class="card-icon">
+                            <i class="material-icons">gpp_maybe</i>
+                        </div>
+                        <h4 class="card-title">Enviados a Moviliza</h4>
+                    </div>
+
+
+                    <div class="card-body">
+                        <div class="toolbar">
+
+                        </div>
+
+                        <!-- Init table -->
+                        <div class="example-container mat-elevation-z8 mt-2">
+
+                            <div class="example-loading-shade" *ngIf="isLoadingResults || isRateLimitReached">
+                                <mat-spinner *ngIf="isLoadingResults"></mat-spinner>
+                                <div class="example-rate-limit-reached" *ngIf="isRateLimitReached">
+                                    Estamos procesando la infomacion...
+                                </div>
+                            </div>
+
+                            <div class="example-table-container">
+
+                                <!-- creacion de la tabla los comparendos creados -->
+
+
+                                <!-- init table-fields -->
+                                <table mat-table [dataSource]="dataSource" matSort class="example-table"
+                                    (matSortChange)="liveAnnouncements.announceSortChange($event)"
+                                    aria-describedby="Tabla de Camaras">
+
+                                    <!-- id Column -->
+                                    <ng-container matColumnDef="Id">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by number" disableClear>
+                                           Id </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.Id}} </td>
+                                    </ng-container>
+
+                                    <!-- Placa Column -->
+                                    <ng-container matColumnDef="Placa">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by Placa">
+                                            Placa
+                                        </th>
+                                        <td mat-cell *matCellDef="let element">
+                                            {{element.Placa}}
+                                        </td>
+                                    </ng-container>
+
+                                    <!-- fecha_infraccion Column -->    
+
+                                    <ng-container matColumnDef="fecha_infraccion">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by fecha_infraccion">
+                                            Fecha Infracción
+                                        </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.fecha_infraccion}} </td>
+                                    </ng-container>
+
+                                    <!-- "fecha_creacion" Column -->
+
+                                    <ng-container matColumnDef="fecha_creacion">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by fecha_creacion">
+                                            Fecha Creación
+                                        </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.fecha_creacion}} </td>
+                                    </ng-container>
+
+                                    <!-- "Ciudad" Column -->
+
+                                    <ng-container matColumnDef="Ciudad">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by Ciudad">
+                                            Ciudad
+                                        </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.Ciudad}} </td>
+                                    </ng-container>
+
+                                    <!-- "Infraccion" Column -->
+
+                                    <ng-container matColumnDef="Infraccion">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by Infraccion">
+                                            Infraccion
+                                        </th>
+                                        <td mat-cell *matCellDef="let element">
+                                            <span class="text">{{element.Infraccion}}</span>
+                                        </td>
+                                    </ng-container>
+
+                                    <!-- "id_moviliza" Column -->
+                                    <ng-container matColumnDef="id_moviliza">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by id_moviliza">
+                                            Id Moviliza
+                                        </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.id_moviliza}} </td>
+                                    </ng-container>
+
+                                    <!-- "id_moviliza" Column -->
+                                    <ng-container matColumnDef="cargado_status">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by cargado_status">
+                                            Cargado Moviliza
+                                        </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.cargado_status}} </td>
+                                    </ng-container>
+
+                                    <!-- "desc_moviliza" Column -->
+                                    <ng-container matColumnDef="desc_moviliza">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by desc_moviliza">
+                                            Descripcion Moviliza
+                                        </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.desc_moviliza}} </td>
+                                    </ng-container>
+
+                                    <tr mat-header-row *matHeaderRowDef="displayedColumns; sticky: true"></tr>
+                                    <!-- <tr mat-row (click)="loadComponent(edit,row)"
+                                    *matRowDef="let row; columns: displayedColumns;"></tr> -->
+                                    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+                                </table>
+
+                                <!-- end table-fields -->
+                            </div>
+                            <mat-paginator #paginator [length]="totalData" [pageSizeOptions]="pageSizes"
+                                showFirstLastButtons></mat-paginator>
+                        </div>
+                        <!-- end table -->
+
+                    </div>
+
+                </div>
+                <!--  end card  -->
+            </div>
+            <!-- end col-md-12 -->
+        </div>
+        <!-- end row -->
+    </div>
+</div>
+
+<ng-container #modal></ng-container>

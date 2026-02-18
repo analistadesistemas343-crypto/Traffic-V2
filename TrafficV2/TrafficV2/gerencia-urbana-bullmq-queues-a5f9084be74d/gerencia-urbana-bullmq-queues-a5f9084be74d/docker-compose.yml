@@ -1,0 +1,34 @@
+version: '3'
+
+services:
+  app:
+    build: 
+      context: .
+      target: ${ENV}
+      dockerfile: Dockerfile
+    
+    volumes:
+      - ./:/app
+      - /app/node_modules
+    
+    container_name: ${PROJECT_NAME}
+    ports:
+      - ${PORT}:${PORT}
+    environment:
+      HOST_DB: ${HOST_DB} 
+      PASSWORD_DB: ${PASSWORD_DB} 
+      USER_DB: ${USER_DB} 
+      NAME_DB: ${NAME_DB} 
+      PORT_DB: ${PORT_DB} 
+      SCHEMA_NAME: ${SCHEMA_NAME} 
+      TRAFFIC_V2: ${TRAFFIC_V2} 
+      PORT: ${PORT} 
+      API_PDF: ${API_PDF}
+      PATH_REDIS: ${PATH_REDIS}
+      PORT_REDIS: ${PORT_REDIS}
+      REDIS_QUEUE_PDF_GENERATOR_NAME: ${REDIS_QUEUE_PDF_GENERATOR_NAME}
+      API_SECRETARIES: ${API_SECRETARIES}
+      API_PARAMETROS: ${API_PARAMETROS}
+      API_CORE: ${API_CORE}
+      JWT_SECRET_PUBLIC: ${JWT_SECRET_PUBLIC}
+      JWT_SECRET_PRIVATE: ${JWT_SECRET_PRIVATE}

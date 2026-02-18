@@ -1,0 +1,12 @@
+.nav-style-responsive {
+    display: flex;
+}
+
+.title-style{
+    font-size: 13px;
+    white-space: normal !important;
+}
+
+.caret-b {
+    right: 25px !important;
+}

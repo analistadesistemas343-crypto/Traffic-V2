@@ -1,0 +1,298 @@
+<div class="main-content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+
+
+                    <div class="card-header card-header-primary card-header-icon">
+                        <div class="card-icon">
+                            <i class="material-icons">text_snippet</i>
+                        </div>
+                        <h4 class="card-title">Reporte Comparendos</h4>
+                    </div>
+
+
+                    <div class="card-body">
+                        <div class="toolbar">
+                            <div class="toolbar d-flex  justify-content-end">
+                                <div *ngIf="loaderFile1" class="pt-4">
+                                    <mat-spinner [diameter]="20"></mat-spinner>
+                                </div>
+                                <div>
+                                    <button mat-button [matMenuTriggerFor]="aboveMenu" [disabled]="loaderFile1" >Descargar
+                                        <i class="material-icons">arrow_right</i>
+                                    </button>
+                                    <mat-menu #aboveMenu="matMenu" yPosition="above">
+                                        <button mat-menu-item (click)="validSelection()" [disabled]="loaderFile1">
+                                            <!-- <i class="material-icons">file_present</i> -->
+                                            <img src="../../../../../assets/img/icon_excel.png" alt="excel">
+                                            Excel
+                                        </button>
+                                        <!-- <button mat-menu-item>Item 2</button> -->
+                                    </mat-menu>
+    
+                                </div>
+
+                            </div>
+                            <!-- start form to create a subpoena -->
+                            <form [formGroup]="form" class="container-fluid">
+
+                                <!-- Start header -->
+                                <!-- <div class="card-header card-header-primary card-header-icon">
+                                    <div class="card-icon">
+                                        <i class="material-icons">person_add</i>
+                                    </div>
+                                    <h4 class="card-title">{{ headerModal }}</h4>
+                                </div> -->
+                                <!-- End header -->
+
+                                <!-- Start body form -->
+
+                                <div class="row justify-content-center vertical-align-center">
+
+                                    <!-- field plate_number -->
+                                    <mat-form-field class="col-md-4 p-4">
+                                        <input type="text" matInput placeholder="Placa" formControlName="plate"
+                                            (ngModelChange)="roleNameValidationRegister($event)">
+                                    </mat-form-field>
+
+                                    <!-- field camera -->
+                                    <div class="col-md-4 p-4 d-flex">
+                                        <mat-form-field>
+                                            <mat-label>Camera</mat-label>
+                                            <mat-select formControlName="camera_id"
+                                                (ngModelChange)="roleNameValidationRegister($event)">
+                                                <mat-option *ngFor="let camera of cameraToForm" [value]="camera.id">
+                                                    {{ camera.name }}
+                                                </mat-option>
+                                            </mat-select>
+                                        </mat-form-field>
+                                        <div *ngIf="loaderSelect1" class="pt-4"><mat-spinner [diameter]="20"></mat-spinner></div>
+                                    </div>
+ 
+                                    <!-- end field camera -->
+
+                                    <!-- field infractions -->
+                                    <div class="col-md-4 p-4 d-flex">
+                                        <mat-form-field>
+                                            <mat-label>Infraccion</mat-label>
+                                            <mat-select formControlName="infraction_id"
+                                                (ngModelChange)="roleNameValidationRegister($event)">
+                                                <mat-option *ngFor="let infraction of infractionsToForm"
+                                                    [value]="infraction.id">
+                                                    {{ infraction.name }}
+                                                </mat-option>
+                                            </mat-select>
+                                        </mat-form-field>
+                                        <div *ngIf="loaderSelect2" class="pt-4"><mat-spinner [diameter]="20"></mat-spinner></div>
+                                    </div>
+
+                                    <!-- end field camera -->
+
+                                    <!-- start field dates  -->
+                                    <mat-form-field class="col-md-4 p-4" appearance="fill">
+                                        <mat-label>Ingresa un rango de fechas</mat-label>
+                                        <mat-date-range-input [rangePicker]="picker">
+                                            <input matStartDate placeholder="Start date" formControlName="initialDate">
+                                            <input matEndDate placeholder="End date" formControlName="endDate">
+                                        </mat-date-range-input>
+                                        <mat-hint>MM/DD/YYYY – MM/DD/YYYY</mat-hint>
+                                        <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+                                        <mat-date-range-picker #picker>
+                                            <mat-date-range-picker-actions>
+                                                <button mat-button (click)="eventClose()"
+                                                    matDateRangePickerCancel>Cancel</button>
+                                                <button mat-raised-button color="primary" (click)="eventClose()"
+                                                    matDateRangePickerApply>Apply</button>
+                                            </mat-date-range-picker-actions>
+                                        </mat-date-range-picker>
+                                    </mat-form-field>
+
+                                    <!-- field states -->
+                                    <mat-form-field class="col-md-4 p-4">
+                                        <mat-label>Estados</mat-label>
+                                        <mat-select formControlName="state"
+                                            (ngModelChange)="roleNameValidationRegister($event)">
+                                            <mat-option *ngFor="let ranges of ranges_forms" [value]="ranges.id">
+                                                {{ ranges.name }}
+                                            </mat-option>
+                                        </mat-select>
+                                    </mat-form-field>
+                                    <!-- end field states -->
+
+                                    <!-- field range -->
+                                    <mat-form-field class="col-md-4 p-4">
+                                        <input type="number" matInput placeholder="Rango" min="1" formControlName="range_id"
+                                            (ngModelChange)="roleNameValidationRegister($event)">
+                                    </mat-form-field>
+                                </div>
+
+                                <!-- <div *ngIf="actionModal !== 'edit'" style="margin-left: 1rem;" class="category form-category">* Required fields</div> -->
+
+                                <!-- End form -->
+
+                                <!-- Start footer form - button -->
+                                <div class="card-footer text-right justify-content-center">
+                                    <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-success m-2"
+                                        (click)="submitForm()" [disabled]="form.invalid || !val">
+                                        Consultar
+                                        <i class="material-icons" style="padding-left: 1px;">search</i>
+                                    </button>
+
+                                    <button *ngIf="!creation" mat-raised-button type="submit" class="btn btn-primary m-2"
+                                        (click)="cleanFilter()" [disabled]="form.invalid || !val">
+                                        Limpiar Filtros
+                                        <i class="material-icons" style="padding-left: 1px;">cleaning_services</i>
+                                    </button>
+
+                                    <button *ngIf="creation" class="btn btn-success" type="button" disabled>
+                                        <span class="spinner-grow spinner-grow-sm" role="status"
+                                            aria-hidden="true"></span>
+                                        Cargando...
+                                    </button>
+
+
+                                </div>
+                                <!-- End footer - button -->
+
+                            </form>
+                            <hr>
+                            <div id="chartContainer" class="example-container mt-2 dn">
+                                <div class="example-table-container">
+                                    <canvas class="w-100 h-100" id="MyChart" >{{ chart }}</canvas>
+                            </div>
+                            </div>
+                            <!-- end form to create a subpoena -->
+                        </div>
+                        <hr>
+
+                        <!-- Init table -->
+
+                        <div id="tableContainer" class="example-container mat-elevation-z8 mt-2 dn">
+
+                            <!-- init loader tables -->
+                            <div class="example-loading-shade" *ngIf="isLoadingResults || isRateLimitReached">
+                                <mat-spinner *ngIf="isLoadingResults"></mat-spinner>
+                                <div class="example-rate-limit-reached" *ngIf="isRateLimitReached">
+                                    Estamos procesando la Consulta...
+                                </div>
+                            </div>
+                            <!-- end loader tables -->
+
+                            <div class="toolbar d-flex m-2">
+                                <div *ngIf="loaderFile2" class="pt-4">
+                                    <mat-spinner [diameter]="20"></mat-spinner>
+                                </div>
+                                <div>
+                                    <button mat-button [matMenuTriggerFor]="actionMenu" [disabled]="loaderFile2">Acciones
+                                        <i class="material-icons">arrow_right</i>
+                                    </button >
+                                    <mat-menu #actionMenu="matMenu" yPosition="above">
+                                        <button mat-menu-item (click)="dowloadEvidences(1)" class="d-flex align-items-center justify-content-around" >
+                                            <i class="material-icons">burst_mode</i>
+                                            <p>Descargar Evidencias</p> 
+                                        </button>
+                                        <button mat-menu-item (click)="dowloadEvidences(2)" class="d-flex align-items-center justify-content-around">
+                                            <i class="material-icons">file_present</i>
+                                            <p>Descargar Comparendos</p>
+                                        </button>
+                                    </mat-menu>
+                                </div>
+                            </div>
+
+                            <div class="example-table-container">
+
+                                <!-- creacion de la tabla los comparendos creados -->
+
+
+                                <!-- init table-fields -->
+                                <table mat-table [dataSource]="dataSource" matSort class="example-table"
+                                    (matSortChange)="liveAnnouncements.announceSortChange($event)"
+                                    aria-describedby="Tabla de Reportes">
+
+                                    <!-- Checkbox Column -->
+                                    <ng-container matColumnDef="select">
+                                        <th mat-header-cell *matHeaderCellDef>
+                                            <mat-checkbox (change)="$event ? toggleAllRows() : null"
+                                                [checked]="selection.hasValue() && isAllSelected()"
+                                                [indeterminate]="selection.hasValue() && !isAllSelected()"
+                                                [aria-label]="checkboxLabel()">
+                                            </mat-checkbox>
+                                        </th>
+                                        <td mat-cell *matCellDef="let row">
+                                            <mat-checkbox (click)="$event.stopPropagation()"
+                                                (change)="$event ? selection.toggle(row) : null"
+                                                [checked]="selection.isSelected(row)"
+                                                [aria-label]="checkboxLabel(row)">
+                                            </mat-checkbox>
+                                        </td>
+                                    </ng-container>
+
+                                    <!-- id Column -->
+                                    <ng-container matColumnDef="subpoenaid">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by number" disableClear>
+                                            Id </th>
+                                        <td mat-cell *matCellDef="let element"> {{element.ID}} </td>
+                                    </ng-container>
+
+                                    <!-- range_id Column -->
+                                    <ng-container matColumnDef="range_id">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by RANGO">
+                                            Rango Consecutivo
+                                        </th>
+                                        <td mat-cell *matCellDef="let element">
+                                            {{element.RANGO}}
+                                        </td>
+                                    </ng-container>
+
+                                    <!-- Fecha Infracción Column -->
+                                    <ng-container matColumnDef="fecha_infraccion">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by FECHA_INFRACCION">
+                                            Fecha Infracción
+                                        </th>
+                                        <td mat-cell *matCellDef="let element">
+                                            {{ element.FECHA_INFRACCION }}
+                                        </td>
+                                    </ng-container>
+
+                                    <!-- Fecha Infracción Column -->
+                                    <ng-container matColumnDef="creationdate">
+                                        <th mat-header-cell *matHeaderCellDef mat-sort-header
+                                            sortActionDescription="Sort by creationdate">
+                                            Fecha Creación
+                                        </th>
+                                        <td mat-cell *matCellDef="let element">
+                                            {{ element.FECHA_CREACION }}
+                                        </td>
+                                    </ng-container>
+
+
+                                    <tr mat-header-row *matHeaderRowDef="displayedColumns; sticky: true"></tr>
+                                    <!-- <tr mat-row (click)="loadComponent(edit,row)"
+                                    *matRowDef="let row; columns: displayedColumns;"></tr> -->
+                                    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+                                </table>
+
+                                <!-- end table-fields -->
+                            </div>
+                            <mat-paginator #paginator [length]="totalData" [pageSizeOptions]="pageSizes"
+                                showFirstLastButtons>
+                            </mat-paginator>
+
+                        </div>
+                        <!-- end table -->
+
+                    </div>
+
+                </div>
+                <!--  end card  -->
+            </div>
+            <!-- end col-md-12 -->
+        </div>
+        <!-- end row -->
+    </div>
+</div>
